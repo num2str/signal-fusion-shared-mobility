@@ -1,0 +1,608 @@
+cat: cheatsheet: No such file or directory
+
+
+LOG:Timestamp: DATE:  2023-03-02   TIME:  14:15:18 
+
+
+TEST
+2023-03-02 14:15:27.173261: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+LOG:INFO Starting script
+LOG:MAIN:INFO Executing main(), combine is True
+LOG:MAIN:INFO Chose channels [0, 1] of length 2
+LOG:MAIN:INFO Run COMBINED_MODELS VP[0, 1]00000
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(79326, 501, 2)
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+> Data for 0000 loaded.
+> Number of signals used: 79326
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+2023-03-02 14:15:57.489468: I tensorflow/compiler/jit/xla_cpu_device.cc:41] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-03-02 14:15:57.489886: W tensorflow/stream_executor/platform/default/dso_loader.cc:60] Could not load dynamic library 'libcuda.so.1'; dlerror: libcuda.so.1: cannot open shared object file: No such file or directory
+2023-03-02 14:15:57.489903: W tensorflow/stream_executor/cuda/cuda_driver.cc:326] failed call to cuInit: UNKNOWN ERROR (303)
+2023-03-02 14:15:57.489927: I tensorflow/stream_executor/cuda/cuda_diagnostics.cc:156] kernel driver does not appear to be running on this host (fat001.service): /proc/driver/nvidia/version does not exist
+2023-03-02 14:15:57.490108: I tensorflow/core/platform/cpu_feature_guard.cc:142] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  SSE4.1 SSE4.2 AVX AVX2 FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2023-03-02 14:15:57.491218: I tensorflow/compiler/jit/xla_gpu_device.cc:99] Not creating XLA devices, tf_xla_enable_xla_devices not set
+> Model chandra_basic loaded.
+2023-03-02 14:15:57.967924: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:116] None of the MLIR optimization passes are enabled (registered 2)
+2023-03-02 14:15:57.968376: I tensorflow/core/platform/profile_utils/cpu_utils.cc:112] CPU Frequency: 2394550000 Hz
+> Model chandra_sbsf loaded.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 21137 - FP: 16037 - TN: 23626 - FN: 18526
+Sensitivity: 53.29
+PPV: 56.86
+Overall score: 55.08
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion/motion_VP_combined_models_0-1_results
+---------------------
+
+
+> run time: 22.222692736890167
+LOG:MAIN:INFO Run COMBINED_MODELS VP[0, 1]00011
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(75290, 501, 2)
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+> Data for 0001 loaded.
+> Number of signals used: 75290
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 18793 - FP: 19461 - TN: 18184 - FN: 18852
+Sensitivity: 49.92
+PPV: 49.13
+Overall score: 49.53
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion/motion_VP_combined_models_0-1_results
+---------------------
+
+
+> run time: 18.9018762181513
+LOG:MAIN:INFO Run COMBINED_MODELS VP[0, 1]00022
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(76652, 501, 2)
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+> Data for 0002 loaded.
+> Number of signals used: 76652
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 20009 - FP: 17892 - TN: 20434 - FN: 18317
+Sensitivity: 52.21
+PPV: 52.79
+Overall score: 52.5
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion/motion_VP_combined_models_0-1_results
+---------------------
+
+
+> run time: 18.680657377000898
+LOG:MAIN:INFO Run COMBINED_MODELS VP[0, 1]00033
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(60428, 501, 2)
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+> Data for 0003 loaded.
+> Number of signals used: 60428
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 14546 - FP: 14593 - TN: 15621 - FN: 15668
+Sensitivity: 48.14
+PPV: 49.92
+Overall score: 49.03
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion/motion_VP_combined_models_0-1_results
+---------------------
+
+
+> run time: 14.78489142889157
+LOG:MAIN:INFO Run COMBINED_MODELS VP[0, 1]00044
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(72728, 501, 2)
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+> Data for 0004 loaded.
+> Number of signals used: 72728
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 18257 - FP: 16717 - TN: 19647 - FN: 18107
+Sensitivity: 50.21
+PPV: 52.2
+Overall score: 51.2
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion/motion_VP_combined_models_0-1_results
+---------------------
+
+
+> run time: 17.791233784053475
+LOG:MAIN:INFO Run COMBINED_MODELS VP[0, 1]00055
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(76536, 501, 2)
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+> Data for 0005 loaded.
+> Number of signals used: 76536
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 20642 - FP: 17262 - TN: 21006 - FN: 17626
+Sensitivity: 53.94
+PPV: 54.46
+Overall score: 54.2
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion/motion_VP_combined_models_0-1_results
+---------------------
+
+
+> run time: 18.68118760921061
+LOG:MAIN:INFO Run COMBINED_MODELS VP[0, 1]00066
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(74118, 501, 2)
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+> Data for 0006 loaded.
+> Number of signals used: 74118
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 17635 - FP: 19606 - TN: 17453 - FN: 19424
+Sensitivity: 47.59
+PPV: 47.35
+Overall score: 47.47
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion/motion_VP_combined_models_0-1_results
+---------------------
+
+
+> run time: 18.21338502736762
+LOG:MAIN:INFO Run COMBINED_MODELS VP[0, 1]00077
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(78230, 501, 2)
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+> Data for 0007 loaded.
+> Number of signals used: 78230
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 19869 - FP: 19606 - TN: 19509 - FN: 19246
+Sensitivity: 50.8
+PPV: 50.33
+Overall score: 50.56
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion/motion_VP_combined_models_0-1_results
+---------------------
+
+
+> run time: 19.59910359000787
+LOG:MAIN:INFO Run COMBINED_MODELS VP[0, 1]00088
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(74476, 501, 2)
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+> Data for 0008 loaded.
+> Number of signals used: 74476
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 18205 - FP: 18822 - TN: 18416 - FN: 19033
+Sensitivity: 48.89
+PPV: 49.17
+Overall score: 49.03
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion/motion_VP_combined_models_0-1_results
+---------------------
+
+
+> run time: 17.96663443185389
+LOG:MAIN:INFO Run COMBINED_MODELS VP[0, 1]00099
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(60156, 501, 2)
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+> Data for 0009 loaded.
+> Number of signals used: 60156
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 14478 - FP: 14492 - TN: 15586 - FN: 15600
+Sensitivity: 48.13
+PPV: 49.98
+Overall score: 49.06
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion/motion_VP_combined_models_0-1_results
+---------------------
+
+
+> run time: 14.628870578017086
+LOG:MAIN:INFO Run COMBINED_MODELS VP[0, 1]001010
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(60228, 501, 2)
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+> Data for 0010 loaded.
+> Number of signals used: 60228
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 15307 - FP: 15075 - TN: 15039 - FN: 14807
+Sensitivity: 50.83
+PPV: 50.38
+Overall score: 50.6
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion/motion_VP_combined_models_0-1_results
+---------------------
+
+
+> run time: 14.912868939805776
+LOG:MAIN:INFO Run COMBINED_MODELS VP[0, 1]001111
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(56952, 501, 2)
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+> Data for 0011 loaded.
+> Number of signals used: 56952
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 14323 - FP: 14448 - TN: 14028 - FN: 14153
+Sensitivity: 50.3
+PPV: 49.78
+Overall score: 50.04
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion/motion_VP_combined_models_0-1_results
+---------------------
+
+
+> run time: 14.278285331092775
+LOG:MAIN:INFO Run COMBINED_MODELS VP[0, 1]001212
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(59018, 501, 2)
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+> Data for 0012 loaded.
+> Number of signals used: 59018
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 15945 - FP: 15099 - TN: 14410 - FN: 13564
+Sensitivity: 54.03
+PPV: 51.36
+Overall score: 52.7
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion/motion_VP_combined_models_0-1_results
+---------------------
+
+
+> run time: 14.725152171682566
+LOG:MAIN:INFO Run COMBINED_MODELS VP[0, 1]001313
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(60822, 501, 2)
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+> Data for 0013 loaded.
+> Number of signals used: 60822
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 15760 - FP: 13482 - TN: 16929 - FN: 14651
+Sensitivity: 51.82
+PPV: 53.9
+Overall score: 52.86
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion/motion_VP_combined_models_0-1_results
+---------------------
+
+
+> run time: 15.403787846211344
+LOG:MAIN:INFO Run COMBINED_MODELS VP[0, 1]001414
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(58876, 501, 2)
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+> Data for 0014 loaded.
+> Number of signals used: 58876
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 17758 - FP: 14266 - TN: 15172 - FN: 11680
+Sensitivity: 60.32
+PPV: 55.45
+Overall score: 57.89
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion/motion_VP_combined_models_0-1_results
+---------------------
+
+
+> run time: 14.513726205099374
+LOG:INFO ALL DONE
+
+
+LOG:Timestamp: DATE:  2023-03-02   TIME:  14:20:07 
+
+

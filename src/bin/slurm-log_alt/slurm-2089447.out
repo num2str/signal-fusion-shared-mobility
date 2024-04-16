@@ -1,0 +1,61 @@
+cat: cheatsheet: No such file or directory
+
+
+LOG:Timestamp: DATE:  2023-03-03   TIME:  15:26:26 
+
+
+2023-03-03 15:26:27.422686: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-03 15:26:32.735540: I tensorflow/compiler/jit/xla_cpu_device.cc:41] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-03-03 15:26:32.735976: W tensorflow/stream_executor/platform/default/dso_loader.cc:60] Could not load dynamic library 'libcuda.so.1'; dlerror: libcuda.so.1: cannot open shared object file: No such file or directory
+2023-03-03 15:26:32.735992: W tensorflow/stream_executor/cuda/cuda_driver.cc:326] failed call to cuInit: UNKNOWN ERROR (303)
+2023-03-03 15:26:32.736016: I tensorflow/stream_executor/cuda/cuda_diagnostics.cc:156] kernel driver does not appear to be running on this host (fat001.service): /proc/driver/nvidia/version does not exist
+2023-03-03 15:26:32.736197: I tensorflow/core/platform/cpu_feature_guard.cc:142] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  SSE4.1 SSE4.2 AVX AVX2 FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2023-03-03 15:26:32.737422: I tensorflow/compiler/jit/xla_gpu_device.cc:99] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-03-03 15:26:33.214398: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:116] None of the MLIR optimization passes are enabled (registered 2)
+2023-03-03 15:26:33.214860: I tensorflow/core/platform/profile_utils/cpu_utils.cc:112] CPU Frequency: 2394550000 Hz
+LOG:INFO Starting script
+LOG:MAIN:INFO Executing main(), combine is True
+LOG:MAIN:INFO Chose channels [0, 1] of length 2
+LOG:MAIN:INFO Run COMBINED_MODELS VP[0, 1]00000
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(79326, 501, 2)
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+> Data for 0000 loaded.
+> Number of signals used: 79326
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+> Model chandra_basic loaded.
+> Model chandra_sbsf loaded.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 21137 - FP: 16037 - TN: 23626 - FN: 18526
+Sensitivity: 53.29
+PPV: 56.86
+Overall score: 55.08
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_combined_models_0-1_results
+---------------------
+
+
+> run time: 14.35311819985509
+LOG:INFO ALL DONE
+
+
+LOG:Timestamp: DATE:  2023-03-03   TIME:  15:26:45 
+
+

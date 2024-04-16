@@ -1,0 +1,760 @@
+cat: cheatsheet: No such file or directory
+
+
+LOG:Timestamp: DATE:  2023-03-10   TIME:  16:28:53 
+
+
+2023-03-10 16:28:54.093058: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-10 16:28:56.291750: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-10 16:28:58.587340: I tensorflow/compiler/jit/xla_cpu_device.cc:41] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-03-10 16:28:58.588512: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcuda.so.1
+2023-03-10 16:28:58.671484: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:05:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:28:58.672628: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 1 with properties: 
+pciBusID: 0000:06:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:28:58.673738: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 2 with properties: 
+pciBusID: 0000:84:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:28:58.674852: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 3 with properties: 
+pciBusID: 0000:85:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:28:58.674878: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-10 16:28:58.676869: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-10 16:28:58.676913: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.10
+2023-03-10 16:28:58.678837: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2023-03-10 16:28:58.679160: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2023-03-10 16:28:58.681199: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2023-03-10 16:28:58.682323: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.10
+2023-03-10 16:28:58.686523: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-10 16:28:58.695260: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0, 1, 2, 3
+2023-03-10 16:28:58.695556: I tensorflow/core/platform/cpu_feature_guard.cc:142] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  SSE4.1 SSE4.2 AVX AVX2 FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2023-03-10 16:28:58.696078: I tensorflow/compiler/jit/xla_gpu_device.cc:99] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-03-10 16:28:59.207126: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:05:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:28:59.208262: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 1 with properties: 
+pciBusID: 0000:06:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:28:59.209311: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 2 with properties: 
+pciBusID: 0000:84:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:28:59.210330: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 3 with properties: 
+pciBusID: 0000:85:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:28:59.210368: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-10 16:28:59.210395: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-10 16:28:59.210414: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.10
+2023-03-10 16:28:59.210433: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2023-03-10 16:28:59.210452: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2023-03-10 16:28:59.210471: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2023-03-10 16:28:59.210489: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.10
+2023-03-10 16:28:59.210508: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-10 16:28:59.218368: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0, 1, 2, 3
+2023-03-10 16:28:59.218406: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-10 16:29:00.955818: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1261] Device interconnect StreamExecutor with strength 1 edge matrix:
+2023-03-10 16:29:00.955862: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1267]      0 1 2 3 
+2023-03-10 16:29:00.955878: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 0:   N Y Y Y 
+2023-03-10 16:29:00.955882: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 1:   Y N Y Y 
+2023-03-10 16:29:00.955887: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 2:   Y Y N Y 
+2023-03-10 16:29:00.955891: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 3:   Y Y Y N 
+2023-03-10 16:29:00.962700: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 14957 MB memory) -> physical GPU (device: 0, name: Tesla P100-SXM2-16GB, pci bus id: 0000:05:00.0, compute capability: 6.0)
+2023-03-10 16:29:00.965114: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:1 with 14957 MB memory) -> physical GPU (device: 1, name: Tesla P100-SXM2-16GB, pci bus id: 0000:06:00.0, compute capability: 6.0)
+2023-03-10 16:29:00.967468: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:2 with 14957 MB memory) -> physical GPU (device: 2, name: Tesla P100-SXM2-16GB, pci bus id: 0000:84:00.0, compute capability: 6.0)
+2023-03-10 16:29:00.969816: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:3 with 14957 MB memory) -> physical GPU (device: 3, name: Tesla P100-SXM2-16GB, pci bus id: 0000:85:00.0, compute capability: 6.0)
+2023-03-10 16:29:02.232767: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:116] None of the MLIR optimization passes are enabled (registered 2)
+2023-03-10 16:29:02.233240: I tensorflow/core/platform/profile_utils/cpu_utils.cc:112] CPU Frequency: 2400130000 Hz
+2023-03-10 16:29:02.759962: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-10 16:29:02.900607: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-10 16:29:03.603989: W tensorflow/stream_executor/gpu/asm_compiler.cc:63] Running ptxas --version returned 256
+2023-03-10 16:29:03.670273: W tensorflow/stream_executor/gpu/redzone_allocator.cc:314] Internal: ptxas exited with non-zero error code 256, output: 
+Relying on driver to perform ptx compilation. 
+Modify $PATH to customize ptxas location.
+This message will be only logged once.
+LOG:RUN: > data loaded.
+LOG:CROSS_VALIDATE: NO SIGNALS USED: 1
+LOG:CROSS_VALIDATE: start LOOCV training
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(54598, 501, 1)
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(13650, 501, 1)
+Model: "model"
+_________________________________________________________________
+Layer (type)                 Output Shape              Param #   
+=================================================================
+input_1 (InputLayer)         [(None, 501, 1)]          0         
+_________________________________________________________________
+conv1d (Conv1D)              (None, 482, 2)            40        
+_________________________________________________________________
+activation (Activation)      (None, 482, 2)            0         
+_________________________________________________________________
+batch_normalization (BatchNo (None, 482, 2)            8         
+_________________________________________________________________
+dropout (Dropout)            (None, 482, 2)            0         
+_________________________________________________________________
+max_pooling1d (MaxPooling1D) (None, 241, 2)            0         
+_________________________________________________________________
+flatten (Flatten)            (None, 482)               0         
+_________________________________________________________________
+dense (Dense)                (None, 1)                 482       
+_________________________________________________________________
+activation_1 (Activation)    (None, 1)                 0         
+=================================================================
+Total params: 530
+Trainable params: 526
+Non-trainable params: 4
+_________________________________________________________________
+LOG:CROSS_VALIDATE: > train model [~]
+Epoch 00018: early stopping
+  1/427 [..............................] - ETA: 4:42 - loss: 0.1149 - binary_accuracy: 0.9688 39/427 [=>............................] - ETA: 0s - loss: 0.0469 - binary_accuracy: 0.9888   78/427 [====>.........................] - ETA: 0s - loss: 0.0507 - binary_accuracy: 0.9844117/427 [=======>......................] - ETA: 0s - loss: 0.0561 - binary_accuracy: 0.9832156/427 [=========>....................] - ETA: 0s - loss: 0.0584 - binary_accuracy: 0.9840195/427 [============>.................] - ETA: 0s - loss: 0.0593 - binary_accuracy: 0.9853234/427 [===============>..............] - ETA: 0s - loss: 0.0597 - binary_accuracy: 0.9860273/427 [==================>...........] - ETA: 0s - loss: 0.0591 - binary_accuracy: 0.9870312/427 [====================>.........] - ETA: 0s - loss: 0.0587 - binary_accuracy: 0.9873351/427 [=======================>......] - ETA: 0s - loss: 0.0589 - binary_accuracy: 0.9875390/427 [==========================>...] - ETA: 0s - loss: 0.0599 - binary_accuracy: 0.9869427/427 [==============================] - ETA: 0s - loss: 0.0599 - binary_accuracy: 0.9874427/427 [==============================] - 2s 3ms/step - loss: 0.0599 - binary_accuracy: 0.9874
+2023-03-10 16:30:03.764979: W tensorflow/python/util/util.cc:348] Sets are not currently considered sequences, but this may change in the future, so consider avoiding using them.
+LOG:CROSS_VALIDATE: > Completed training..
+LOG:CROSS_VALIDATE: > Accuracy on validation data: 0.9873992800712585 - Loss on validation data: 0.059938378632068634 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_basic_K1_0_without_4_model
+[LOG][CROSS_VALIDATE]: Saved model and weights
+LOG:RUN: > trained model [x]
+LOG:RUN: > run time: 66.13855493627489
+2023-03-10 16:30:06.397123: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-10 16:30:09.241884: I tensorflow/compiler/jit/xla_cpu_device.cc:41] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-03-10 16:30:09.243023: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcuda.so.1
+2023-03-10 16:30:09.326014: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:05:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:30:09.327154: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 1 with properties: 
+pciBusID: 0000:06:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:30:09.328273: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 2 with properties: 
+pciBusID: 0000:84:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:30:09.329396: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 3 with properties: 
+pciBusID: 0000:85:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:30:09.329424: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-10 16:30:09.331887: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-10 16:30:09.331932: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.10
+2023-03-10 16:30:09.334101: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2023-03-10 16:30:09.334709: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2023-03-10 16:30:09.336990: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2023-03-10 16:30:09.338376: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.10
+2023-03-10 16:30:09.342825: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-10 16:30:09.353882: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0, 1, 2, 3
+2023-03-10 16:30:09.354180: I tensorflow/core/platform/cpu_feature_guard.cc:142] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  SSE4.1 SSE4.2 AVX AVX2 FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2023-03-10 16:30:09.354710: I tensorflow/compiler/jit/xla_gpu_device.cc:99] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-03-10 16:30:09.868757: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:05:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:30:09.869898: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 1 with properties: 
+pciBusID: 0000:06:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:30:09.871091: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 2 with properties: 
+pciBusID: 0000:84:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:30:09.872197: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 3 with properties: 
+pciBusID: 0000:85:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:30:09.872237: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-10 16:30:09.872263: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-10 16:30:09.872283: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.10
+2023-03-10 16:30:09.872303: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2023-03-10 16:30:09.872322: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2023-03-10 16:30:09.872342: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2023-03-10 16:30:09.872361: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.10
+2023-03-10 16:30:09.872381: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-10 16:30:09.880916: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0, 1, 2, 3
+2023-03-10 16:30:09.880954: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-10 16:30:11.619225: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1261] Device interconnect StreamExecutor with strength 1 edge matrix:
+2023-03-10 16:30:11.619269: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1267]      0 1 2 3 
+2023-03-10 16:30:11.619283: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 0:   N Y Y Y 
+2023-03-10 16:30:11.619288: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 1:   Y N Y Y 
+2023-03-10 16:30:11.619293: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 2:   Y Y N Y 
+2023-03-10 16:30:11.619297: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 3:   Y Y Y N 
+2023-03-10 16:30:11.626132: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 14957 MB memory) -> physical GPU (device: 0, name: Tesla P100-SXM2-16GB, pci bus id: 0000:05:00.0, compute capability: 6.0)
+2023-03-10 16:30:11.628575: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:1 with 14957 MB memory) -> physical GPU (device: 1, name: Tesla P100-SXM2-16GB, pci bus id: 0000:06:00.0, compute capability: 6.0)
+2023-03-10 16:30:11.630922: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:2 with 14957 MB memory) -> physical GPU (device: 2, name: Tesla P100-SXM2-16GB, pci bus id: 0000:84:00.0, compute capability: 6.0)
+2023-03-10 16:30:11.633332: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:3 with 14957 MB memory) -> physical GPU (device: 3, name: Tesla P100-SXM2-16GB, pci bus id: 0000:85:00.0, compute capability: 6.0)
+2023-03-10 16:30:12.886102: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:116] None of the MLIR optimization passes are enabled (registered 2)
+2023-03-10 16:30:12.886569: I tensorflow/core/platform/profile_utils/cpu_utils.cc:112] CPU Frequency: 2400130000 Hz
+2023-03-10 16:30:13.411316: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-10 16:30:13.551799: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-10 16:30:14.236607: W tensorflow/stream_executor/gpu/asm_compiler.cc:63] Running ptxas --version returned 256
+2023-03-10 16:30:14.303183: W tensorflow/stream_executor/gpu/redzone_allocator.cc:314] Internal: ptxas exited with non-zero error code 256, output: 
+Relying on driver to perform ptx compilation. 
+Modify $PATH to customize ptxas location.
+This message will be only logged once.
+LOG:RUN: > data loaded.
+LOG:CROSS_VALIDATE: NO SIGNALS USED: 1
+LOG:CROSS_VALIDATE: start LOOCV training
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(54931, 501, 1)
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(13733, 501, 1)
+Model: "model"
+_________________________________________________________________
+Layer (type)                 Output Shape              Param #   
+=================================================================
+input_1 (InputLayer)         [(None, 501, 1)]          0         
+_________________________________________________________________
+conv1d (Conv1D)              (None, 482, 2)            40        
+_________________________________________________________________
+activation (Activation)      (None, 482, 2)            0         
+_________________________________________________________________
+batch_normalization (BatchNo (None, 482, 2)            8         
+_________________________________________________________________
+dropout (Dropout)            (None, 482, 2)            0         
+_________________________________________________________________
+max_pooling1d (MaxPooling1D) (None, 241, 2)            0         
+_________________________________________________________________
+flatten (Flatten)            (None, 482)               0         
+_________________________________________________________________
+dense (Dense)                (None, 1)                 482       
+_________________________________________________________________
+activation_1 (Activation)    (None, 1)                 0         
+=================================================================
+Total params: 530
+Trainable params: 526
+Non-trainable params: 4
+_________________________________________________________________
+LOG:CROSS_VALIDATE: > train model [~]
+Epoch 00020: early stopping
+  1/430 [..............................] - ETA: 4:08 - loss: 0.0191 - binary_accuracy: 1.0000 49/430 [==>...........................] - ETA: 0s - loss: 0.0423 - binary_accuracy: 0.9892   98/430 [=====>........................] - ETA: 0s - loss: 0.0454 - binary_accuracy: 0.9882148/430 [=========>....................] - ETA: 0s - loss: 0.0441 - binary_accuracy: 0.9875197/430 [============>.................] - ETA: 0s - loss: 0.0437 - binary_accuracy: 0.9878247/430 [================>.............] - ETA: 0s - loss: 0.0414 - binary_accuracy: 0.9891296/430 [===================>..........] - ETA: 0s - loss: 0.0402 - binary_accuracy: 0.9895345/430 [=======================>......] - ETA: 0s - loss: 0.0391 - binary_accuracy: 0.9900395/430 [==========================>...] - ETA: 0s - loss: 0.0385 - binary_accuracy: 0.9905430/430 [==============================] - ETA: 0s - loss: 0.0386 - binary_accuracy: 0.9906430/430 [==============================] - 2s 2ms/step - loss: 0.0386 - binary_accuracy: 0.9906
+2023-03-10 16:31:21.391472: W tensorflow/python/util/util.cc:348] Sets are not currently considered sequences, but this may change in the future, so consider avoiding using them.
+LOG:CROSS_VALIDATE: > Completed training..
+LOG:CROSS_VALIDATE: > Accuracy on validation data: 0.9906065464019775 - Loss on validation data: 0.03859846293926239 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_basic_K1_0_without_5_model
+[LOG][CROSS_VALIDATE]: Saved model and weights
+LOG:RUN: > trained model [x]
+LOG:RUN: > run time: 73.1138407830149
+2023-03-10 16:31:24.076016: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-10 16:31:26.916041: I tensorflow/compiler/jit/xla_cpu_device.cc:41] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-03-10 16:31:26.917207: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcuda.so.1
+2023-03-10 16:31:27.000183: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:05:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:31:27.001328: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 1 with properties: 
+pciBusID: 0000:06:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:31:27.002450: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 2 with properties: 
+pciBusID: 0000:84:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:31:27.003565: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 3 with properties: 
+pciBusID: 0000:85:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:31:27.003598: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-10 16:31:27.006065: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-10 16:31:27.006110: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.10
+2023-03-10 16:31:27.008329: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2023-03-10 16:31:27.008945: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2023-03-10 16:31:27.011300: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2023-03-10 16:31:27.012633: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.10
+2023-03-10 16:31:27.017071: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-10 16:31:27.025810: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0, 1, 2, 3
+2023-03-10 16:31:27.026106: I tensorflow/core/platform/cpu_feature_guard.cc:142] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  SSE4.1 SSE4.2 AVX AVX2 FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2023-03-10 16:31:27.026584: I tensorflow/compiler/jit/xla_gpu_device.cc:99] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-03-10 16:31:27.545482: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:05:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:31:27.546607: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 1 with properties: 
+pciBusID: 0000:06:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:31:27.547711: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 2 with properties: 
+pciBusID: 0000:84:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:31:27.548820: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 3 with properties: 
+pciBusID: 0000:85:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:31:27.548860: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-10 16:31:27.548886: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-10 16:31:27.548905: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.10
+2023-03-10 16:31:27.548923: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2023-03-10 16:31:27.548941: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2023-03-10 16:31:27.548959: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2023-03-10 16:31:27.548976: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.10
+2023-03-10 16:31:27.549000: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-10 16:31:27.557484: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0, 1, 2, 3
+2023-03-10 16:31:27.557523: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-10 16:31:29.297100: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1261] Device interconnect StreamExecutor with strength 1 edge matrix:
+2023-03-10 16:31:29.297143: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1267]      0 1 2 3 
+2023-03-10 16:31:29.297157: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 0:   N Y Y Y 
+2023-03-10 16:31:29.297162: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 1:   Y N Y Y 
+2023-03-10 16:31:29.297167: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 2:   Y Y N Y 
+2023-03-10 16:31:29.297171: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 3:   Y Y Y N 
+2023-03-10 16:31:29.303982: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 14957 MB memory) -> physical GPU (device: 0, name: Tesla P100-SXM2-16GB, pci bus id: 0000:05:00.0, compute capability: 6.0)
+2023-03-10 16:31:29.306395: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:1 with 14957 MB memory) -> physical GPU (device: 1, name: Tesla P100-SXM2-16GB, pci bus id: 0000:06:00.0, compute capability: 6.0)
+2023-03-10 16:31:29.308765: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:2 with 14957 MB memory) -> physical GPU (device: 2, name: Tesla P100-SXM2-16GB, pci bus id: 0000:84:00.0, compute capability: 6.0)
+2023-03-10 16:31:29.311097: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:3 with 14957 MB memory) -> physical GPU (device: 3, name: Tesla P100-SXM2-16GB, pci bus id: 0000:85:00.0, compute capability: 6.0)
+2023-03-10 16:31:30.269585: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:116] None of the MLIR optimization passes are enabled (registered 2)
+2023-03-10 16:31:30.270069: I tensorflow/core/platform/profile_utils/cpu_utils.cc:112] CPU Frequency: 2400130000 Hz
+2023-03-10 16:31:30.798158: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-10 16:31:30.980809: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-10 16:31:31.679380: W tensorflow/stream_executor/gpu/asm_compiler.cc:63] Running ptxas --version returned 256
+2023-03-10 16:31:31.745210: W tensorflow/stream_executor/gpu/redzone_allocator.cc:314] Internal: ptxas exited with non-zero error code 256, output: 
+Relying on driver to perform ptx compilation. 
+Modify $PATH to customize ptxas location.
+This message will be only logged once.
+LOG:RUN: > data loaded.
+LOG:CROSS_VALIDATE: NO SIGNALS USED: 1
+>> model created.
+LOG:CROSS_VALIDATE: start LOOCV training
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+Model: "model"
+_________________________________________________________________
+Layer (type)                 Output Shape              Param #   
+=================================================================
+input_0 (InputLayer)         [(None, 501, 1)]          0         
+_________________________________________________________________
+conv_0 (Conv1D)              (None, 482, 2)            40        
+_________________________________________________________________
+activation_0 (Activation)    (None, 482, 2)            0         
+_________________________________________________________________
+batch_norm_0 (BatchNormaliza (None, 482, 2)            8         
+_________________________________________________________________
+dropout_0 (Dropout)          (None, 482, 2)            0         
+_________________________________________________________________
+pooling_0 (MaxPooling1D)     (None, 241, 2)            0         
+_________________________________________________________________
+flatten_0 (Flatten)          (None, 482)               0         
+_________________________________________________________________
+dense (Dense)                (None, 1)                 482       
+_________________________________________________________________
+activation (Activation)      (None, 1)                 0         
+=================================================================
+Total params: 530
+Trainable params: 526
+Non-trainable params: 4
+_________________________________________________________________
+LOG:CROSS_VALIDATE: > train model [~]
+Epoch 00018: early stopping
+  1/427 [..............................] - ETA: 4:44 - loss: 0.1149 - binary_accuracy: 0.9688 39/427 [=>............................] - ETA: 0s - loss: 0.0469 - binary_accuracy: 0.9888   79/427 [====>.........................] - ETA: 0s - loss: 0.0512 - binary_accuracy: 0.9842118/427 [=======>......................] - ETA: 0s - loss: 0.0560 - binary_accuracy: 0.9833158/427 [==========>...................] - ETA: 0s - loss: 0.0584 - binary_accuracy: 0.9842198/427 [============>.................] - ETA: 0s - loss: 0.0595 - binary_accuracy: 0.9852238/427 [===============>..............] - ETA: 0s - loss: 0.0598 - binary_accuracy: 0.9860278/427 [==================>...........] - ETA: 0s - loss: 0.0591 - binary_accuracy: 0.9871318/427 [=====================>........] - ETA: 0s - loss: 0.0589 - binary_accuracy: 0.9871358/427 [========================>.....] - ETA: 0s - loss: 0.0589 - binary_accuracy: 0.9876398/427 [==========================>...] - ETA: 0s - loss: 0.0598 - binary_accuracy: 0.9872427/427 [==============================] - ETA: 0s - loss: 0.0599 - binary_accuracy: 0.9874427/427 [==============================] - 2s 3ms/step - loss: 0.0599 - binary_accuracy: 0.9874
+2023-03-10 16:32:31.653034: W tensorflow/python/util/util.cc:348] Sets are not currently considered sequences, but this may change in the future, so consider avoiding using them.
+LOG:CROSS_VALIDATE: > Completed training..
+LOG:CROSS_VALIDATE: > Accuracy on validation data: 0.9873992800712585 - Loss on validation data: 0.059938378632068634 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_sbsf_K1_0_without_4_model
+[LOG][CROSS_VALIDATE]: Saved model and weights
+LOG:RUN: > trained model [x]
+LOG:RUN: > run time: 65.69716565869749
+2023-03-10 16:32:34.400538: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-10 16:32:37.460259: I tensorflow/compiler/jit/xla_cpu_device.cc:41] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-03-10 16:32:37.461424: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcuda.so.1
+2023-03-10 16:32:37.544598: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:05:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:32:37.545748: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 1 with properties: 
+pciBusID: 0000:06:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:32:37.546862: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 2 with properties: 
+pciBusID: 0000:84:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:32:37.547968: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 3 with properties: 
+pciBusID: 0000:85:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:32:37.547994: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-10 16:32:37.550440: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-10 16:32:37.550484: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.10
+2023-03-10 16:32:37.552580: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2023-03-10 16:32:37.553119: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2023-03-10 16:32:37.555361: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2023-03-10 16:32:37.556832: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.10
+2023-03-10 16:32:37.561326: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-10 16:32:37.570075: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0, 1, 2, 3
+2023-03-10 16:32:37.570379: I tensorflow/core/platform/cpu_feature_guard.cc:142] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  SSE4.1 SSE4.2 AVX AVX2 FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2023-03-10 16:32:37.570946: I tensorflow/compiler/jit/xla_gpu_device.cc:99] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-03-10 16:32:38.082564: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:05:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:32:38.083704: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 1 with properties: 
+pciBusID: 0000:06:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:32:38.084806: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 2 with properties: 
+pciBusID: 0000:84:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:32:38.085907: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 3 with properties: 
+pciBusID: 0000:85:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:32:38.085946: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-10 16:32:38.085973: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-10 16:32:38.085992: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.10
+2023-03-10 16:32:38.086010: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2023-03-10 16:32:38.086028: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2023-03-10 16:32:38.086046: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2023-03-10 16:32:38.086064: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.10
+2023-03-10 16:32:38.086082: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-10 16:32:38.094623: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0, 1, 2, 3
+2023-03-10 16:32:38.094661: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-10 16:32:39.842291: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1261] Device interconnect StreamExecutor with strength 1 edge matrix:
+2023-03-10 16:32:39.842336: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1267]      0 1 2 3 
+2023-03-10 16:32:39.842353: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 0:   N Y Y Y 
+2023-03-10 16:32:39.842358: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 1:   Y N Y Y 
+2023-03-10 16:32:39.842362: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 2:   Y Y N Y 
+2023-03-10 16:32:39.842367: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 3:   Y Y Y N 
+2023-03-10 16:32:39.849169: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 14957 MB memory) -> physical GPU (device: 0, name: Tesla P100-SXM2-16GB, pci bus id: 0000:05:00.0, compute capability: 6.0)
+2023-03-10 16:32:39.851635: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:1 with 14957 MB memory) -> physical GPU (device: 1, name: Tesla P100-SXM2-16GB, pci bus id: 0000:06:00.0, compute capability: 6.0)
+2023-03-10 16:32:39.853984: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:2 with 14957 MB memory) -> physical GPU (device: 2, name: Tesla P100-SXM2-16GB, pci bus id: 0000:84:00.0, compute capability: 6.0)
+2023-03-10 16:32:39.856317: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:3 with 14957 MB memory) -> physical GPU (device: 3, name: Tesla P100-SXM2-16GB, pci bus id: 0000:85:00.0, compute capability: 6.0)
+2023-03-10 16:32:40.817279: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:116] None of the MLIR optimization passes are enabled (registered 2)
+2023-03-10 16:32:40.817756: I tensorflow/core/platform/profile_utils/cpu_utils.cc:112] CPU Frequency: 2400130000 Hz
+2023-03-10 16:32:41.349395: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-10 16:32:41.528806: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-10 16:32:42.223054: W tensorflow/stream_executor/gpu/asm_compiler.cc:63] Running ptxas --version returned 256
+2023-03-10 16:32:42.289098: W tensorflow/stream_executor/gpu/redzone_allocator.cc:314] Internal: ptxas exited with non-zero error code 256, output: 
+Relying on driver to perform ptx compilation. 
+Modify $PATH to customize ptxas location.
+This message will be only logged once.
+LOG:RUN: > data loaded.
+LOG:CROSS_VALIDATE: NO SIGNALS USED: 1
+>> model created.
+LOG:CROSS_VALIDATE: start LOOCV training
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+Model: "model"
+_________________________________________________________________
+Layer (type)                 Output Shape              Param #   
+=================================================================
+input_0 (InputLayer)         [(None, 501, 1)]          0         
+_________________________________________________________________
+conv_0 (Conv1D)              (None, 482, 2)            40        
+_________________________________________________________________
+activation_0 (Activation)    (None, 482, 2)            0         
+_________________________________________________________________
+batch_norm_0 (BatchNormaliza (None, 482, 2)            8         
+_________________________________________________________________
+dropout_0 (Dropout)          (None, 482, 2)            0         
+_________________________________________________________________
+pooling_0 (MaxPooling1D)     (None, 241, 2)            0         
+_________________________________________________________________
+flatten_0 (Flatten)          (None, 482)               0         
+_________________________________________________________________
+dense (Dense)                (None, 1)                 482       
+_________________________________________________________________
+activation (Activation)      (None, 1)                 0         
+=================================================================
+Total params: 530
+Trainable params: 526
+Non-trainable params: 4
+_________________________________________________________________
+LOG:CROSS_VALIDATE: > train model [~]
+Epoch 00020: early stopping
+  1/430 [..............................] - ETA: 4:04 - loss: 0.0191 - binary_accuracy: 1.0000 49/430 [==>...........................] - ETA: 0s - loss: 0.0423 - binary_accuracy: 0.9892   99/430 [=====>........................] - ETA: 0s - loss: 0.0462 - binary_accuracy: 0.9877148/430 [=========>....................] - ETA: 0s - loss: 0.0441 - binary_accuracy: 0.9875198/430 [============>.................] - ETA: 0s - loss: 0.0436 - binary_accuracy: 0.9878248/430 [================>.............] - ETA: 0s - loss: 0.0413 - binary_accuracy: 0.9892298/430 [===================>..........] - ETA: 0s - loss: 0.0400 - binary_accuracy: 0.9896348/430 [=======================>......] - ETA: 0s - loss: 0.0392 - binary_accuracy: 0.9900398/430 [==========================>...] - ETA: 0s - loss: 0.0386 - binary_accuracy: 0.9905430/430 [==============================] - ETA: 0s - loss: 0.0386 - binary_accuracy: 0.9906430/430 [==============================] - 2s 2ms/step - loss: 0.0386 - binary_accuracy: 0.9906
+2023-03-10 16:33:50.515103: W tensorflow/python/util/util.cc:348] Sets are not currently considered sequences, but this may change in the future, so consider avoiding using them.
+LOG:CROSS_VALIDATE: > Completed training..
+LOG:CROSS_VALIDATE: > Accuracy on validation data: 0.9906065464019775 - Loss on validation data: 0.03859880194067955 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_sbsf_K1_0_without_5_model
+[LOG][CROSS_VALIDATE]: Saved model and weights
+LOG:RUN: > trained model [x]
+LOG:RUN: > run time: 74.02049486339092
+2023-03-10 16:33:53.187366: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-10 16:33:56.037990: I tensorflow/compiler/jit/xla_cpu_device.cc:41] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-03-10 16:33:56.039133: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcuda.so.1
+2023-03-10 16:33:56.122229: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:05:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:33:56.123367: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 1 with properties: 
+pciBusID: 0000:06:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:33:56.124476: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 2 with properties: 
+pciBusID: 0000:84:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:33:56.125576: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 3 with properties: 
+pciBusID: 0000:85:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:33:56.125602: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-10 16:33:56.128125: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-10 16:33:56.128169: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.10
+2023-03-10 16:33:56.130370: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2023-03-10 16:33:56.130910: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2023-03-10 16:33:56.133186: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2023-03-10 16:33:56.134569: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.10
+2023-03-10 16:33:56.138999: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-10 16:33:56.147720: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0, 1, 2, 3
+2023-03-10 16:33:56.148017: I tensorflow/core/platform/cpu_feature_guard.cc:142] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  SSE4.1 SSE4.2 AVX AVX2 FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2023-03-10 16:33:56.148570: I tensorflow/compiler/jit/xla_gpu_device.cc:99] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-03-10 16:33:56.663381: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:05:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:33:56.664507: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 1 with properties: 
+pciBusID: 0000:06:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:33:56.665606: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 2 with properties: 
+pciBusID: 0000:84:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:33:56.666704: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 3 with properties: 
+pciBusID: 0000:85:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:33:56.666743: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-10 16:33:56.666770: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-10 16:33:56.666789: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.10
+2023-03-10 16:33:56.666807: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2023-03-10 16:33:56.666824: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2023-03-10 16:33:56.666842: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2023-03-10 16:33:56.666860: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.10
+2023-03-10 16:33:56.666878: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-10 16:33:56.675441: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0, 1, 2, 3
+2023-03-10 16:33:56.675479: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-10 16:33:58.416461: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1261] Device interconnect StreamExecutor with strength 1 edge matrix:
+2023-03-10 16:33:58.416505: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1267]      0 1 2 3 
+2023-03-10 16:33:58.416519: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 0:   N Y Y Y 
+2023-03-10 16:33:58.416524: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 1:   Y N Y Y 
+2023-03-10 16:33:58.416528: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 2:   Y Y N Y 
+2023-03-10 16:33:58.416532: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 3:   Y Y Y N 
+2023-03-10 16:33:58.423350: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 14957 MB memory) -> physical GPU (device: 0, name: Tesla P100-SXM2-16GB, pci bus id: 0000:05:00.0, compute capability: 6.0)
+2023-03-10 16:33:58.425696: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:1 with 14957 MB memory) -> physical GPU (device: 1, name: Tesla P100-SXM2-16GB, pci bus id: 0000:06:00.0, compute capability: 6.0)
+2023-03-10 16:33:58.428040: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:2 with 14957 MB memory) -> physical GPU (device: 2, name: Tesla P100-SXM2-16GB, pci bus id: 0000:84:00.0, compute capability: 6.0)
+2023-03-10 16:33:58.430370: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:3 with 14957 MB memory) -> physical GPU (device: 3, name: Tesla P100-SXM2-16GB, pci bus id: 0000:85:00.0, compute capability: 6.0)
+2023-03-10 16:33:59.414049: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:116] None of the MLIR optimization passes are enabled (registered 2)
+2023-03-10 16:33:59.414516: I tensorflow/core/platform/profile_utils/cpu_utils.cc:112] CPU Frequency: 2400130000 Hz
+2023-03-10 16:33:59.943073: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-10 16:34:00.125558: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-10 16:34:00.817168: W tensorflow/stream_executor/gpu/asm_compiler.cc:63] Running ptxas --version returned 256
+2023-03-10 16:34:00.883117: W tensorflow/stream_executor/gpu/redzone_allocator.cc:314] Internal: ptxas exited with non-zero error code 256, output: 
+Relying on driver to perform ptx compilation. 
+Modify $PATH to customize ptxas location.
+This message will be only logged once.
+LOG:RUN: > data loaded.
+LOG:CROSS_VALIDATE: NO SIGNALS USED: 1
+LOG:CROSS_VALIDATE: start LOOCV training
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+Model: "model"
+_________________________________________________________________
+Layer (type)                 Output Shape              Param #   
+=================================================================
+input_0 (InputLayer)         [(None, 501, 1)]          0         
+_________________________________________________________________
+conv_01 (Conv1D)             (None, 482, 2)            40        
+_________________________________________________________________
+activation_01 (Activation)   (None, 482, 2)            0         
+_________________________________________________________________
+batch_norm_01 (BatchNormaliz (None, 482, 2)            8         
+_________________________________________________________________
+dropout_01 (Dropout)         (None, 482, 2)            0         
+_________________________________________________________________
+pooling_01 (MaxPooling1D)    (None, 241, 2)            0         
+_________________________________________________________________
+flatten_01 (Flatten)         (None, 482)               0         
+_________________________________________________________________
+dense (Dense)                (None, 1)                 482       
+_________________________________________________________________
+activation (Activation)      (None, 1)                 0         
+=================================================================
+Total params: 530
+Trainable params: 526
+Non-trainable params: 4
+_________________________________________________________________
+LOG:CROSS_VALIDATE: > train model [~]
+Epoch 00018: early stopping
+  1/427 [..............................] - ETA: 4:45 - loss: 0.1155 - binary_accuracy: 0.9688 39/427 [=>............................] - ETA: 0s - loss: 0.0466 - binary_accuracy: 0.9880   78/427 [====>.........................] - ETA: 0s - loss: 0.0505 - binary_accuracy: 0.9836117/427 [=======>......................] - ETA: 0s - loss: 0.0565 - binary_accuracy: 0.9821156/427 [=========>....................] - ETA: 0s - loss: 0.0589 - binary_accuracy: 0.9834195/427 [============>.................] - ETA: 0s - loss: 0.0600 - binary_accuracy: 0.9846234/427 [===============>..............] - ETA: 0s - loss: 0.0606 - binary_accuracy: 0.9852273/427 [==================>...........] - ETA: 0s - loss: 0.0599 - binary_accuracy: 0.9859312/427 [====================>.........] - ETA: 0s - loss: 0.0598 - binary_accuracy: 0.9861352/427 [=======================>......] - ETA: 0s - loss: 0.0601 - binary_accuracy: 0.9864392/427 [==========================>...] - ETA: 0s - loss: 0.0612 - binary_accuracy: 0.9860427/427 [==============================] - ETA: 0s - loss: 0.0613 - binary_accuracy: 0.9862427/427 [==============================] - 2s 3ms/step - loss: 0.0613 - binary_accuracy: 0.9862
+2023-03-10 16:35:01.679467: W tensorflow/python/util/util.cc:348] Sets are not currently considered sequences, but this may change in the future, so consider avoiding using them.
+LOG:CROSS_VALIDATE: > Completed training..
+LOG:CROSS_VALIDATE: > Accuracy on validation data: 0.9862270951271057 - Loss on validation data: 0.06130954250693321 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_kbsf_K1_0_without_4_model
+[LOG][CROSS_VALIDATE]: Saved model and weights
+LOG:RUN: > trained model [x]
+LOG:RUN: > run time: 66.60487791337073
+2023-03-10 16:35:04.363182: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-10 16:35:07.215987: I tensorflow/compiler/jit/xla_cpu_device.cc:41] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-03-10 16:35:07.217149: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcuda.so.1
+2023-03-10 16:35:07.302154: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:05:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:35:07.303293: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 1 with properties: 
+pciBusID: 0000:06:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:35:07.304401: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 2 with properties: 
+pciBusID: 0000:84:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:35:07.305500: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 3 with properties: 
+pciBusID: 0000:85:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:35:07.305526: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-10 16:35:07.307998: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-10 16:35:07.308043: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.10
+2023-03-10 16:35:07.310268: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2023-03-10 16:35:07.310863: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2023-03-10 16:35:07.313156: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2023-03-10 16:35:07.314538: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.10
+2023-03-10 16:35:07.318967: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-10 16:35:07.327637: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0, 1, 2, 3
+2023-03-10 16:35:07.327933: I tensorflow/core/platform/cpu_feature_guard.cc:142] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  SSE4.1 SSE4.2 AVX AVX2 FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2023-03-10 16:35:07.328480: I tensorflow/compiler/jit/xla_gpu_device.cc:99] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-03-10 16:35:07.842717: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:05:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:35:07.843851: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 1 with properties: 
+pciBusID: 0000:06:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:35:07.844953: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 2 with properties: 
+pciBusID: 0000:84:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:35:07.846047: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 3 with properties: 
+pciBusID: 0000:85:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 16:35:07.846086: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-10 16:35:07.846112: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-10 16:35:07.846131: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.10
+2023-03-10 16:35:07.846151: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2023-03-10 16:35:07.846170: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2023-03-10 16:35:07.846189: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2023-03-10 16:35:07.846208: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.10
+2023-03-10 16:35:07.846226: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-10 16:35:07.854702: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0, 1, 2, 3
+2023-03-10 16:35:07.854744: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-10 16:35:09.594910: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1261] Device interconnect StreamExecutor with strength 1 edge matrix:
+2023-03-10 16:35:09.594955: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1267]      0 1 2 3 
+2023-03-10 16:35:09.594969: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 0:   N Y Y Y 
+2023-03-10 16:35:09.594973: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 1:   Y N Y Y 
+2023-03-10 16:35:09.594978: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 2:   Y Y N Y 
+2023-03-10 16:35:09.594982: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 3:   Y Y Y N 
+2023-03-10 16:35:09.601891: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 14957 MB memory) -> physical GPU (device: 0, name: Tesla P100-SXM2-16GB, pci bus id: 0000:05:00.0, compute capability: 6.0)
+2023-03-10 16:35:09.604316: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:1 with 14957 MB memory) -> physical GPU (device: 1, name: Tesla P100-SXM2-16GB, pci bus id: 0000:06:00.0, compute capability: 6.0)
+2023-03-10 16:35:09.606659: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:2 with 14957 MB memory) -> physical GPU (device: 2, name: Tesla P100-SXM2-16GB, pci bus id: 0000:84:00.0, compute capability: 6.0)
+2023-03-10 16:35:09.609005: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:3 with 14957 MB memory) -> physical GPU (device: 3, name: Tesla P100-SXM2-16GB, pci bus id: 0000:85:00.0, compute capability: 6.0)
+2023-03-10 16:35:10.596965: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:116] None of the MLIR optimization passes are enabled (registered 2)
+2023-03-10 16:35:10.597437: I tensorflow/core/platform/profile_utils/cpu_utils.cc:112] CPU Frequency: 2400130000 Hz
+2023-03-10 16:35:11.127449: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-10 16:35:11.309807: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-10 16:35:12.005023: W tensorflow/stream_executor/gpu/asm_compiler.cc:63] Running ptxas --version returned 256
+2023-03-10 16:35:12.071169: W tensorflow/stream_executor/gpu/redzone_allocator.cc:314] Internal: ptxas exited with non-zero error code 256, output: 
+Relying on driver to perform ptx compilation. 
+Modify $PATH to customize ptxas location.
+This message will be only logged once.
+LOG:RUN: > data loaded.
+LOG:CROSS_VALIDATE: NO SIGNALS USED: 1
+LOG:CROSS_VALIDATE: start LOOCV training
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+Model: "model"
+_________________________________________________________________
+Layer (type)                 Output Shape              Param #   
+=================================================================
+input_0 (InputLayer)         [(None, 501, 1)]          0         
+_________________________________________________________________
+conv_01 (Conv1D)             (None, 482, 2)            40        
+_________________________________________________________________
+activation_01 (Activation)   (None, 482, 2)            0         
+_________________________________________________________________
+batch_norm_01 (BatchNormaliz (None, 482, 2)            8         
+_________________________________________________________________
+dropout_01 (Dropout)         (None, 482, 2)            0         
+_________________________________________________________________
+pooling_01 (MaxPooling1D)    (None, 241, 2)            0         
+_________________________________________________________________
+flatten_01 (Flatten)         (None, 482)               0         
+_________________________________________________________________
+dense (Dense)                (None, 1)                 482       
+_________________________________________________________________
+activation (Activation)      (None, 1)                 0         
+=================================================================
+Total params: 530
+Trainable params: 526
+Non-trainable params: 4
+_________________________________________________________________
+LOG:CROSS_VALIDATE: > train model [~]
+Epoch 00019: early stopping
+  1/430 [..............................] - ETA: 4:05 - loss: 0.0222 - binary_accuracy: 1.0000 49/430 [==>...........................] - ETA: 0s - loss: 0.0439 - binary_accuracy: 0.9904   98/430 [=====>........................] - ETA: 0s - loss: 0.0486 - binary_accuracy: 0.9872147/430 [=========>....................] - ETA: 0s - loss: 0.0462 - binary_accuracy: 0.9870196/430 [============>.................] - ETA: 0s - loss: 0.0459 - binary_accuracy: 0.9868245/430 [================>.............] - ETA: 0s - loss: 0.0436 - binary_accuracy: 0.9879294/430 [===================>..........] - ETA: 0s - loss: 0.0419 - binary_accuracy: 0.9885343/430 [======================>.......] - ETA: 0s - loss: 0.0407 - binary_accuracy: 0.9891392/430 [==========================>...] - ETA: 0s - loss: 0.0401 - binary_accuracy: 0.9896430/430 [==============================] - ETA: 0s - loss: 0.0399 - binary_accuracy: 0.9898430/430 [==============================] - 2s 2ms/step - loss: 0.0399 - binary_accuracy: 0.9898
+2023-03-10 16:36:17.931338: W tensorflow/python/util/util.cc:348] Sets are not currently considered sequences, but this may change in the future, so consider avoiding using them.
+LOG:CROSS_VALIDATE: > Completed training..
+LOG:CROSS_VALIDATE: > Accuracy on validation data: 0.9898055791854858 - Loss on validation data: 0.039927512407302856 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_kbsf_K1_0_without_5_model
+[LOG][CROSS_VALIDATE]: Saved model and weights
+LOG:RUN: > trained model [x]
+LOG:RUN: > run time: 71.67855139449239
+LOG:GET_LAST_TRAINING: Exception occourd: 'excluded'
+LOG:MAIN: Last model number: None
+LOG:MAIN: Last channels: None
+LOG:MAIN: Last excluded: None
+LOG:MAIN: First training. Resetting all starting points.
+============================================================
+LOG:MAIN: STARTING TRAININGS with 0;0;0
+============================================================
+LOG:MAIN: saving config.py to train folder for backup
+LOG:MAIN:INFO: chandra_basic
+LOG:MAIN:INFO: Channels=[0]
+LOG:MAIN:INFO: Excluded number: 4
+============================================================
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_basic.py'>) with channels [0] (#1) and excluded 4
+
+============================================================
+LOG:MAIN: writing to csv model_index;[0];4
+LOG:MAIN:INFO: Excluded number: 5
+============================================================
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_basic.py'>) with channels [0] (#1) and excluded 5
+
+============================================================
+LOG:MAIN: writing to csv model_index;[0];5
+LOG:MAIN:INFO: chandra_sbsf
+LOG:MAIN:INFO: Channels=[0]
+LOG:MAIN:INFO: Excluded number: 4
+============================================================
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_sbsf.py'>) with channels [0] (#1) and excluded 4
+
+============================================================
+LOG:MAIN: writing to csv model_index;[0];4
+LOG:MAIN:INFO: Excluded number: 5
+============================================================
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_sbsf.py'>) with channels [0] (#1) and excluded 5
+
+============================================================
+LOG:MAIN: writing to csv model_index;[0];5
+LOG:MAIN:INFO: chandra_kbsf
+LOG:MAIN:INFO: Channels=[0]
+LOG:MAIN:INFO: Excluded number: 4
+============================================================
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_kbsf.py'>) with channels [0] (#1) and excluded 4
+
+============================================================
+LOG:MAIN: writing to csv model_index;[0];4
+LOG:MAIN:INFO: Excluded number: 5
+============================================================
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_kbsf.py'>) with channels [0] (#1) and excluded 5
+
+============================================================
+LOG:MAIN: writing to csv model_index;[0];5
+LOG:MAIN:INFO: All done.
+
+
+LOG:Timestamp: DATE:  2023-03-10   TIME:  16:36:19 
+
+

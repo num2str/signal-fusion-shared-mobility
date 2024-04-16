@@ -1,0 +1,86 @@
+
+
+LOG:Timestamp: DATE:  2023-03-23   TIME:  10:29:27 
+
+
+2023-03-23 10:29:28.533380: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+MAIN: ===========> Testing data ../../../../../work/y0088166/data/merged/0006_16.02-in_ruhe-alex_print.npy
+num_rows = 450002
+WIN_SLICER: => generating snippets.
+../../../../../work/y0088166/data/merged/0006_16.02-in_ruhe-alex_print.npy
+match = ['../../../../../work/y0088166/data/annotations/0006_16.02-in_ruhe-alex_print_peaks_staple.npy']
+MAIN: ===========> Testing data ../../../../../work/y0088166/data/merged/0013_28.02-in_ruhe-cora_plux.npy
+num_rows = 450002
+WIN_SLICER: => generating snippets.
+../../../../../work/y0088166/data/merged/0013_28.02-in_ruhe-cora_plux.npy
+match = ['../../../../../work/y0088166/data/annotations/0013_28.02-in_ruhe-cora_plux_peaks_staple.npy']
+MAIN: ===========> Testing data ../../../../../work/y0088166/data/merged/0007_24.02-VP-julian_draht.npy
+num_rows = 450002
+WIN_SLICER: => generating snippets.
+../../../../../work/y0088166/data/merged/0007_24.02-VP-julian_draht.npy
+match = ['../../../../../work/y0088166/data/annotations/0007_24.02-VP-julian_draht_peaks_staple.npy']
+MAIN: ===========> Testing data ../../../../../work/y0088166/data/merged/0010_24.02-VP-kathi_plux.npy
+num_rows = 450002
+WIN_SLICER: => generating snippets.
+../../../../../work/y0088166/data/merged/0010_24.02-VP-kathi_plux.npy
+match = ['../../../../../work/y0088166/data/annotations/0010_24.02-VP-kathi_plux_peaks_staple.npy']
+MAIN: ===========> Testing data ../../../../../work/y0088166/data/merged/0011_24.02-VP-kathi_print.npy
+num_rows = 450002
+WIN_SLICER: => generating snippets.
+../../../../../work/y0088166/data/merged/0011_24.02-VP-kathi_print.npy
+match = ['../../../../../work/y0088166/data/annotations/0011_24.02-VP-kathi_print_peaks_staple.npy']
+MAIN: ===========> Testing data ../../../../../work/y0088166/data/merged/0004_16.02-in_ruhe-alex_draht.npy
+num_rows = 450002
+WIN_SLICER: => generating snippets.
+../../../../../work/y0088166/data/merged/0004_16.02-in_ruhe-alex_draht.npy
+match = ['../../../../../work/y0088166/data/annotations/0004_16.02-in_ruhe-alex_draht_peaks_staple.npy']
+MAIN: ===========> Testing data ../../../../../work/y0088166/data/merged/0000_15.02-VP-alex_draht.npy
+num_rows = 450002
+WIN_SLICER: => generating snippets.
+../../../../../work/y0088166/data/merged/0000_15.02-VP-alex_draht.npy
+match = ['../../../../../work/y0088166/data/annotations/0000_15.02-VP-alex_draht_peaks_staple.npy']
+MAIN: ===========> Testing data ../../../../../work/y0088166/data/merged/0001_15.02-VP-alex_plux.npy
+num_rows = 450002
+WIN_SLICER: => generating snippets.
+../../../../../work/y0088166/data/merged/0001_15.02-VP-alex_plux.npy
+match = ['../../../../../work/y0088166/data/annotations/0001_15.02-VP-alex_plux_peaks_staple.npy']
+MAIN: ===========> Testing data ../../../../../work/y0088166/data/merged/0014_28.02-in_ruhe-cora_print.npy
+num_rows = 450002
+WIN_SLICER: => generating snippets.
+../../../../../work/y0088166/data/merged/0014_28.02-in_ruhe-cora_print.npy
+match = ['../../../../../work/y0088166/data/annotations/0014_28.02-in_ruhe-cora_print_peaks_staple.npy']
+MAIN: ===========> Testing data ../../../../../work/y0088166/data/merged/0009_24.02-VP-kathi_draht.npy
+num_rows = 450002
+WIN_SLICER: => generating snippets.
+../../../../../work/y0088166/data/merged/0009_24.02-VP-kathi_draht.npy
+match = ['../../../../../work/y0088166/data/annotations/0009_24.02-VP-kathi_draht_peaks_staple.npy']
+MAIN: ===========> Testing data ../../../../../work/y0088166/data/merged/0008_24.02-VP-julian_print.npy
+num_rows = 450002
+WIN_SLICER: => generating snippets.
+../../../../../work/y0088166/data/merged/0008_24.02-VP-julian_print.npy
+match = ['../../../../../work/y0088166/data/annotations/0008_24.02-VP-julian_print_peaks_staple.npy']
+MAIN: ===========> Testing data ../../../../../work/y0088166/data/merged/0003_15.02-VP-julian_plux.npy
+num_rows = 450002
+WIN_SLICER: => generating snippets.
+../../../../../work/y0088166/data/merged/0003_15.02-VP-julian_plux.npy
+match = ['../../../../../work/y0088166/data/annotations/0003_15.02-VP-julian_plux_peaks_staple.npy']
+MAIN: ===========> Testing data ../../../../../work/y0088166/data/merged/0002_15.02-VP-alex_print.npy
+num_rows = 450002
+WIN_SLICER: => generating snippets.
+../../../../../work/y0088166/data/merged/0002_15.02-VP-alex_print.npy
+match = ['../../../../../work/y0088166/data/annotations/0002_15.02-VP-alex_print_peaks_staple.npy']
+MAIN: ===========> Testing data ../../../../../work/y0088166/data/merged/0005_16.02-in_ruhe-alex_plux.npy
+num_rows = 450002
+WIN_SLICER: => generating snippets.
+../../../../../work/y0088166/data/merged/0005_16.02-in_ruhe-alex_plux.npy
+match = ['../../../../../work/y0088166/data/annotations/0005_16.02-in_ruhe-alex_plux_peaks_staple.npy']
+MAIN: ===========> Testing data ../../../../../work/y0088166/data/merged/0012_28.02-in_ruhe-cora_draht.npy
+num_rows = 450002
+WIN_SLICER: => generating snippets.
+../../../../../work/y0088166/data/merged/0012_28.02-in_ruhe-cora_draht.npy
+match = ['../../../../../work/y0088166/data/annotations/0012_28.02-in_ruhe-cora_draht_peaks_staple.npy']
+
+
+LOG:Timestamp: DATE:  2023-03-23   TIME:  10:29:47 
+
+

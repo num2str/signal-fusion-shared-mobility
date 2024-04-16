@@ -1,0 +1,25 @@
+cat: cheatsheet: No such file or directory
+> INIT.
+/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/preprocessing/data/merged/motion/
+> FILES COLLECTED.
+[]
+
+#----- GENERAL META DATA -----#
+TRAIN FILES: []
+RECORD TYPE: motion
+NO SIGNALS: 2
+SEGMENT LENGTH: 501
+OVERLAP TRAIN: 100
+OVERLAP TEST: 50
+
+#----- GENERATING TEST DATA -----#
+Traceback (most recent call last):
+  File "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/preprocessing/preprocessing.py", line 439, in <module>
+    run(p.record_type, p.train, p.test)
+  File "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/preprocessing/preprocessing.py", line 422, in run
+    start(all_data_files, all_ant_files, r_type, train, test)
+  File "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/preprocessing/preprocessing.py", line 372, in start
+    x_all, y_all, hb = process_data(test_data, annotation_data, OVERLAP[1], train_data_names, True)
+  File "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/preprocessing/preprocessing.py", line 306, in process_data
+    return x_all, y_all, beats
+UnboundLocalError: local variable 'beats' referenced before assignment

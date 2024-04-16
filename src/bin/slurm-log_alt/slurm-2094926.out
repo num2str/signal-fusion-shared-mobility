@@ -1,0 +1,277 @@
+cat: cheatsheet: No such file or directory
+
+
+LOG:Timestamp: DATE:  2023-03-10   TIME:  15:06:38 
+
+
+2023-03-10 15:06:39.736931: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-10 15:06:42.091453: I tensorflow/compiler/jit/xla_cpu_device.cc:41] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-03-10 15:06:42.092665: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcuda.so.1
+2023-03-10 15:06:42.177101: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:05:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 15:06:42.178257: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 1 with properties: 
+pciBusID: 0000:06:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 15:06:42.179389: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 2 with properties: 
+pciBusID: 0000:84:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 15:06:42.180533: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 3 with properties: 
+pciBusID: 0000:85:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 15:06:42.180559: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-10 15:06:42.720653: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-10 15:06:42.720720: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.10
+2023-03-10 15:06:43.009881: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2023-03-10 15:06:43.080545: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2023-03-10 15:06:43.384420: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2023-03-10 15:06:43.669952: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.10
+2023-03-10 15:06:44.302999: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-10 15:06:44.312081: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0, 1, 2, 3
+2023-03-10 15:06:44.312428: I tensorflow/core/platform/cpu_feature_guard.cc:142] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  SSE4.1 SSE4.2 AVX AVX2 FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2023-03-10 15:06:44.312974: I tensorflow/compiler/jit/xla_gpu_device.cc:99] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-03-10 15:06:44.822641: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:05:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 15:06:44.823771: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 1 with properties: 
+pciBusID: 0000:06:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 15:06:44.824873: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 2 with properties: 
+pciBusID: 0000:84:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 15:06:44.825977: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 3 with properties: 
+pciBusID: 0000:85:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 15:06:44.826016: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-10 15:06:44.826042: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-10 15:06:44.826061: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.10
+2023-03-10 15:06:44.826079: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2023-03-10 15:06:44.826096: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2023-03-10 15:06:44.826114: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2023-03-10 15:06:44.826131: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.10
+2023-03-10 15:06:44.826149: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-10 15:06:44.834664: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0, 1, 2, 3
+2023-03-10 15:06:44.834702: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-10 15:06:46.579262: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1261] Device interconnect StreamExecutor with strength 1 edge matrix:
+2023-03-10 15:06:46.579305: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1267]      0 1 2 3 
+2023-03-10 15:06:46.579322: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 0:   N Y Y Y 
+2023-03-10 15:06:46.579327: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 1:   Y N Y Y 
+2023-03-10 15:06:46.579331: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 2:   Y Y N Y 
+2023-03-10 15:06:46.579335: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 3:   Y Y Y N 
+2023-03-10 15:06:46.586144: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 14957 MB memory) -> physical GPU (device: 0, name: Tesla P100-SXM2-16GB, pci bus id: 0000:05:00.0, compute capability: 6.0)
+2023-03-10 15:06:46.588563: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:1 with 14957 MB memory) -> physical GPU (device: 1, name: Tesla P100-SXM2-16GB, pci bus id: 0000:06:00.0, compute capability: 6.0)
+2023-03-10 15:06:46.590902: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:2 with 14957 MB memory) -> physical GPU (device: 2, name: Tesla P100-SXM2-16GB, pci bus id: 0000:84:00.0, compute capability: 6.0)
+2023-03-10 15:06:46.593259: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:3 with 14957 MB memory) -> physical GPU (device: 3, name: Tesla P100-SXM2-16GB, pci bus id: 0000:85:00.0, compute capability: 6.0)
+2023-03-10 15:06:53.188166: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:196] None of the MLIR optimization passes are enabled (registered 0 passes)
+2023-03-10 15:06:53.198560: I tensorflow/core/platform/profile_utils/cpu_utils.cc:112] CPU Frequency: 2400130000 Hz
+2023-03-10 15:06:53.620639: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-10 15:06:54.158839: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-10 15:06:57.837298: W tensorflow/stream_executor/gpu/asm_compiler.cc:63] Running ptxas --version returned 256
+2023-03-10 15:06:57.902401: W tensorflow/stream_executor/gpu/redzone_allocator.cc:314] Internal: ptxas exited with non-zero error code 256, output: 
+Relying on driver to perform ptx compilation. 
+Modify $PATH to customize ptxas location.
+This message will be only logged once.
+/home/y0088166/miniconda3/envs/tf-gpu/lib/python3.9/site-packages/tensorflow/python/keras/engine/training.py:2325: UserWarning: `Model.state_updates` will be removed in a future version. This property should not be used in TensorFlow 2.0, as `updates` are applied automatically.
+  warnings.warn('`Model.state_updates` will be removed in a future version. '
+2023-03-10 15:08:06.287449: W tensorflow/python/util/util.cc:348] Sets are not currently considered sequences, but this may change in the future, so consider avoiding using them.
+2023-03-10 15:08:07.267333: I tensorflow/compiler/jit/xla_gpu_device.cc:99] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-03-10 15:08:07.268105: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:05:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 15:08:07.269215: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 1 with properties: 
+pciBusID: 0000:06:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 15:08:07.270316: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 2 with properties: 
+pciBusID: 0000:84:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 15:08:07.271410: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 3 with properties: 
+pciBusID: 0000:85:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-10 15:08:07.271451: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-10 15:08:07.271479: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-10 15:08:07.271497: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.10
+2023-03-10 15:08:07.271516: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2023-03-10 15:08:07.271534: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2023-03-10 15:08:07.271553: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2023-03-10 15:08:07.271571: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.10
+2023-03-10 15:08:07.271590: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-10 15:08:07.279009: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0, 1, 2, 3
+2023-03-10 15:08:07.279072: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1261] Device interconnect StreamExecutor with strength 1 edge matrix:
+2023-03-10 15:08:07.279079: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1267]      0 1 2 3 
+2023-03-10 15:08:07.279085: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 0:   N Y Y Y 
+2023-03-10 15:08:07.279089: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 1:   Y N Y Y 
+2023-03-10 15:08:07.279097: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 2:   Y Y N Y 
+2023-03-10 15:08:07.279101: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 3:   Y Y Y N 
+2023-03-10 15:08:07.283309: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 14957 MB memory) -> physical GPU (device: 0, name: Tesla P100-SXM2-16GB, pci bus id: 0000:05:00.0, compute capability: 6.0)
+2023-03-10 15:08:07.284338: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:1 with 14957 MB memory) -> physical GPU (device: 1, name: Tesla P100-SXM2-16GB, pci bus id: 0000:06:00.0, compute capability: 6.0)
+2023-03-10 15:08:07.285364: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:2 with 14957 MB memory) -> physical GPU (device: 2, name: Tesla P100-SXM2-16GB, pci bus id: 0000:84:00.0, compute capability: 6.0)
+2023-03-10 15:08:07.286462: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:3 with 14957 MB memory) -> physical GPU (device: 3, name: Tesla P100-SXM2-16GB, pci bus id: 0000:85:00.0, compute capability: 6.0)
+LOG:GET_LAST_TRAINING: Exception occourd: 'excluded'
+LOG:MAIN: Last model number: None
+LOG:MAIN: Last channels: None
+LOG:MAIN: Last excluded: None
+LOG:MAIN: First training. Resetting all starting points.
+============================================================
+LOG:MAIN: STARTING TRAININGS with 0;0;0
+============================================================
+LOG:MAIN: saving config.py to train folder for backup
+LOG:MAIN:INFO: chandra_basic
+LOG:MAIN:INFO: Channels=[0]
+LOG:MAIN:INFO: Excluded number: 4
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_basic.py'>) with channels [0] (#1) and excluded 4
+
+LOG:RUN: > data loaded.
+LOG:CROSS_VALIDATE: NO SIGNALS USED: 1
+LOG:CROSS_VALIDATE: start LOOCV training
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(54598, 501, 1)
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(13650, 501, 1)
+Model: "model"
+_________________________________________________________________
+Layer (type)                 Output Shape              Param #   
+=================================================================
+input_1 (InputLayer)         [(None, 501, 1)]          0         
+_________________________________________________________________
+conv1d (Conv1D)              (None, 482, 2)            40        
+_________________________________________________________________
+activation (Activation)      (None, 482, 2)            0         
+_________________________________________________________________
+batch_normalization (BatchNo (None, 482, 2)            8         
+_________________________________________________________________
+dropout (Dropout)            (None, 482, 2)            0         
+_________________________________________________________________
+max_pooling1d (MaxPooling1D) (None, 241, 2)            0         
+_________________________________________________________________
+flatten (Flatten)            (None, 482)               0         
+_________________________________________________________________
+dense (Dense)                (None, 1)                 482       
+_________________________________________________________________
+activation_1 (Activation)    (None, 1)                 0         
+=================================================================
+Total params: 530
+Trainable params: 526
+Non-trainable params: 4
+_________________________________________________________________
+LOG:CROSS_VALIDATE: > train model [~]
+Epoch 00019: early stopping
+LOG:CROSS_VALIDATE: > Completed training..
+LOG:CROSS_VALIDATE: > Accuracy on validation data: 0.9852014780044556 - Loss on validation data: 0.0594974738970781 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_basic_K1_0_without_4_model
+[LOG][CROSS_VALIDATE]: Saved model and weights
+LOG:RUN: > trained model [x]
+LOG:RUN: > run time: 85.12567008659244
+LOG:MAIN: writing to csv model_index;[0];4
+LOG:MAIN:INFO: Excluded number: 5
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_basic.py'>) with channels [0] (#1) and excluded 5
+
+LOG:RUN: > data loaded.
+LOG:CROSS_VALIDATE: NO SIGNALS USED: 1
+LOG:CROSS_VALIDATE: start LOOCV training
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(54931, 501, 1)
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(13733, 501, 1)
+Model: "model"
+_________________________________________________________________
+Layer (type)                 Output Shape              Param #   
+=================================================================
+input_1 (InputLayer)         [(None, 501, 1)]          0         
+_________________________________________________________________
+conv1d (Conv1D)              (None, 482, 2)            40        
+_________________________________________________________________
+activation (Activation)      (None, 482, 2)            0         
+_________________________________________________________________
+batch_normalization (BatchNo (None, 482, 2)            8         
+_________________________________________________________________
+dropout (Dropout)            (None, 482, 2)            0         
+_________________________________________________________________
+max_pooling1d (MaxPooling1D) (None, 241, 2)            0         
+_________________________________________________________________
+flatten (Flatten)            (None, 482)               0         
+_________________________________________________________________
+dense (Dense)                (None, 1)                 482       
+_________________________________________________________________
+activation_1 (Activation)    (None, 1)                 0         
+=================================================================
+Total params: 530
+Trainable params: 526
+Non-trainable params: 4
+_________________________________________________________________
+LOG:CROSS_VALIDATE: > train model [~]
+Traceback (most recent call last):
+  File "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/bin/loo.py", line 279, in <module>
+    main()
+  File "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/bin/loo.py", line 264, in main
+    run(model, channels)
+  File "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/bin/loo.py", line 166, in run
+    cross_validate(model, x, y, channels)
+  File "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/bin/loo.py", line 92, in cross_validate
+    fit_model, history = cnn_functions.train_model(
+  File "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/bin/cnn_functions.py", line 33, in train_model
+    history = model.fit(
+  File "/home/y0088166/miniconda3/envs/tf-gpu/lib/python3.9/site-packages/tensorflow/python/keras/engine/training_v1.py", line 789, in fit
+    return func.fit(
+  File "/home/y0088166/miniconda3/envs/tf-gpu/lib/python3.9/site-packages/tensorflow/python/keras/engine/training_arrays_v1.py", line 647, in fit
+    return fit_loop(
+  File "/home/y0088166/miniconda3/envs/tf-gpu/lib/python3.9/site-packages/tensorflow/python/keras/engine/training_arrays_v1.py", line 185, in model_iteration
+    f = _make_execution_function(model, mode)
+  File "/home/y0088166/miniconda3/envs/tf-gpu/lib/python3.9/site-packages/tensorflow/python/keras/engine/training_arrays_v1.py", line 555, in _make_execution_function
+    return model._make_execution_function(mode)
+  File "/home/y0088166/miniconda3/envs/tf-gpu/lib/python3.9/site-packages/tensorflow/python/keras/engine/training_v1.py", line 2078, in _make_execution_function
+    self._make_train_function()
+  File "/home/y0088166/miniconda3/envs/tf-gpu/lib/python3.9/site-packages/tensorflow/python/keras/engine/training_v1.py", line 2009, in _make_train_function
+    updates = self.optimizer.get_updates(
+  File "/home/y0088166/miniconda3/envs/tf-gpu/lib/python3.9/site-packages/tensorflow/python/keras/optimizer_v2/optimizer_v2.py", line 733, in get_updates
+    return [self.apply_gradients(grads_and_vars)]
+  File "/home/y0088166/miniconda3/envs/tf-gpu/lib/python3.9/site-packages/tensorflow/python/keras/optimizer_v2/optimizer_v2.py", line 631, in apply_gradients
+    return distribute_ctx.get_replica_context().merge_call(
+  File "/home/y0088166/miniconda3/envs/tf-gpu/lib/python3.9/site-packages/tensorflow/python/distribute/distribute_lib.py", line 2941, in merge_call
+    return self._merge_call(merge_fn, args, kwargs)
+  File "/home/y0088166/miniconda3/envs/tf-gpu/lib/python3.9/site-packages/tensorflow/python/distribute/distribute_lib.py", line 2948, in _merge_call
+    return merge_fn(self._strategy, *args, **kwargs)
+  File "/home/y0088166/miniconda3/envs/tf-gpu/lib/python3.9/site-packages/tensorflow/python/autograph/impl/api.py", line 572, in wrapper
+    return func(*args, **kwargs)
+  File "/home/y0088166/miniconda3/envs/tf-gpu/lib/python3.9/site-packages/tensorflow/python/keras/optimizer_v2/optimizer_v2.py", line 682, in _distributed_apply
+    update_ops.extend(distribution.extended.update(
+  File "/home/y0088166/miniconda3/envs/tf-gpu/lib/python3.9/site-packages/tensorflow/python/distribute/distribute_lib.py", line 2494, in update
+    return self._update(var, fn, args, kwargs, group)
+  File "/home/y0088166/miniconda3/envs/tf-gpu/lib/python3.9/site-packages/tensorflow/python/distribute/distribute_lib.py", line 3431, in _update
+    return self._update_non_slot(var, fn, (var,) + tuple(args), kwargs, group)
+  File "/home/y0088166/miniconda3/envs/tf-gpu/lib/python3.9/site-packages/tensorflow/python/distribute/distribute_lib.py", line 3437, in _update_non_slot
+    result = fn(*args, **kwargs)
+  File "/home/y0088166/miniconda3/envs/tf-gpu/lib/python3.9/site-packages/tensorflow/python/autograph/impl/api.py", line 572, in wrapper
+    return func(*args, **kwargs)
+  File "/home/y0088166/miniconda3/envs/tf-gpu/lib/python3.9/site-packages/tensorflow/python/keras/optimizer_v2/optimizer_v2.py", line 658, in apply_grad_to_update_var
+    update_op = self._resource_apply_dense(grad, var, **apply_kwargs)
+  File "/home/y0088166/miniconda3/envs/tf-gpu/lib/python3.9/site-packages/tensorflow/python/keras/optimizer_v2/adam.py", line 175, in _resource_apply_dense
+    return gen_training_ops.ResourceApplyAdam(
+  File "/home/y0088166/miniconda3/envs/tf-gpu/lib/python3.9/site-packages/tensorflow/python/util/tf_export.py", line 404, in wrapper
+    return f(**kwargs)
+  File "/home/y0088166/miniconda3/envs/tf-gpu/lib/python3.9/site-packages/tensorflow/python/ops/gen_training_ops.py", line 1444, in resource_apply_adam
+    _, _, _op, _outputs = _op_def_library._apply_op_helper(
+  File "/home/y0088166/miniconda3/envs/tf-gpu/lib/python3.9/site-packages/tensorflow/python/framework/op_def_library.py", line 330, in _apply_op_helper
+    g = ops._get_graph_from_inputs(_Flatten(keywords.values()))
+  File "/home/y0088166/miniconda3/envs/tf-gpu/lib/python3.9/site-packages/tensorflow/python/framework/ops.py", line 6130, in _get_graph_from_inputs
+    _assert_same_graph(original_graph_element, graph_element)
+  File "/home/y0088166/miniconda3/envs/tf-gpu/lib/python3.9/site-packages/tensorflow/python/framework/ops.py", line 6063, in _assert_same_graph
+    raise ValueError(
+ValueError: Tensor("training/Adam/conv1d/kernel/m:0", shape=(), dtype=resource) must be from the same graph as Tensor("conv1d/kernel:0", shape=(), dtype=resource) (graphs are <tensorflow.python.framework.ops.Graph object at 0x2ae22b036dc0> and <tensorflow.python.framework.ops.Graph object at 0x2ae30351deb0>).
+
+
+LOG:Timestamp: DATE:  2023-03-10   TIME:  15:08:14 
+
+

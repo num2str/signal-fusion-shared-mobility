@@ -1,0 +1,8 @@
+cat: cheatsheet: No such file or directory
+2023-02-28 17:36:09.731882: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+Traceback (most recent call last):
+  File "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/bin/loo.py", line 43, in <module>
+    import cnn_functions
+  File "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/bin/cnn_functions.py", line 3, in <module>
+    from matplotlib import pyplot as plt
+ModuleNotFoundError: No module named 'matplotlib'

@@ -1,0 +1,41 @@
+cat: cheatsheet: No such file or directory
+
+
+LOG:Timestamp: DATE:  2023-03-10   TIME:  17:05:47 
+
+
+2023-03-10 17:05:48.064364: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+LOG:INFO Starting script
+LOG:MAIN:INFO Executing main(), combine is False
+LOG:MAIN:INFO Choose Model chandra_basic
+LOG:MAIN:INFO Choose channels [0] of length 1
+LOG:MAIN:INFO Run chandra_basicIR[0]00040
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(72728, 501, 1)
+> Data for 0004 loaded.
+> Number of signals used: 72728
+> Number of segments: 501
+Traceback (most recent call last):
+  File "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/bin/tester_loo.py", line 337, in <module>
+    main()
+  File "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/bin/tester_loo.py", line 313, in main
+    run(channels, condition, False)
+  File "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/bin/tester_loo.py", line 207, in run
+    load_model = cnn_functions.load_cnn(
+  File "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/bin/cnn_functions.py", line 57, in load_cnn
+    restored_model = load_model(path_to_model)  # here ERROR ??????
+  File "/home/y0088166/miniconda3/envs/tf-gpu/lib/python3.9/site-packages/tensorflow/python/keras/saving/save.py", line 211, in load_model
+    loader_impl.parse_saved_model(filepath)
+  File "/home/y0088166/miniconda3/envs/tf-gpu/lib/python3.9/site-packages/tensorflow/python/saved_model/loader_impl.py", line 111, in parse_saved_model
+    raise IOError("SavedModel file does not exist at: %s/{%s|%s}" %
+OSError: SavedModel file does not exist at: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_basic_K1_0_without_0_model.h5/{saved_model.pbtxt|saved_model.pb}
+
+
+LOG:Timestamp: DATE:  2023-03-10   TIME:  17:05:57 
+
+

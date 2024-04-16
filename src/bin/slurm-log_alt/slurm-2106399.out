@@ -1,0 +1,139 @@
+
+
+LOG:Timestamp: DATE:  2023-03-22   TIME:  16:22:35 
+
+
+2023-03-22 16:22:35.979058: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-22 16:22:38.862710: I tensorflow/compiler/jit/xla_cpu_device.cc:41] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-03-22 16:22:38.863715: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcuda.so.1
+2023-03-22 16:22:38.940276: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:05:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-22 16:22:38.941412: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 1 with properties: 
+pciBusID: 0000:06:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-22 16:22:38.942517: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 2 with properties: 
+pciBusID: 0000:84:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-22 16:22:38.943616: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 3 with properties: 
+pciBusID: 0000:85:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-22 16:22:38.943637: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-22 16:22:38.946130: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-22 16:22:38.946176: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.10
+2023-03-22 16:22:38.948375: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2023-03-22 16:22:38.948857: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2023-03-22 16:22:38.951112: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2023-03-22 16:22:38.952445: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.10
+2023-03-22 16:22:38.956917: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-22 16:22:38.965560: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0, 1, 2, 3
+2023-03-22 16:22:38.965892: I tensorflow/core/platform/cpu_feature_guard.cc:142] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  SSE4.1 SSE4.2 AVX AVX2 FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2023-03-22 16:22:38.966461: I tensorflow/compiler/jit/xla_gpu_device.cc:99] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-03-22 16:22:39.513368: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:05:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-22 16:22:39.514507: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 1 with properties: 
+pciBusID: 0000:06:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-22 16:22:39.515613: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 2 with properties: 
+pciBusID: 0000:84:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-22 16:22:39.516710: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 3 with properties: 
+pciBusID: 0000:85:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-22 16:22:39.516742: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-22 16:22:39.516767: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-22 16:22:39.516786: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.10
+2023-03-22 16:22:39.516803: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2023-03-22 16:22:39.516819: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2023-03-22 16:22:39.516836: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2023-03-22 16:22:39.516852: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.10
+2023-03-22 16:22:39.516868: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-22 16:22:39.525328: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0, 1, 2, 3
+2023-03-22 16:22:39.525362: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-22 16:22:41.291618: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1261] Device interconnect StreamExecutor with strength 1 edge matrix:
+2023-03-22 16:22:41.291865: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1267]      0 1 2 3 
+2023-03-22 16:22:41.291882: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 0:   N Y Y Y 
+2023-03-22 16:22:41.291886: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 1:   Y N Y Y 
+2023-03-22 16:22:41.291891: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 2:   Y Y N Y 
+2023-03-22 16:22:41.291895: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 3:   Y Y Y N 
+2023-03-22 16:22:41.298694: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 14957 MB memory) -> physical GPU (device: 0, name: Tesla P100-SXM2-16GB, pci bus id: 0000:05:00.0, compute capability: 6.0)
+2023-03-22 16:22:41.301105: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:1 with 14957 MB memory) -> physical GPU (device: 1, name: Tesla P100-SXM2-16GB, pci bus id: 0000:06:00.0, compute capability: 6.0)
+2023-03-22 16:22:41.303429: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:2 with 14957 MB memory) -> physical GPU (device: 2, name: Tesla P100-SXM2-16GB, pci bus id: 0000:84:00.0, compute capability: 6.0)
+2023-03-22 16:22:41.305751: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:3 with 14957 MB memory) -> physical GPU (device: 3, name: Tesla P100-SXM2-16GB, pci bus id: 0000:85:00.0, compute capability: 6.0)
+2023-03-22 16:22:41.998469: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:116] None of the MLIR optimization passes are enabled (registered 2)
+2023-03-22 16:22:41.998936: I tensorflow/core/platform/profile_utils/cpu_utils.cc:112] CPU Frequency: 2400205000 Hz
+2023-03-22 16:22:42.090756: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-22 16:22:42.276010: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-22 16:22:42.986797: W tensorflow/stream_executor/gpu/asm_compiler.cc:63] Running ptxas --version returned 256
+2023-03-22 16:22:43.060469: W tensorflow/stream_executor/gpu/redzone_allocator.cc:314] Internal: ptxas exited with non-zero error code 256, output: 
+Relying on driver to perform ptx compilation. 
+Modify $PATH to customize ptxas location.
+This message will be only logged once.
+['../../../../../work/y0088166/data/merged/0006_16.02-in_ruhe-alex_print.npy', '../../../../../work/y0088166/data/merged/0013_28.02-in_ruhe-cora_plux.npy', '../../../../../work/y0088166/data/merged/0007_24.02-VP-julian_draht.npy', '../../../../../work/y0088166/data/merged/0010_24.02-VP-kathi_plux.npy', '../../../../../work/y0088166/data/merged/0011_24.02-VP-kathi_print.npy', '../../../../../work/y0088166/data/merged/0004_16.02-in_ruhe-alex_draht.npy', '../../../../../work/y0088166/data/merged/0000_15.02-VP-alex_draht.npy', '../../../../../work/y0088166/data/merged/0001_15.02-VP-alex_plux.npy', '../../../../../work/y0088166/data/merged/0014_28.02-in_ruhe-cora_print.npy', '../../../../../work/y0088166/data/merged/0009_24.02-VP-kathi_draht.npy', '../../../../../work/y0088166/data/merged/0008_24.02-VP-julian_print.npy', '../../../../../work/y0088166/data/merged/0003_15.02-VP-julian_plux.npy', '../../../../../work/y0088166/data/merged/0002_15.02-VP-alex_print.npy', '../../../../../work/y0088166/data/merged/0005_16.02-in_ruhe-alex_plux.npy', '../../../../../work/y0088166/data/merged/0012_28.02-in_ruhe-cora_draht.npy']
+['../../../../../work/y0088166/data/annotations/0005_16.02-in_ruhe-alex_plux_peaks_staple.npy', '../../../../../work/y0088166/data/annotations/0004_16.02-in_ruhe-alex_draht_peaks_staple.npy', '../../../../../work/y0088166/data/annotations/0011_24.02-VP-kathi_print_peaks_staple.npy', '../../../../../work/y0088166/data/annotations/0014_28.02-in_ruhe-cora_print_peaks_staple.npy', '../../../../../work/y0088166/data/annotations/0001_15.02-VP-alex_plux_peaks_staple.npy', '../../../../../work/y0088166/data/annotations/0008_24.02-VP-julian_print_peaks_staple.npy', '../../../../../work/y0088166/data/annotations/0013_28.02-in_ruhe-cora_plux_peaks_staple.npy', '../../../../../work/y0088166/data/annotations/0002_15.02-VP-alex_print_peaks_staple.npy', '../../../../../work/y0088166/data/annotations/0007_24.02-VP-julian_draht_peaks_staple.npy', '../../../../../work/y0088166/data/annotations/0003_15.02-VP-julian_plux_peaks_staple.npy', '../../../../../work/y0088166/data/annotations/0009_24.02-VP-kathi_draht_peaks_staple.npy', '../../../../../work/y0088166/data/annotations/0012_28.02-in_ruhe-cora_draht_peaks_staple.npy', '../../../../../work/y0088166/data/annotations/0006_16.02-in_ruhe-alex_print_peaks_staple.npy', '../../../../../work/y0088166/data/annotations/0010_24.02-VP-kathi_plux_peaks_staple.npy', '../../../../../work/y0088166/data/annotations/0000_15.02-VP-alex_draht_peaks_staple.npy']
+dict_keys(['all', 'IR', 'VP', 'filtered_all', 'filtered_IR', 'filtered_VP'])
+===========> Testing data ../../../../../work/y0088166/data/merged/0006_16.02-in_ruhe-alex_print.npy
+num_rows = 450002
+WIN_SLICER: => generating snippets.
+../../../../../work/y0088166/data/merged/0006_16.02-in_ruhe-alex_print.npy
+match = ['../../../../../work/y0088166/data/annotations/0006_16.02-in_ruhe-alex_print_peaks_staple.npy']
+found matching annotation
+(None, 501, 1)
+(None, 501, 1)
+(None, 501, 1)
+(None, 501, 1)
+(None, 501, 1)
+(None, 501, 1)
+(None, 501, 1)
+(None, 501, 1)
+(None, 501, 1)
+(None, 501, 1)
+(None, 501, 1)
+(None, 501, 1)
+(None, 501, 1)
+(None, 501, 1)
+(None, 501, 1)
+(None, 501, 2)
+(None, 501, 2)
+(None, 501, 2)
+(None, 501, 2)
+(None, 501, 2)
+(None, 501, 2)
+(None, 501, 2)
+(None, 501, 2)
+(None, 501, 2)
+(None, 501, 2)
+(None, 501, 2)
+(None, 501, 2)
+(None, 501, 2)
+(None, 501, 2)
+(None, 501, 2)
+(None, 501, 1)
+(None, 501, 1)
+(None, 501, 1)
+(None, 501, 1)
+(None, 501, 1)
+(None, 501, 1)
+(None, 501, 1)
+(None, 501, 1)
+(None, 501, 1)
+(None, 501, 1)
+(None, 501, 1)
+(None, 501, 1)
+(None, 501, 1)
+(None, 501, 1)
+(None, 501, 1)
+[(None, 501, 1), (None, 501, 1)]
+Traceback (most recent call last):
+  File "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/bin/heartbeat.py", line 262, in <module>
+    main()
+  File "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/bin/heartbeat.py", line 253, in main
+    predictions = model.predict(fusion_input[model.input_shape[2] - 1])
+IndexError: list index out of range
+
+
+LOG:Timestamp: DATE:  2023-03-22   TIME:  16:23:56 
+
+

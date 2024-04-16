@@ -1,0 +1,1388 @@
+cat: cheatsheet: No such file or directory
+
+
+LOG:Timestamp: DATE:  2023-03-08   TIME:  11:02:51 
+
+
+2023-03-08 11:02:52.700657: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-08 11:02:55.764773: I tensorflow/compiler/jit/xla_cpu_device.cc:41] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-03-08 11:02:55.766042: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcuda.so.1
+2023-03-08 11:02:55.862982: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:05:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-08 11:02:55.864124: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 1 with properties: 
+pciBusID: 0000:06:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-08 11:02:55.865244: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 2 with properties: 
+pciBusID: 0000:84:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-08 11:02:55.866348: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 3 with properties: 
+pciBusID: 0000:85:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-08 11:02:55.866374: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-08 11:02:55.869194: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-08 11:02:55.869237: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.10
+2023-03-08 11:02:55.871383: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2023-03-08 11:02:55.871992: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2023-03-08 11:02:55.874560: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2023-03-08 11:02:55.876118: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.10
+2023-03-08 11:02:55.881203: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-08 11:02:55.889879: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0, 1, 2, 3
+2023-03-08 11:02:55.890190: I tensorflow/core/platform/cpu_feature_guard.cc:142] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  SSE4.1 SSE4.2 AVX AVX2 FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2023-03-08 11:02:55.890839: I tensorflow/compiler/jit/xla_gpu_device.cc:99] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-03-08 11:02:56.569728: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:05:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-08 11:02:56.570857: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 1 with properties: 
+pciBusID: 0000:06:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-08 11:02:56.571971: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 2 with properties: 
+pciBusID: 0000:84:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-08 11:02:56.573094: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 3 with properties: 
+pciBusID: 0000:85:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-08 11:02:56.573134: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-08 11:02:56.573160: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-08 11:02:56.573188: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.10
+2023-03-08 11:02:56.573207: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2023-03-08 11:02:56.573225: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2023-03-08 11:02:56.573244: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2023-03-08 11:02:56.573262: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.10
+2023-03-08 11:02:56.573280: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-08 11:02:56.581813: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0, 1, 2, 3
+2023-03-08 11:02:56.581852: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-08 11:02:58.517936: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1261] Device interconnect StreamExecutor with strength 1 edge matrix:
+2023-03-08 11:02:58.517982: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1267]      0 1 2 3 
+2023-03-08 11:02:58.517997: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 0:   N Y Y Y 
+2023-03-08 11:02:58.518002: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 1:   Y N Y Y 
+2023-03-08 11:02:58.518006: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 2:   Y Y N Y 
+2023-03-08 11:02:58.518010: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 3:   Y Y Y N 
+2023-03-08 11:02:58.524811: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 14957 MB memory) -> physical GPU (device: 0, name: Tesla P100-SXM2-16GB, pci bus id: 0000:05:00.0, compute capability: 6.0)
+2023-03-08 11:02:58.527271: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:1 with 14957 MB memory) -> physical GPU (device: 1, name: Tesla P100-SXM2-16GB, pci bus id: 0000:06:00.0, compute capability: 6.0)
+2023-03-08 11:02:58.529630: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:2 with 14957 MB memory) -> physical GPU (device: 2, name: Tesla P100-SXM2-16GB, pci bus id: 0000:84:00.0, compute capability: 6.0)
+2023-03-08 11:02:58.532007: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:3 with 14957 MB memory) -> physical GPU (device: 3, name: Tesla P100-SXM2-16GB, pci bus id: 0000:85:00.0, compute capability: 6.0)
+2023-03-08 11:03:00.608568: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:116] None of the MLIR optimization passes are enabled (registered 2)
+2023-03-08 11:03:00.609043: I tensorflow/core/platform/profile_utils/cpu_utils.cc:112] CPU Frequency: 2400205000 Hz
+2023-03-08 11:03:01.141153: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-08 11:03:01.289828: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-08 11:03:02.085321: W tensorflow/stream_executor/gpu/asm_compiler.cc:63] Running ptxas --version returned 256
+2023-03-08 11:03:02.176966: W tensorflow/stream_executor/gpu/redzone_allocator.cc:314] Internal: ptxas exited with non-zero error code 256, output: 
+Relying on driver to perform ptx compilation. 
+Modify $PATH to customize ptxas location.
+This message will be only logged once.
+LOG:GET_LAST_TRAINING: Exception occourd: 'excluded'
+LOG:MAIN: Last model number: None
+LOG:MAIN: Last channels: None
+LOG:MAIN: Last excluded: None
+LOG:MAIN: First training. Resetting all starting points.
+============================================================
+LOG:MAIN: STARTING TRAININGS with 0;0;0
+============================================================
+LOG:MAIN: saving config.py to train folder for backup
+LOG:MAIN:INFO: chandra_basic
+LOG:MAIN:INFO: Channels=[0, 1]
+LOG:MAIN:INFO: Excluded number: 0
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_basic.py'>) with channels [0, 1] (#2) and excluded 0
+
+LOG:RUN: > data loaded.
+LOG:CROSS_VALIDATE: NO SIGNALS USED: 2
+LOG:CROSS_VALIDATE: start LOOCV training
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(52691, 501, 2)
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(13173, 501, 2)
+Model: "model"
+_________________________________________________________________
+Layer (type)                 Output Shape              Param #   
+=================================================================
+input_1 (InputLayer)         [(None, 501, 2)]          0         
+_________________________________________________________________
+conv1d (Conv1D)              (None, 482, 2)            80        
+_________________________________________________________________
+activation (Activation)      (None, 482, 2)            0         
+_________________________________________________________________
+batch_normalization (BatchNo (None, 482, 2)            8         
+_________________________________________________________________
+dropout (Dropout)            (None, 482, 2)            0         
+_________________________________________________________________
+max_pooling1d (MaxPooling1D) (None, 241, 2)            0         
+_________________________________________________________________
+flatten (Flatten)            (None, 482)               0         
+_________________________________________________________________
+dense (Dense)                (None, 1)                 482       
+_________________________________________________________________
+activation_1 (Activation)    (None, 1)                 0         
+=================================================================
+Total params: 570
+Trainable params: 566
+Non-trainable params: 4
+_________________________________________________________________
+LOG:CROSS_VALIDATE: > train model [~]
+Epoch 00011: early stopping
+  1/412 [..............................] - ETA: 5:17 - loss: 0.0296 - binary_accuracy: 1.0000 47/412 [==>...........................] - ETA: 0s - loss: 0.0501 - binary_accuracy: 0.9967   95/412 [=====>........................] - ETA: 0s - loss: 0.0630 - binary_accuracy: 0.9921143/412 [=========>....................] - ETA: 0s - loss: 0.0692 - binary_accuracy: 0.9926191/412 [============>.................] - ETA: 0s - loss: 0.0722 - binary_accuracy: 0.9943239/412 [================>.............] - ETA: 0s - loss: 0.0760 - binary_accuracy: 0.9948287/412 [===================>..........] - ETA: 0s - loss: 0.0791 - binary_accuracy: 0.9948335/412 [=======================>......] - ETA: 0s - loss: 0.0811 - binary_accuracy: 0.9952383/412 [==========================>...] - ETA: 0s - loss: 0.0818 - binary_accuracy: 0.9950412/412 [==============================] - ETA: 0s - loss: 0.0830 - binary_accuracy: 0.9953412/412 [==============================] - 2s 3ms/step - loss: 0.0830 - binary_accuracy: 0.9953
+LOG:CROSS_VALIDATE: > Completed training..
+LOG:CROSS_VALIDATE: > Accuracy on validation data: 0.995293378829956 - Loss on validation data: 0.0829613208770752 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_basic_K2_0-1_without_0_model.h5
+/home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_basic_K2_0-1_without_0_model.h5
+[LOG][CROSS_VALIDATE]: Saved model and weights
+LOG:RUN: > trained model [x]
+LOG:RUN: > run time: 47.26179507188499
+LOG:MAIN: writing to csv model_index;[0, 1];0
+LOG:MAIN:INFO: Excluded number: 1
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_basic.py'>) with channels [0, 1] (#2) and excluded 1
+
+LOG:RUN: > data loaded.
+LOG:CROSS_VALIDATE: NO SIGNALS USED: 2
+LOG:CROSS_VALIDATE: start LOOCV training
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(52120, 501, 2)
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(13030, 501, 2)
+Model: "model"
+_________________________________________________________________
+Layer (type)                 Output Shape              Param #   
+=================================================================
+input_1 (InputLayer)         [(None, 501, 2)]          0         
+_________________________________________________________________
+conv1d (Conv1D)              (None, 482, 2)            80        
+_________________________________________________________________
+activation (Activation)      (None, 482, 2)            0         
+_________________________________________________________________
+batch_normalization (BatchNo (None, 482, 2)            8         
+_________________________________________________________________
+dropout (Dropout)            (None, 482, 2)            0         
+_________________________________________________________________
+max_pooling1d (MaxPooling1D) (None, 241, 2)            0         
+_________________________________________________________________
+flatten (Flatten)            (None, 482)               0         
+_________________________________________________________________
+dense (Dense)                (None, 1)                 482       
+_________________________________________________________________
+activation_1 (Activation)    (None, 1)                 0         
+=================================================================
+Total params: 570
+Trainable params: 566
+Non-trainable params: 4
+_________________________________________________________________
+LOG:CROSS_VALIDATE: > train model [~]
+Epoch 00028: early stopping
+  1/408 [..............................] - ETA: 7s - loss: 0.7800 - binary_accuracy: 0.4062 48/408 [==>...........................] - ETA: 0s - loss: 0.7994 - binary_accuracy: 0.3574 96/408 [======>.......................] - ETA: 0s - loss: 0.7924 - binary_accuracy: 0.3444144/408 [=========>....................] - ETA: 0s - loss: 0.7908 - binary_accuracy: 0.3468192/408 [=============>................] - ETA: 0s - loss: 0.7878 - binary_accuracy: 0.3498240/408 [================>.............] - ETA: 0s - loss: 0.7863 - binary_accuracy: 0.3538288/408 [====================>.........] - ETA: 0s - loss: 0.7854 - binary_accuracy: 0.3571336/408 [=======================>......] - ETA: 0s - loss: 0.7843 - binary_accuracy: 0.3592384/408 [===========================>..] - ETA: 0s - loss: 0.7830 - binary_accuracy: 0.3612408/408 [==============================] - ETA: 0s - loss: 0.7833 - binary_accuracy: 0.3614408/408 [==============================] - 1s 3ms/step - loss: 0.7833 - binary_accuracy: 0.3614
+LOG:CROSS_VALIDATE: > Completed training..
+LOG:CROSS_VALIDATE: > Accuracy on validation data: 0.36139678955078125 - Loss on validation data: 0.7833167314529419 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_basic_K2_0-1_without_1_model.h5
+/home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_basic_K2_0-1_without_1_model.h5
+[LOG][CROSS_VALIDATE]: Got OSError while saving
+LOG:RUN: > trained model [x]
+LOG:RUN: > run time: 93.41482358984649
+LOG:MAIN: writing to csv model_index;[0, 1];1
+LOG:MAIN:INFO: Excluded number: 2
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_basic.py'>) with channels [0, 1] (#2) and excluded 2
+
+LOG:RUN: > data loaded.
+LOG:CROSS_VALIDATE: NO SIGNALS USED: 2
+LOG:CROSS_VALIDATE: start LOOCV training
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(52484, 501, 2)
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(13122, 501, 2)
+Model: "model"
+_________________________________________________________________
+Layer (type)                 Output Shape              Param #   
+=================================================================
+input_1 (InputLayer)         [(None, 501, 2)]          0         
+_________________________________________________________________
+conv1d (Conv1D)              (None, 482, 2)            80        
+_________________________________________________________________
+activation (Activation)      (None, 482, 2)            0         
+_________________________________________________________________
+batch_normalization (BatchNo (None, 482, 2)            8         
+_________________________________________________________________
+dropout (Dropout)            (None, 482, 2)            0         
+_________________________________________________________________
+max_pooling1d (MaxPooling1D) (None, 241, 2)            0         
+_________________________________________________________________
+flatten (Flatten)            (None, 482)               0         
+_________________________________________________________________
+dense (Dense)                (None, 1)                 482       
+_________________________________________________________________
+activation_1 (Activation)    (None, 1)                 0         
+=================================================================
+Total params: 570
+Trainable params: 566
+Non-trainable params: 4
+_________________________________________________________________
+LOG:CROSS_VALIDATE: > train model [~]
+Epoch 00022: early stopping
+  1/411 [..............................] - ETA: 7s - loss: 0.7120 - binary_accuracy: 0.5312 49/411 [==>...........................] - ETA: 0s - loss: 0.7110 - binary_accuracy: 0.5504 96/411 [======>.......................] - ETA: 0s - loss: 0.7084 - binary_accuracy: 0.5579144/411 [=========>....................] - ETA: 0s - loss: 0.7061 - binary_accuracy: 0.5556192/411 [=============>................] - ETA: 0s - loss: 0.7033 - binary_accuracy: 0.5591240/411 [================>.............] - ETA: 0s - loss: 0.7033 - binary_accuracy: 0.5581288/411 [====================>.........] - ETA: 0s - loss: 0.7028 - binary_accuracy: 0.5578336/411 [=======================>......] - ETA: 0s - loss: 0.7039 - binary_accuracy: 0.5548384/411 [===========================>..] - ETA: 0s - loss: 0.7036 - binary_accuracy: 0.5539411/411 [==============================] - ETA: 0s - loss: 0.7034 - binary_accuracy: 0.5538411/411 [==============================] - 1s 3ms/step - loss: 0.7034 - binary_accuracy: 0.5538
+LOG:CROSS_VALIDATE: > Completed training..
+LOG:CROSS_VALIDATE: > Accuracy on validation data: 0.5538027882575989 - Loss on validation data: 0.7033693194389343 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_basic_K2_0-1_without_2_model.h5
+/home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_basic_K2_0-1_without_2_model.h5
+[LOG][CROSS_VALIDATE]: Got OSError while saving
+LOG:RUN: > trained model [x]
+LOG:RUN: > run time: 75.68841583840549
+LOG:MAIN: writing to csv model_index;[0, 1];2
+LOG:MAIN:INFO: Excluded number: 3
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_basic.py'>) with channels [0, 1] (#2) and excluded 3
+
+LOG:RUN: > data loaded.
+LOG:CROSS_VALIDATE: NO SIGNALS USED: 2
+LOG:CROSS_VALIDATE: start LOOCV training
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(54846, 501, 2)
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(13712, 501, 2)
+Model: "model"
+_________________________________________________________________
+Layer (type)                 Output Shape              Param #   
+=================================================================
+input_1 (InputLayer)         [(None, 501, 2)]          0         
+_________________________________________________________________
+conv1d (Conv1D)              (None, 482, 2)            80        
+_________________________________________________________________
+activation (Activation)      (None, 482, 2)            0         
+_________________________________________________________________
+batch_normalization (BatchNo (None, 482, 2)            8         
+_________________________________________________________________
+dropout (Dropout)            (None, 482, 2)            0         
+_________________________________________________________________
+max_pooling1d (MaxPooling1D) (None, 241, 2)            0         
+_________________________________________________________________
+flatten (Flatten)            (None, 482)               0         
+_________________________________________________________________
+dense (Dense)                (None, 1)                 482       
+_________________________________________________________________
+activation_1 (Activation)    (None, 1)                 0         
+=================================================================
+Total params: 570
+Trainable params: 566
+Non-trainable params: 4
+_________________________________________________________________
+LOG:CROSS_VALIDATE: > train model [~]
+Epoch 00018: early stopping
+  1/429 [..............................] - ETA: 7s - loss: 0.5909 - binary_accuracy: 0.6562 49/429 [==>...........................] - ETA: 0s - loss: 0.6399 - binary_accuracy: 0.6014 98/429 [=====>........................] - ETA: 0s - loss: 0.6344 - binary_accuracy: 0.6205147/429 [=========>....................] - ETA: 0s - loss: 0.6349 - binary_accuracy: 0.6169196/429 [============>.................] - ETA: 0s - loss: 0.6338 - binary_accuracy: 0.6205245/429 [================>.............] - ETA: 0s - loss: 0.6359 - binary_accuracy: 0.6151294/429 [===================>..........] - ETA: 0s - loss: 0.6380 - binary_accuracy: 0.6103343/429 [======================>.......] - ETA: 0s - loss: 0.6388 - binary_accuracy: 0.6095392/429 [==========================>...] - ETA: 0s - loss: 0.6389 - binary_accuracy: 0.6093429/429 [==============================] - ETA: 0s - loss: 0.6395 - binary_accuracy: 0.6080429/429 [==============================] - 1s 3ms/step - loss: 0.6395 - binary_accuracy: 0.6080
+LOG:CROSS_VALIDATE: > Completed training..
+LOG:CROSS_VALIDATE: > Accuracy on validation data: 0.6080076098442078 - Loss on validation data: 0.6395462155342102 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_basic_K2_0-1_without_3_model.h5
+/home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_basic_K2_0-1_without_3_model.h5
+[LOG][CROSS_VALIDATE]: Got OSError while saving
+LOG:RUN: > trained model [x]
+LOG:RUN: > run time: 64.32496929168701
+LOG:MAIN: writing to csv model_index;[0, 1];3
+LOG:MAIN:INFO: Excluded number: 4
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_basic.py'>) with channels [0, 1] (#2) and excluded 4
+
+LOG:RUN: > data loaded.
+LOG:CROSS_VALIDATE: NO SIGNALS USED: 2
+LOG:CROSS_VALIDATE: start LOOCV training
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(54598, 501, 2)
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(13650, 501, 2)
+Model: "model"
+_________________________________________________________________
+Layer (type)                 Output Shape              Param #   
+=================================================================
+input_1 (InputLayer)         [(None, 501, 2)]          0         
+_________________________________________________________________
+conv1d (Conv1D)              (None, 482, 2)            80        
+_________________________________________________________________
+activation (Activation)      (None, 482, 2)            0         
+_________________________________________________________________
+batch_normalization (BatchNo (None, 482, 2)            8         
+_________________________________________________________________
+dropout (Dropout)            (None, 482, 2)            0         
+_________________________________________________________________
+max_pooling1d (MaxPooling1D) (None, 241, 2)            0         
+_________________________________________________________________
+flatten (Flatten)            (None, 482)               0         
+_________________________________________________________________
+dense (Dense)                (None, 1)                 482       
+_________________________________________________________________
+activation_1 (Activation)    (None, 1)                 0         
+=================================================================
+Total params: 570
+Trainable params: 566
+Non-trainable params: 4
+_________________________________________________________________
+LOG:CROSS_VALIDATE: > train model [~]
+Epoch 00018: early stopping
+  1/427 [..............................] - ETA: 48s - loss: 0.6940 - binary_accuracy: 0.5000 39/427 [=>............................] - ETA: 0s - loss: 0.6978 - binary_accuracy: 0.4864  77/427 [====>.........................] - ETA: 0s - loss: 0.6974 - binary_accuracy: 0.4911115/427 [=======>......................] - ETA: 0s - loss: 0.6989 - binary_accuracy: 0.4755153/427 [=========>....................] - ETA: 0s - loss: 0.6963 - binary_accuracy: 0.4808191/427 [============>.................] - ETA: 0s - loss: 0.6924 - binary_accuracy: 0.4849229/427 [===============>..............] - ETA: 0s - loss: 0.6908 - binary_accuracy: 0.4874267/427 [=================>............] - ETA: 0s - loss: 0.6901 - binary_accuracy: 0.4896306/427 [====================>.........] - ETA: 0s - loss: 0.6901 - binary_accuracy: 0.4884344/427 [=======================>......] - ETA: 0s - loss: 0.6905 - binary_accuracy: 0.4858383/427 [=========================>....] - ETA: 0s - loss: 0.6900 - binary_accuracy: 0.4851421/427 [============================>.] - ETA: 0s - loss: 0.6889 - binary_accuracy: 0.4883427/427 [==============================] - ETA: 0s - loss: 0.6888 - binary_accuracy: 0.4884427/427 [==============================] - 2s 4ms/step - loss: 0.6888 - binary_accuracy: 0.4884
+LOG:CROSS_VALIDATE: > Completed training..
+LOG:CROSS_VALIDATE: > Accuracy on validation data: 0.4884248971939087 - Loss on validation data: 0.6887766122817993 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_basic_K2_0-1_without_4_model.h5
+/home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_basic_K2_0-1_without_4_model.h5
+[LOG][CROSS_VALIDATE]: Got OSError while saving
+LOG:RUN: > trained model [x]
+LOG:RUN: > run time: 63.95319779589772
+LOG:MAIN: writing to csv model_index;[0, 1];4
+LOG:MAIN:INFO: Excluded number: 5
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_basic.py'>) with channels [0, 1] (#2) and excluded 5
+
+LOG:RUN: > data loaded.
+LOG:CROSS_VALIDATE: NO SIGNALS USED: 2
+LOG:CROSS_VALIDATE: start LOOCV training
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(54931, 501, 2)
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(13733, 501, 2)
+Model: "model"
+_________________________________________________________________
+Layer (type)                 Output Shape              Param #   
+=================================================================
+input_1 (InputLayer)         [(None, 501, 2)]          0         
+_________________________________________________________________
+conv1d (Conv1D)              (None, 482, 2)            80        
+_________________________________________________________________
+activation (Activation)      (None, 482, 2)            0         
+_________________________________________________________________
+batch_normalization (BatchNo (None, 482, 2)            8         
+_________________________________________________________________
+dropout (Dropout)            (None, 482, 2)            0         
+_________________________________________________________________
+max_pooling1d (MaxPooling1D) (None, 241, 2)            0         
+_________________________________________________________________
+flatten (Flatten)            (None, 482)               0         
+_________________________________________________________________
+dense (Dense)                (None, 1)                 482       
+_________________________________________________________________
+activation_1 (Activation)    (None, 1)                 0         
+=================================================================
+Total params: 570
+Trainable params: 566
+Non-trainable params: 4
+_________________________________________________________________
+LOG:CROSS_VALIDATE: > train model [~]
+Epoch 00034: early stopping
+  1/430 [..............................] - ETA: 7s - loss: 0.7613 - binary_accuracy: 0.3750 49/430 [==>...........................] - ETA: 0s - loss: 0.8112 - binary_accuracy: 0.3157 97/430 [=====>........................] - ETA: 0s - loss: 0.8374 - binary_accuracy: 0.2970145/430 [=========>....................] - ETA: 0s - loss: 0.8359 - binary_accuracy: 0.3024194/430 [============>.................] - ETA: 0s - loss: 0.8327 - binary_accuracy: 0.3088242/430 [===============>..............] - ETA: 0s - loss: 0.8308 - binary_accuracy: 0.3090290/430 [===================>..........] - ETA: 0s - loss: 0.8282 - binary_accuracy: 0.3120338/430 [======================>.......] - ETA: 0s - loss: 0.8268 - binary_accuracy: 0.3138386/430 [=========================>....] - ETA: 0s - loss: 0.8238 - binary_accuracy: 0.3174430/430 [==============================] - ETA: 0s - loss: 0.8223 - binary_accuracy: 0.3188430/430 [==============================] - 1s 3ms/step - loss: 0.8223 - binary_accuracy: 0.3188
+LOG:CROSS_VALIDATE: > Completed training..
+LOG:CROSS_VALIDATE: > Accuracy on validation data: 0.3187941312789917 - Loss on validation data: 0.8222600817680359 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_basic_K2_0-1_without_5_model.h5
+/home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_basic_K2_0-1_without_5_model.h5
+[LOG][CROSS_VALIDATE]: Got OSError while saving
+LOG:RUN: > trained model [x]
+LOG:RUN: > run time: 120.15881447307765
+LOG:MAIN: writing to csv model_index;[0, 1];5
+LOG:MAIN:INFO: chandra_sbsf
+LOG:MAIN:INFO: Channels=[0, 1]
+LOG:MAIN:INFO: Excluded number: 0
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_sbsf.py'>) with channels [0, 1] (#2) and excluded 0
+
+LOG:RUN: > data loaded.
+LOG:CROSS_VALIDATE: NO SIGNALS USED: 2
+>> model created.
+LOG:CROSS_VALIDATE: start LOOCV training
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+Model: "model"
+__________________________________________________________________________________________________
+Layer (type)                    Output Shape         Param #     Connected to                     
+==================================================================================================
+input_0 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+input_1 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+conv_0 (Conv1D)                 (None, 482, 2)       40          input_0[0][0]                    
+__________________________________________________________________________________________________
+conv_1 (Conv1D)                 (None, 482, 2)       40          input_1[0][0]                    
+__________________________________________________________________________________________________
+activation_0 (Activation)       (None, 482, 2)       0           conv_0[0][0]                     
+__________________________________________________________________________________________________
+activation_1 (Activation)       (None, 482, 2)       0           conv_1[0][0]                     
+__________________________________________________________________________________________________
+batch_norm_0 (BatchNormalizatio (None, 482, 2)       8           activation_0[0][0]               
+__________________________________________________________________________________________________
+batch_norm_1 (BatchNormalizatio (None, 482, 2)       8           activation_1[0][0]               
+__________________________________________________________________________________________________
+dropout_0 (Dropout)             (None, 482, 2)       0           batch_norm_0[0][0]               
+__________________________________________________________________________________________________
+dropout_1 (Dropout)             (None, 482, 2)       0           batch_norm_1[0][0]               
+__________________________________________________________________________________________________
+pooling_0 (MaxPooling1D)        (None, 241, 2)       0           dropout_0[0][0]                  
+__________________________________________________________________________________________________
+pooling_1 (MaxPooling1D)        (None, 241, 2)       0           dropout_1[0][0]                  
+__________________________________________________________________________________________________
+flatten_0 (Flatten)             (None, 482)          0           pooling_0[0][0]                  
+__________________________________________________________________________________________________
+flatten_1 (Flatten)             (None, 482)          0           pooling_1[0][0]                  
+__________________________________________________________________________________________________
+concatenate (Concatenate)       (None, 964)          0           flatten_0[0][0]                  
+                                                                 flatten_1[0][0]                  
+__________________________________________________________________________________________________
+dense (Dense)                   (None, 1)            964         concatenate[0][0]                
+__________________________________________________________________________________________________
+activation (Activation)         (None, 1)            0           dense[0][0]                      
+==================================================================================================
+Total params: 1,060
+Trainable params: 1,052
+Non-trainable params: 8
+__________________________________________________________________________________________________
+LOG:CROSS_VALIDATE: > train model [~]
+Epoch 00011: early stopping
+  1/412 [..............................] - ETA: 13:58 - loss: 0.0216 - binary_accuracy: 1.0000 40/412 [=>............................] - ETA: 0s - loss: 0.0312 - binary_accuracy: 0.9984    81/412 [====>.........................] - ETA: 0s - loss: 0.0456 - binary_accuracy: 0.9934122/412 [=======>......................] - ETA: 0s - loss: 0.0505 - binary_accuracy: 0.9944163/412 [==========>...................] - ETA: 0s - loss: 0.0553 - binary_accuracy: 0.9948204/412 [=============>................] - ETA: 0s - loss: 0.0584 - binary_accuracy: 0.9956245/412 [================>.............] - ETA: 0s - loss: 0.0603 - binary_accuracy: 0.9959286/412 [===================>..........] - ETA: 0s - loss: 0.0621 - binary_accuracy: 0.9964327/412 [======================>.......] - ETA: 0s - loss: 0.0635 - binary_accuracy: 0.9967368/412 [=========================>....] - ETA: 0s - loss: 0.0647 - binary_accuracy: 0.9963409/412 [============================>.] - ETA: 0s - loss: 0.0656 - binary_accuracy: 0.9964412/412 [==============================] - ETA: 0s - loss: 0.0657 - binary_accuracy: 0.9964412/412 [==============================] - 4s 4ms/step - loss: 0.0657 - binary_accuracy: 0.9964
+LOG:CROSS_VALIDATE: > Completed training..
+LOG:CROSS_VALIDATE: > Accuracy on validation data: 0.9964321255683899 - Loss on validation data: 0.06568031013011932 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_sbsf_K2_0-1_without_0_model.h5
+/home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_sbsf_K2_0-1_without_0_model.h5
+[LOG][CROSS_VALIDATE]: Saved model and weights
+LOG:RUN: > trained model [x]
+LOG:RUN: > run time: 58.35971787944436
+LOG:MAIN: writing to csv model_index;[0, 1];0
+LOG:MAIN:INFO: Excluded number: 1
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_sbsf.py'>) with channels [0, 1] (#2) and excluded 1
+
+LOG:RUN: > data loaded.
+LOG:CROSS_VALIDATE: NO SIGNALS USED: 2
+>> model created.
+LOG:CROSS_VALIDATE: start LOOCV training
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+Model: "model"
+__________________________________________________________________________________________________
+Layer (type)                    Output Shape         Param #     Connected to                     
+==================================================================================================
+input_0 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+input_1 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+conv_0 (Conv1D)                 (None, 482, 2)       40          input_0[0][0]                    
+__________________________________________________________________________________________________
+conv_1 (Conv1D)                 (None, 482, 2)       40          input_1[0][0]                    
+__________________________________________________________________________________________________
+activation_0 (Activation)       (None, 482, 2)       0           conv_0[0][0]                     
+__________________________________________________________________________________________________
+activation_1 (Activation)       (None, 482, 2)       0           conv_1[0][0]                     
+__________________________________________________________________________________________________
+batch_norm_0 (BatchNormalizatio (None, 482, 2)       8           activation_0[0][0]               
+__________________________________________________________________________________________________
+batch_norm_1 (BatchNormalizatio (None, 482, 2)       8           activation_1[0][0]               
+__________________________________________________________________________________________________
+dropout_0 (Dropout)             (None, 482, 2)       0           batch_norm_0[0][0]               
+__________________________________________________________________________________________________
+dropout_1 (Dropout)             (None, 482, 2)       0           batch_norm_1[0][0]               
+__________________________________________________________________________________________________
+pooling_0 (MaxPooling1D)        (None, 241, 2)       0           dropout_0[0][0]                  
+__________________________________________________________________________________________________
+pooling_1 (MaxPooling1D)        (None, 241, 2)       0           dropout_1[0][0]                  
+__________________________________________________________________________________________________
+flatten_0 (Flatten)             (None, 482)          0           pooling_0[0][0]                  
+__________________________________________________________________________________________________
+flatten_1 (Flatten)             (None, 482)          0           pooling_1[0][0]                  
+__________________________________________________________________________________________________
+concatenate (Concatenate)       (None, 964)          0           flatten_0[0][0]                  
+                                                                 flatten_1[0][0]                  
+__________________________________________________________________________________________________
+dense (Dense)                   (None, 1)            964         concatenate[0][0]                
+__________________________________________________________________________________________________
+activation (Activation)         (None, 1)            0           dense[0][0]                      
+==================================================================================================
+Total params: 1,060
+Trainable params: 1,052
+Non-trainable params: 8
+__________________________________________________________________________________________________
+LOG:CROSS_VALIDATE: > train model [~]
+  1/408 [..............................] - ETA: 7s - loss: 0.6662 - binary_accuracy: 0.5625 42/408 [==>...........................] - ETA: 0s - loss: 0.6728 - binary_accuracy: 0.6295 84/408 [=====>........................] - ETA: 0s - loss: 0.6696 - binary_accuracy: 0.6343126/408 [========>.....................] - ETA: 0s - loss: 0.6710 - binary_accuracy: 0.6195168/408 [===========>..................] - ETA: 0s - loss: 0.6712 - binary_accuracy: 0.6122210/408 [==============>...............] - ETA: 0s - loss: 0.6719 - binary_accuracy: 0.6033252/408 [=================>............] - ETA: 0s - loss: 0.6732 - binary_accuracy: 0.5965294/408 [====================>.........] - ETA: 0s - loss: 0.6737 - binary_accuracy: 0.5935336/408 [=======================>......] - ETA: 0s - loss: 0.6739 - binary_accuracy: 0.5927378/408 [==========================>...] - ETA: 0s - loss: 0.6735 - binary_accuracy: 0.5957408/408 [==============================] - ETA: 0s - loss: 0.6739 - binary_accuracy: 0.5932408/408 [==============================] - 1s 3ms/step - loss: 0.6739 - binary_accuracy: 0.5932
+LOG:CROSS_VALIDATE: > Completed training..
+LOG:CROSS_VALIDATE: > Accuracy on validation data: 0.593246340751648 - Loss on validation data: 0.673915445804596 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_sbsf_K2_0-1_without_1_model.h5
+/home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_sbsf_K2_0-1_without_1_model.h5
+[LOG][CROSS_VALIDATE]: Got OSError while saving
+LOG:RUN: > trained model [x]
+LOG:RUN: > run time: 438.78141426481307
+LOG:MAIN: writing to csv model_index;[0, 1];1
+LOG:MAIN:INFO: Excluded number: 2
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_sbsf.py'>) with channels [0, 1] (#2) and excluded 2
+
+LOG:RUN: > data loaded.
+LOG:CROSS_VALIDATE: NO SIGNALS USED: 2
+>> model created.
+LOG:CROSS_VALIDATE: start LOOCV training
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+Model: "model"
+__________________________________________________________________________________________________
+Layer (type)                    Output Shape         Param #     Connected to                     
+==================================================================================================
+input_0 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+input_1 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+conv_0 (Conv1D)                 (None, 482, 2)       40          input_0[0][0]                    
+__________________________________________________________________________________________________
+conv_1 (Conv1D)                 (None, 482, 2)       40          input_1[0][0]                    
+__________________________________________________________________________________________________
+activation_0 (Activation)       (None, 482, 2)       0           conv_0[0][0]                     
+__________________________________________________________________________________________________
+activation_1 (Activation)       (None, 482, 2)       0           conv_1[0][0]                     
+__________________________________________________________________________________________________
+batch_norm_0 (BatchNormalizatio (None, 482, 2)       8           activation_0[0][0]               
+__________________________________________________________________________________________________
+batch_norm_1 (BatchNormalizatio (None, 482, 2)       8           activation_1[0][0]               
+__________________________________________________________________________________________________
+dropout_0 (Dropout)             (None, 482, 2)       0           batch_norm_0[0][0]               
+__________________________________________________________________________________________________
+dropout_1 (Dropout)             (None, 482, 2)       0           batch_norm_1[0][0]               
+__________________________________________________________________________________________________
+pooling_0 (MaxPooling1D)        (None, 241, 2)       0           dropout_0[0][0]                  
+__________________________________________________________________________________________________
+pooling_1 (MaxPooling1D)        (None, 241, 2)       0           dropout_1[0][0]                  
+__________________________________________________________________________________________________
+flatten_0 (Flatten)             (None, 482)          0           pooling_0[0][0]                  
+__________________________________________________________________________________________________
+flatten_1 (Flatten)             (None, 482)          0           pooling_1[0][0]                  
+__________________________________________________________________________________________________
+concatenate (Concatenate)       (None, 964)          0           flatten_0[0][0]                  
+                                                                 flatten_1[0][0]                  
+__________________________________________________________________________________________________
+dense (Dense)                   (None, 1)            964         concatenate[0][0]                
+__________________________________________________________________________________________________
+activation (Activation)         (None, 1)            0           dense[0][0]                      
+==================================================================================================
+Total params: 1,060
+Trainable params: 1,052
+Non-trainable params: 8
+__________________________________________________________________________________________________
+LOG:CROSS_VALIDATE: > train model [~]
+  1/411 [..............................] - ETA: 7s - loss: 0.6702 - binary_accuracy: 0.5625 42/411 [==>...........................] - ETA: 0s - loss: 0.6785 - binary_accuracy: 0.6034 83/411 [=====>........................] - ETA: 0s - loss: 0.6760 - binary_accuracy: 0.6096124/411 [========>.....................] - ETA: 0s - loss: 0.6721 - binary_accuracy: 0.6106165/411 [===========>..................] - ETA: 0s - loss: 0.6727 - binary_accuracy: 0.6080206/411 [==============>...............] - ETA: 0s - loss: 0.6720 - binary_accuracy: 0.6076247/411 [=================>............] - ETA: 0s - loss: 0.6732 - binary_accuracy: 0.6040288/411 [====================>.........] - ETA: 0s - loss: 0.6738 - binary_accuracy: 0.6032329/411 [=======================>......] - ETA: 0s - loss: 0.6734 - binary_accuracy: 0.6049370/411 [==========================>...] - ETA: 0s - loss: 0.6727 - binary_accuracy: 0.6077411/411 [==============================] - ETA: 0s - loss: 0.6728 - binary_accuracy: 0.6073411/411 [==============================] - 1s 3ms/step - loss: 0.6728 - binary_accuracy: 0.6073
+LOG:CROSS_VALIDATE: > Completed training..
+LOG:CROSS_VALIDATE: > Accuracy on validation data: 0.6073006987571716 - Loss on validation data: 0.6727651357650757 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_sbsf_K2_0-1_without_2_model.h5
+/home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_sbsf_K2_0-1_without_2_model.h5
+[LOG][CROSS_VALIDATE]: Got OSError while saving
+LOG:RUN: > trained model [x]
+LOG:RUN: > run time: 435.16701887361705
+LOG:MAIN: writing to csv model_index;[0, 1];2
+LOG:MAIN:INFO: Excluded number: 3
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_sbsf.py'>) with channels [0, 1] (#2) and excluded 3
+
+LOG:RUN: > data loaded.
+LOG:CROSS_VALIDATE: NO SIGNALS USED: 2
+>> model created.
+LOG:CROSS_VALIDATE: start LOOCV training
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+Model: "model"
+__________________________________________________________________________________________________
+Layer (type)                    Output Shape         Param #     Connected to                     
+==================================================================================================
+input_0 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+input_1 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+conv_0 (Conv1D)                 (None, 482, 2)       40          input_0[0][0]                    
+__________________________________________________________________________________________________
+conv_1 (Conv1D)                 (None, 482, 2)       40          input_1[0][0]                    
+__________________________________________________________________________________________________
+activation_0 (Activation)       (None, 482, 2)       0           conv_0[0][0]                     
+__________________________________________________________________________________________________
+activation_1 (Activation)       (None, 482, 2)       0           conv_1[0][0]                     
+__________________________________________________________________________________________________
+batch_norm_0 (BatchNormalizatio (None, 482, 2)       8           activation_0[0][0]               
+__________________________________________________________________________________________________
+batch_norm_1 (BatchNormalizatio (None, 482, 2)       8           activation_1[0][0]               
+__________________________________________________________________________________________________
+dropout_0 (Dropout)             (None, 482, 2)       0           batch_norm_0[0][0]               
+__________________________________________________________________________________________________
+dropout_1 (Dropout)             (None, 482, 2)       0           batch_norm_1[0][0]               
+__________________________________________________________________________________________________
+pooling_0 (MaxPooling1D)        (None, 241, 2)       0           dropout_0[0][0]                  
+__________________________________________________________________________________________________
+pooling_1 (MaxPooling1D)        (None, 241, 2)       0           dropout_1[0][0]                  
+__________________________________________________________________________________________________
+flatten_0 (Flatten)             (None, 482)          0           pooling_0[0][0]                  
+__________________________________________________________________________________________________
+flatten_1 (Flatten)             (None, 482)          0           pooling_1[0][0]                  
+__________________________________________________________________________________________________
+concatenate (Concatenate)       (None, 964)          0           flatten_0[0][0]                  
+                                                                 flatten_1[0][0]                  
+__________________________________________________________________________________________________
+dense (Dense)                   (None, 1)            964         concatenate[0][0]                
+__________________________________________________________________________________________________
+activation (Activation)         (None, 1)            0           dense[0][0]                      
+==================================================================================================
+Total params: 1,060
+Trainable params: 1,052
+Non-trainable params: 8
+__________________________________________________________________________________________________
+LOG:CROSS_VALIDATE: > train model [~]
+  1/429 [..............................] - ETA: 8s - loss: 0.6650 - binary_accuracy: 0.5938 42/429 [=>............................] - ETA: 0s - loss: 0.6589 - binary_accuracy: 0.6525 84/429 [====>.........................] - ETA: 0s - loss: 0.6601 - binary_accuracy: 0.6592126/429 [=======>......................] - ETA: 0s - loss: 0.6599 - binary_accuracy: 0.6627168/429 [==========>...................] - ETA: 0s - loss: 0.6603 - binary_accuracy: 0.6628210/429 [=============>................] - ETA: 0s - loss: 0.6603 - binary_accuracy: 0.6631252/429 [================>.............] - ETA: 0s - loss: 0.6617 - binary_accuracy: 0.6591294/429 [===================>..........] - ETA: 0s - loss: 0.6618 - binary_accuracy: 0.6575336/429 [======================>.......] - ETA: 0s - loss: 0.6618 - binary_accuracy: 0.6578378/429 [=========================>....] - ETA: 0s - loss: 0.6615 - binary_accuracy: 0.6591420/429 [============================>.] - ETA: 0s - loss: 0.6615 - binary_accuracy: 0.6592429/429 [==============================] - ETA: 0s - loss: 0.6617 - binary_accuracy: 0.6585429/429 [==============================] - 1s 3ms/step - loss: 0.6617 - binary_accuracy: 0.6585
+LOG:CROSS_VALIDATE: > Completed training..
+LOG:CROSS_VALIDATE: > Accuracy on validation data: 0.658474326133728 - Loss on validation data: 0.6616981625556946 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_sbsf_K2_0-1_without_3_model.h5
+/home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_sbsf_K2_0-1_without_3_model.h5
+[LOG][CROSS_VALIDATE]: Got OSError while saving
+LOG:RUN: > trained model [x]
+LOG:RUN: > run time: 451.82025426626205
+LOG:MAIN: writing to csv model_index;[0, 1];3
+LOG:MAIN:INFO: Excluded number: 4
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_sbsf.py'>) with channels [0, 1] (#2) and excluded 4
+
+LOG:RUN: > data loaded.
+LOG:CROSS_VALIDATE: NO SIGNALS USED: 2
+>> model created.
+LOG:CROSS_VALIDATE: start LOOCV training
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+Model: "model"
+__________________________________________________________________________________________________
+Layer (type)                    Output Shape         Param #     Connected to                     
+==================================================================================================
+input_0 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+input_1 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+conv_0 (Conv1D)                 (None, 482, 2)       40          input_0[0][0]                    
+__________________________________________________________________________________________________
+conv_1 (Conv1D)                 (None, 482, 2)       40          input_1[0][0]                    
+__________________________________________________________________________________________________
+activation_0 (Activation)       (None, 482, 2)       0           conv_0[0][0]                     
+__________________________________________________________________________________________________
+activation_1 (Activation)       (None, 482, 2)       0           conv_1[0][0]                     
+__________________________________________________________________________________________________
+batch_norm_0 (BatchNormalizatio (None, 482, 2)       8           activation_0[0][0]               
+__________________________________________________________________________________________________
+batch_norm_1 (BatchNormalizatio (None, 482, 2)       8           activation_1[0][0]               
+__________________________________________________________________________________________________
+dropout_0 (Dropout)             (None, 482, 2)       0           batch_norm_0[0][0]               
+__________________________________________________________________________________________________
+dropout_1 (Dropout)             (None, 482, 2)       0           batch_norm_1[0][0]               
+__________________________________________________________________________________________________
+pooling_0 (MaxPooling1D)        (None, 241, 2)       0           dropout_0[0][0]                  
+__________________________________________________________________________________________________
+pooling_1 (MaxPooling1D)        (None, 241, 2)       0           dropout_1[0][0]                  
+__________________________________________________________________________________________________
+flatten_0 (Flatten)             (None, 482)          0           pooling_0[0][0]                  
+__________________________________________________________________________________________________
+flatten_1 (Flatten)             (None, 482)          0           pooling_1[0][0]                  
+__________________________________________________________________________________________________
+concatenate (Concatenate)       (None, 964)          0           flatten_0[0][0]                  
+                                                                 flatten_1[0][0]                  
+__________________________________________________________________________________________________
+dense (Dense)                   (None, 1)            964         concatenate[0][0]                
+__________________________________________________________________________________________________
+activation (Activation)         (None, 1)            0           dense[0][0]                      
+==================================================================================================
+Total params: 1,060
+Trainable params: 1,052
+Non-trainable params: 8
+__________________________________________________________________________________________________
+LOG:CROSS_VALIDATE: > train model [~]
+Epoch 00027: early stopping
+  1/427 [..............................] - ETA: 1:01 - loss: 0.6489 - binary_accuracy: 0.6562 33/427 [=>............................] - ETA: 0s - loss: 0.6783 - binary_accuracy: 0.5360   65/427 [===>..........................] - ETA: 0s - loss: 0.6922 - binary_accuracy: 0.5495 97/427 [=====>........................] - ETA: 0s - loss: 0.7005 - binary_accuracy: 0.5445129/427 [========>.....................] - ETA: 0s - loss: 0.6971 - binary_accuracy: 0.5409161/427 [==========>...................] - ETA: 0s - loss: 0.6952 - binary_accuracy: 0.5353193/427 [============>.................] - ETA: 0s - loss: 0.6935 - binary_accuracy: 0.5335225/427 [==============>...............] - ETA: 0s - loss: 0.6925 - binary_accuracy: 0.5318258/427 [=================>............] - ETA: 0s - loss: 0.6912 - binary_accuracy: 0.5344291/427 [===================>..........] - ETA: 0s - loss: 0.6907 - binary_accuracy: 0.5330324/427 [=====================>........] - ETA: 0s - loss: 0.6904 - binary_accuracy: 0.5317357/427 [========================>.....] - ETA: 0s - loss: 0.6899 - binary_accuracy: 0.5318389/427 [==========================>...] - ETA: 0s - loss: 0.6897 - binary_accuracy: 0.5303421/427 [============================>.] - ETA: 0s - loss: 0.6894 - binary_accuracy: 0.5311427/427 [==============================] - ETA: 0s - loss: 0.6894 - binary_accuracy: 0.5312427/427 [==============================] - 2s 4ms/step - loss: 0.6894 - binary_accuracy: 0.5312
+LOG:CROSS_VALIDATE: > Completed training..
+LOG:CROSS_VALIDATE: > Accuracy on validation data: 0.5312088131904602 - Loss on validation data: 0.6894099116325378 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_sbsf_K2_0-1_without_4_model.h5
+/home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_sbsf_K2_0-1_without_4_model.h5
+[LOG][CROSS_VALIDATE]: Got OSError while saving
+LOG:RUN: > trained model [x]
+LOG:RUN: > run time: 124.22769932448864
+LOG:MAIN: writing to csv model_index;[0, 1];4
+LOG:MAIN:INFO: Excluded number: 5
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_sbsf.py'>) with channels [0, 1] (#2) and excluded 5
+
+LOG:RUN: > data loaded.
+LOG:CROSS_VALIDATE: NO SIGNALS USED: 2
+>> model created.
+LOG:CROSS_VALIDATE: start LOOCV training
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+Model: "model"
+__________________________________________________________________________________________________
+Layer (type)                    Output Shape         Param #     Connected to                     
+==================================================================================================
+input_0 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+input_1 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+conv_0 (Conv1D)                 (None, 482, 2)       40          input_0[0][0]                    
+__________________________________________________________________________________________________
+conv_1 (Conv1D)                 (None, 482, 2)       40          input_1[0][0]                    
+__________________________________________________________________________________________________
+activation_0 (Activation)       (None, 482, 2)       0           conv_0[0][0]                     
+__________________________________________________________________________________________________
+activation_1 (Activation)       (None, 482, 2)       0           conv_1[0][0]                     
+__________________________________________________________________________________________________
+batch_norm_0 (BatchNormalizatio (None, 482, 2)       8           activation_0[0][0]               
+__________________________________________________________________________________________________
+batch_norm_1 (BatchNormalizatio (None, 482, 2)       8           activation_1[0][0]               
+__________________________________________________________________________________________________
+dropout_0 (Dropout)             (None, 482, 2)       0           batch_norm_0[0][0]               
+__________________________________________________________________________________________________
+dropout_1 (Dropout)             (None, 482, 2)       0           batch_norm_1[0][0]               
+__________________________________________________________________________________________________
+pooling_0 (MaxPooling1D)        (None, 241, 2)       0           dropout_0[0][0]                  
+__________________________________________________________________________________________________
+pooling_1 (MaxPooling1D)        (None, 241, 2)       0           dropout_1[0][0]                  
+__________________________________________________________________________________________________
+flatten_0 (Flatten)             (None, 482)          0           pooling_0[0][0]                  
+__________________________________________________________________________________________________
+flatten_1 (Flatten)             (None, 482)          0           pooling_1[0][0]                  
+__________________________________________________________________________________________________
+concatenate (Concatenate)       (None, 964)          0           flatten_0[0][0]                  
+                                                                 flatten_1[0][0]                  
+__________________________________________________________________________________________________
+dense (Dense)                   (None, 1)            964         concatenate[0][0]                
+__________________________________________________________________________________________________
+activation (Activation)         (None, 1)            0           dense[0][0]                      
+==================================================================================================
+Total params: 1,060
+Trainable params: 1,052
+Non-trainable params: 8
+__________________________________________________________________________________________________
+LOG:CROSS_VALIDATE: > train model [~]
+Epoch 00017: early stopping
+  1/430 [..............................] - ETA: 8s - loss: 0.7002 - binary_accuracy: 0.5312 41/430 [=>............................] - ETA: 0s - loss: 0.6976 - binary_accuracy: 0.4977 82/430 [====>.........................] - ETA: 0s - loss: 0.7003 - binary_accuracy: 0.5023123/430 [=======>......................] - ETA: 0s - loss: 0.7019 - binary_accuracy: 0.4987164/430 [==========>...................] - ETA: 0s - loss: 0.7024 - binary_accuracy: 0.4966205/430 [=============>................] - ETA: 0s - loss: 0.7023 - binary_accuracy: 0.4983246/430 [================>.............] - ETA: 0s - loss: 0.7024 - binary_accuracy: 0.4966287/430 [===================>..........] - ETA: 0s - loss: 0.7026 - binary_accuracy: 0.4953328/430 [=====================>........] - ETA: 0s - loss: 0.7018 - binary_accuracy: 0.4961369/430 [========================>.....] - ETA: 0s - loss: 0.7024 - binary_accuracy: 0.4925410/430 [===========================>..] - ETA: 0s - loss: 0.7029 - binary_accuracy: 0.4899430/430 [==============================] - ETA: 0s - loss: 0.7028 - binary_accuracy: 0.4902430/430 [==============================] - 2s 4ms/step - loss: 0.7028 - binary_accuracy: 0.4902
+LOG:CROSS_VALIDATE: > Completed training..
+LOG:CROSS_VALIDATE: > Accuracy on validation data: 0.4902060627937317 - Loss on validation data: 0.7027699947357178 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_sbsf_K2_0-1_without_5_model.h5
+/home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_sbsf_K2_0-1_without_5_model.h5
+[LOG][CROSS_VALIDATE]: Got OSError while saving
+LOG:RUN: > trained model [x]
+LOG:RUN: > run time: 81.51732111349702
+LOG:MAIN: writing to csv model_index;[0, 1];5
+LOG:MAIN:INFO: chandra_kbsf
+LOG:MAIN:INFO: Channels=[0, 1]
+LOG:MAIN:INFO: Excluded number: 0
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_kbsf.py'>) with channels [0, 1] (#2) and excluded 0
+
+LOG:RUN: > data loaded.
+LOG:CROSS_VALIDATE: NO SIGNALS USED: 2
+LOG:CROSS_VALIDATE: start LOOCV training
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+Model: "model"
+__________________________________________________________________________________________________
+Layer (type)                    Output Shape         Param #     Connected to                     
+==================================================================================================
+input_0 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+input_1 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+conv_00 (Conv1D)                (None, 482, 2)       40          input_0[0][0]                    
+__________________________________________________________________________________________________
+conv_01 (Conv1D)                (None, 482, 2)       40          input_0[0][0]                    
+__________________________________________________________________________________________________
+conv_10 (Conv1D)                (None, 482, 2)       40          input_1[0][0]                    
+__________________________________________________________________________________________________
+conv_11 (Conv1D)                (None, 482, 2)       40          input_1[0][0]                    
+__________________________________________________________________________________________________
+activation_00 (Activation)      (None, 482, 2)       0           conv_00[0][0]                    
+__________________________________________________________________________________________________
+activation_01 (Activation)      (None, 482, 2)       0           conv_01[0][0]                    
+__________________________________________________________________________________________________
+activation_10 (Activation)      (None, 482, 2)       0           conv_10[0][0]                    
+__________________________________________________________________________________________________
+activation_11 (Activation)      (None, 482, 2)       0           conv_11[0][0]                    
+__________________________________________________________________________________________________
+batch_norm_00 (BatchNormalizati (None, 482, 2)       8           activation_00[0][0]              
+__________________________________________________________________________________________________
+batch_norm_01 (BatchNormalizati (None, 482, 2)       8           activation_01[0][0]              
+__________________________________________________________________________________________________
+batch_norm_10 (BatchNormalizati (None, 482, 2)       8           activation_10[0][0]              
+__________________________________________________________________________________________________
+batch_norm_11 (BatchNormalizati (None, 482, 2)       8           activation_11[0][0]              
+__________________________________________________________________________________________________
+dropout_00 (Dropout)            (None, 482, 2)       0           batch_norm_00[0][0]              
+__________________________________________________________________________________________________
+dropout_01 (Dropout)            (None, 482, 2)       0           batch_norm_01[0][0]              
+__________________________________________________________________________________________________
+dropout_10 (Dropout)            (None, 482, 2)       0           batch_norm_10[0][0]              
+__________________________________________________________________________________________________
+dropout_11 (Dropout)            (None, 482, 2)       0           batch_norm_11[0][0]              
+__________________________________________________________________________________________________
+pooling_00 (MaxPooling1D)       (None, 241, 2)       0           dropout_00[0][0]                 
+__________________________________________________________________________________________________
+pooling_01 (MaxPooling1D)       (None, 241, 2)       0           dropout_01[0][0]                 
+__________________________________________________________________________________________________
+pooling_10 (MaxPooling1D)       (None, 241, 2)       0           dropout_10[0][0]                 
+__________________________________________________________________________________________________
+pooling_11 (MaxPooling1D)       (None, 241, 2)       0           dropout_11[0][0]                 
+__________________________________________________________________________________________________
+flatten_00 (Flatten)            (None, 482)          0           pooling_00[0][0]                 
+__________________________________________________________________________________________________
+flatten_01 (Flatten)            (None, 482)          0           pooling_01[0][0]                 
+__________________________________________________________________________________________________
+flatten_10 (Flatten)            (None, 482)          0           pooling_10[0][0]                 
+__________________________________________________________________________________________________
+flatten_11 (Flatten)            (None, 482)          0           pooling_11[0][0]                 
+__________________________________________________________________________________________________
+concatenate (Concatenate)       (None, 1928)         0           flatten_00[0][0]                 
+                                                                 flatten_01[0][0]                 
+                                                                 flatten_10[0][0]                 
+                                                                 flatten_11[0][0]                 
+__________________________________________________________________________________________________
+dense (Dense)                   (None, 1)            1928        concatenate[0][0]                
+__________________________________________________________________________________________________
+activation (Activation)         (None, 1)            0           dense[0][0]                      
+==================================================================================================
+Total params: 2,120
+Trainable params: 2,104
+Non-trainable params: 16
+__________________________________________________________________________________________________
+LOG:CROSS_VALIDATE: > train model [~]
+Epoch 00026: early stopping
+  1/412 [..............................] - ETA: 8s - loss: 0.0113 - binary_accuracy: 1.0000 35/412 [=>............................] - ETA: 0s - loss: 0.0169 - binary_accuracy: 0.9973 70/412 [====>.........................] - ETA: 0s - loss: 0.0402 - binary_accuracy: 0.9871105/412 [======>.......................] - ETA: 0s - loss: 0.0394 - binary_accuracy: 0.9905140/412 [=========>....................] - ETA: 0s - loss: 0.0392 - binary_accuracy: 0.9915175/412 [===========>..................] - ETA: 0s - loss: 0.0392 - binary_accuracy: 0.9929210/412 [==============>...............] - ETA: 0s - loss: 0.0393 - binary_accuracy: 0.9933245/412 [================>.............] - ETA: 0s - loss: 0.0391 - binary_accuracy: 0.9939279/412 [===================>..........] - ETA: 0s - loss: 0.0386 - binary_accuracy: 0.9944314/412 [=====================>........] - ETA: 0s - loss: 0.0388 - binary_accuracy: 0.9947349/412 [========================>.....] - ETA: 0s - loss: 0.0388 - binary_accuracy: 0.9952384/412 [==========================>...] - ETA: 0s - loss: 0.0393 - binary_accuracy: 0.9951412/412 [==============================] - 1s 1ms/step - loss: 0.0393 - binary_accuracy: 0.9953
+LOG:CROSS_VALIDATE: > Completed training..
+LOG:CROSS_VALIDATE: > Accuracy on validation data: 0.995293378829956 - Loss on validation data: 0.03929667919874191 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_kbsf_K2_0-1_without_0_model.h5
+/home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_kbsf_K2_0-1_without_0_model.h5
+[LOG][CROSS_VALIDATE]: Saved model and weights
+LOG:RUN: > trained model [x]
+LOG:RUN: > run time: 167.70963129214942
+LOG:MAIN: writing to csv model_index;[0, 1];0
+LOG:MAIN:INFO: Excluded number: 1
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_kbsf.py'>) with channels [0, 1] (#2) and excluded 1
+
+LOG:RUN: > data loaded.
+LOG:CROSS_VALIDATE: NO SIGNALS USED: 2
+LOG:CROSS_VALIDATE: start LOOCV training
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+Model: "model"
+__________________________________________________________________________________________________
+Layer (type)                    Output Shape         Param #     Connected to                     
+==================================================================================================
+input_0 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+input_1 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+conv_00 (Conv1D)                (None, 482, 2)       40          input_0[0][0]                    
+__________________________________________________________________________________________________
+conv_01 (Conv1D)                (None, 482, 2)       40          input_0[0][0]                    
+__________________________________________________________________________________________________
+conv_10 (Conv1D)                (None, 482, 2)       40          input_1[0][0]                    
+__________________________________________________________________________________________________
+conv_11 (Conv1D)                (None, 482, 2)       40          input_1[0][0]                    
+__________________________________________________________________________________________________
+activation_00 (Activation)      (None, 482, 2)       0           conv_00[0][0]                    
+__________________________________________________________________________________________________
+activation_01 (Activation)      (None, 482, 2)       0           conv_01[0][0]                    
+__________________________________________________________________________________________________
+activation_10 (Activation)      (None, 482, 2)       0           conv_10[0][0]                    
+__________________________________________________________________________________________________
+activation_11 (Activation)      (None, 482, 2)       0           conv_11[0][0]                    
+__________________________________________________________________________________________________
+batch_norm_00 (BatchNormalizati (None, 482, 2)       8           activation_00[0][0]              
+__________________________________________________________________________________________________
+batch_norm_01 (BatchNormalizati (None, 482, 2)       8           activation_01[0][0]              
+__________________________________________________________________________________________________
+batch_norm_10 (BatchNormalizati (None, 482, 2)       8           activation_10[0][0]              
+__________________________________________________________________________________________________
+batch_norm_11 (BatchNormalizati (None, 482, 2)       8           activation_11[0][0]              
+__________________________________________________________________________________________________
+dropout_00 (Dropout)            (None, 482, 2)       0           batch_norm_00[0][0]              
+__________________________________________________________________________________________________
+dropout_01 (Dropout)            (None, 482, 2)       0           batch_norm_01[0][0]              
+__________________________________________________________________________________________________
+dropout_10 (Dropout)            (None, 482, 2)       0           batch_norm_10[0][0]              
+__________________________________________________________________________________________________
+dropout_11 (Dropout)            (None, 482, 2)       0           batch_norm_11[0][0]              
+__________________________________________________________________________________________________
+pooling_00 (MaxPooling1D)       (None, 241, 2)       0           dropout_00[0][0]                 
+__________________________________________________________________________________________________
+pooling_01 (MaxPooling1D)       (None, 241, 2)       0           dropout_01[0][0]                 
+__________________________________________________________________________________________________
+pooling_10 (MaxPooling1D)       (None, 241, 2)       0           dropout_10[0][0]                 
+__________________________________________________________________________________________________
+pooling_11 (MaxPooling1D)       (None, 241, 2)       0           dropout_11[0][0]                 
+__________________________________________________________________________________________________
+flatten_00 (Flatten)            (None, 482)          0           pooling_00[0][0]                 
+__________________________________________________________________________________________________
+flatten_01 (Flatten)            (None, 482)          0           pooling_01[0][0]                 
+__________________________________________________________________________________________________
+flatten_10 (Flatten)            (None, 482)          0           pooling_10[0][0]                 
+__________________________________________________________________________________________________
+flatten_11 (Flatten)            (None, 482)          0           pooling_11[0][0]                 
+__________________________________________________________________________________________________
+concatenate (Concatenate)       (None, 1928)         0           flatten_00[0][0]                 
+                                                                 flatten_01[0][0]                 
+                                                                 flatten_10[0][0]                 
+                                                                 flatten_11[0][0]                 
+__________________________________________________________________________________________________
+dense (Dense)                   (None, 1)            1928        concatenate[0][0]                
+__________________________________________________________________________________________________
+activation (Activation)         (None, 1)            0           dense[0][0]                      
+==================================================================================================
+Total params: 2,120
+Trainable params: 2,104
+Non-trainable params: 16
+__________________________________________________________________________________________________
+LOG:CROSS_VALIDATE: > train model [~]
+Epoch 00023: early stopping
+  1/408 [..............................] - ETA: 8s - loss: 0.7904 - binary_accuracy: 0.3750 34/408 [=>............................] - ETA: 0s - loss: 0.7794 - binary_accuracy: 0.4678 68/408 [====>.........................] - ETA: 0s - loss: 0.7817 - binary_accuracy: 0.4779102/408 [======>.......................] - ETA: 0s - loss: 0.7826 - binary_accuracy: 0.4700136/408 [=========>....................] - ETA: 0s - loss: 0.7808 - binary_accuracy: 0.4612170/408 [===========>..................] - ETA: 0s - loss: 0.7832 - binary_accuracy: 0.4482204/408 [==============>...............] - ETA: 0s - loss: 0.7822 - binary_accuracy: 0.4435238/408 [================>.............] - ETA: 0s - loss: 0.7819 - binary_accuracy: 0.4375272/408 [===================>..........] - ETA: 0s - loss: 0.7817 - binary_accuracy: 0.4327306/408 [=====================>........] - ETA: 0s - loss: 0.7803 - binary_accuracy: 0.4313340/408 [========================>.....] - ETA: 0s - loss: 0.7791 - binary_accuracy: 0.4305374/408 [==========================>...] - ETA: 0s - loss: 0.7777 - binary_accuracy: 0.4327408/408 [==============================] - ETA: 0s - loss: 0.7780 - binary_accuracy: 0.4303408/408 [==============================] - 1s 1ms/step - loss: 0.7780 - binary_accuracy: 0.4303
+LOG:CROSS_VALIDATE: > Completed training..
+LOG:CROSS_VALIDATE: > Accuracy on validation data: 0.43031466007232666 - Loss on validation data: 0.7780296206474304 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_kbsf_K2_0-1_without_1_model.h5
+/home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_kbsf_K2_0-1_without_1_model.h5
+[LOG][CROSS_VALIDATE]: Got OSError while saving
+LOG:RUN: > trained model [x]
+LOG:RUN: > run time: 147.18104356527328
+LOG:MAIN: writing to csv model_index;[0, 1];1
+LOG:MAIN:INFO: Excluded number: 2
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_kbsf.py'>) with channels [0, 1] (#2) and excluded 2
+
+LOG:RUN: > data loaded.
+LOG:CROSS_VALIDATE: NO SIGNALS USED: 2
+LOG:CROSS_VALIDATE: start LOOCV training
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+Model: "model"
+__________________________________________________________________________________________________
+Layer (type)                    Output Shape         Param #     Connected to                     
+==================================================================================================
+input_0 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+input_1 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+conv_00 (Conv1D)                (None, 482, 2)       40          input_0[0][0]                    
+__________________________________________________________________________________________________
+conv_01 (Conv1D)                (None, 482, 2)       40          input_0[0][0]                    
+__________________________________________________________________________________________________
+conv_10 (Conv1D)                (None, 482, 2)       40          input_1[0][0]                    
+__________________________________________________________________________________________________
+conv_11 (Conv1D)                (None, 482, 2)       40          input_1[0][0]                    
+__________________________________________________________________________________________________
+activation_00 (Activation)      (None, 482, 2)       0           conv_00[0][0]                    
+__________________________________________________________________________________________________
+activation_01 (Activation)      (None, 482, 2)       0           conv_01[0][0]                    
+__________________________________________________________________________________________________
+activation_10 (Activation)      (None, 482, 2)       0           conv_10[0][0]                    
+__________________________________________________________________________________________________
+activation_11 (Activation)      (None, 482, 2)       0           conv_11[0][0]                    
+__________________________________________________________________________________________________
+batch_norm_00 (BatchNormalizati (None, 482, 2)       8           activation_00[0][0]              
+__________________________________________________________________________________________________
+batch_norm_01 (BatchNormalizati (None, 482, 2)       8           activation_01[0][0]              
+__________________________________________________________________________________________________
+batch_norm_10 (BatchNormalizati (None, 482, 2)       8           activation_10[0][0]              
+__________________________________________________________________________________________________
+batch_norm_11 (BatchNormalizati (None, 482, 2)       8           activation_11[0][0]              
+__________________________________________________________________________________________________
+dropout_00 (Dropout)            (None, 482, 2)       0           batch_norm_00[0][0]              
+__________________________________________________________________________________________________
+dropout_01 (Dropout)            (None, 482, 2)       0           batch_norm_01[0][0]              
+__________________________________________________________________________________________________
+dropout_10 (Dropout)            (None, 482, 2)       0           batch_norm_10[0][0]              
+__________________________________________________________________________________________________
+dropout_11 (Dropout)            (None, 482, 2)       0           batch_norm_11[0][0]              
+__________________________________________________________________________________________________
+pooling_00 (MaxPooling1D)       (None, 241, 2)       0           dropout_00[0][0]                 
+__________________________________________________________________________________________________
+pooling_01 (MaxPooling1D)       (None, 241, 2)       0           dropout_01[0][0]                 
+__________________________________________________________________________________________________
+pooling_10 (MaxPooling1D)       (None, 241, 2)       0           dropout_10[0][0]                 
+__________________________________________________________________________________________________
+pooling_11 (MaxPooling1D)       (None, 241, 2)       0           dropout_11[0][0]                 
+__________________________________________________________________________________________________
+flatten_00 (Flatten)            (None, 482)          0           pooling_00[0][0]                 
+__________________________________________________________________________________________________
+flatten_01 (Flatten)            (None, 482)          0           pooling_01[0][0]                 
+__________________________________________________________________________________________________
+flatten_10 (Flatten)            (None, 482)          0           pooling_10[0][0]                 
+__________________________________________________________________________________________________
+flatten_11 (Flatten)            (None, 482)          0           pooling_11[0][0]                 
+__________________________________________________________________________________________________
+concatenate (Concatenate)       (None, 1928)         0           flatten_00[0][0]                 
+                                                                 flatten_01[0][0]                 
+                                                                 flatten_10[0][0]                 
+                                                                 flatten_11[0][0]                 
+__________________________________________________________________________________________________
+dense (Dense)                   (None, 1)            1928        concatenate[0][0]                
+__________________________________________________________________________________________________
+activation (Activation)         (None, 1)            0           dense[0][0]                      
+==================================================================================================
+Total params: 2,120
+Trainable params: 2,104
+Non-trainable params: 16
+__________________________________________________________________________________________________
+LOG:CROSS_VALIDATE: > train model [~]
+Epoch 00013: early stopping
+  1/411 [..............................] - ETA: 8s - loss: 0.7415 - binary_accuracy: 0.2812 34/411 [=>............................] - ETA: 0s - loss: 0.7332 - binary_accuracy: 0.3612 68/411 [===>..........................] - ETA: 0s - loss: 0.7514 - binary_accuracy: 0.3709102/411 [======>.......................] - ETA: 0s - loss: 0.7383 - binary_accuracy: 0.3851136/411 [========>.....................] - ETA: 0s - loss: 0.7358 - binary_accuracy: 0.3789170/411 [===========>..................] - ETA: 0s - loss: 0.7334 - binary_accuracy: 0.3767204/411 [=============>................] - ETA: 0s - loss: 0.7319 - binary_accuracy: 0.3739238/411 [================>.............] - ETA: 0s - loss: 0.7306 - binary_accuracy: 0.3730272/411 [==================>...........] - ETA: 0s - loss: 0.7302 - binary_accuracy: 0.3696306/411 [=====================>........] - ETA: 0s - loss: 0.7297 - binary_accuracy: 0.3695340/411 [=======================>......] - ETA: 0s - loss: 0.7286 - binary_accuracy: 0.3711374/411 [==========================>...] - ETA: 0s - loss: 0.7279 - binary_accuracy: 0.3719408/411 [============================>.] - ETA: 0s - loss: 0.7277 - binary_accuracy: 0.3709411/411 [==============================] - 1s 1ms/step - loss: 0.7277 - binary_accuracy: 0.3710
+LOG:CROSS_VALIDATE: > Completed training..
+LOG:CROSS_VALIDATE: > Accuracy on validation data: 0.37098002433776855 - Loss on validation data: 0.7276563048362732 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_kbsf_K2_0-1_without_2_model.h5
+/home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_kbsf_K2_0-1_without_2_model.h5
+[LOG][CROSS_VALIDATE]: Got OSError while saving
+LOG:RUN: > trained model [x]
+LOG:RUN: > run time: 82.63166994974017
+LOG:MAIN: writing to csv model_index;[0, 1];2
+LOG:MAIN:INFO: Excluded number: 3
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_kbsf.py'>) with channels [0, 1] (#2) and excluded 3
+
+LOG:RUN: > data loaded.
+LOG:CROSS_VALIDATE: NO SIGNALS USED: 2
+LOG:CROSS_VALIDATE: start LOOCV training
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+Model: "model"
+__________________________________________________________________________________________________
+Layer (type)                    Output Shape         Param #     Connected to                     
+==================================================================================================
+input_0 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+input_1 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+conv_00 (Conv1D)                (None, 482, 2)       40          input_0[0][0]                    
+__________________________________________________________________________________________________
+conv_01 (Conv1D)                (None, 482, 2)       40          input_0[0][0]                    
+__________________________________________________________________________________________________
+conv_10 (Conv1D)                (None, 482, 2)       40          input_1[0][0]                    
+__________________________________________________________________________________________________
+conv_11 (Conv1D)                (None, 482, 2)       40          input_1[0][0]                    
+__________________________________________________________________________________________________
+activation_00 (Activation)      (None, 482, 2)       0           conv_00[0][0]                    
+__________________________________________________________________________________________________
+activation_01 (Activation)      (None, 482, 2)       0           conv_01[0][0]                    
+__________________________________________________________________________________________________
+activation_10 (Activation)      (None, 482, 2)       0           conv_10[0][0]                    
+__________________________________________________________________________________________________
+activation_11 (Activation)      (None, 482, 2)       0           conv_11[0][0]                    
+__________________________________________________________________________________________________
+batch_norm_00 (BatchNormalizati (None, 482, 2)       8           activation_00[0][0]              
+__________________________________________________________________________________________________
+batch_norm_01 (BatchNormalizati (None, 482, 2)       8           activation_01[0][0]              
+__________________________________________________________________________________________________
+batch_norm_10 (BatchNormalizati (None, 482, 2)       8           activation_10[0][0]              
+__________________________________________________________________________________________________
+batch_norm_11 (BatchNormalizati (None, 482, 2)       8           activation_11[0][0]              
+__________________________________________________________________________________________________
+dropout_00 (Dropout)            (None, 482, 2)       0           batch_norm_00[0][0]              
+__________________________________________________________________________________________________
+dropout_01 (Dropout)            (None, 482, 2)       0           batch_norm_01[0][0]              
+__________________________________________________________________________________________________
+dropout_10 (Dropout)            (None, 482, 2)       0           batch_norm_10[0][0]              
+__________________________________________________________________________________________________
+dropout_11 (Dropout)            (None, 482, 2)       0           batch_norm_11[0][0]              
+__________________________________________________________________________________________________
+pooling_00 (MaxPooling1D)       (None, 241, 2)       0           dropout_00[0][0]                 
+__________________________________________________________________________________________________
+pooling_01 (MaxPooling1D)       (None, 241, 2)       0           dropout_01[0][0]                 
+__________________________________________________________________________________________________
+pooling_10 (MaxPooling1D)       (None, 241, 2)       0           dropout_10[0][0]                 
+__________________________________________________________________________________________________
+pooling_11 (MaxPooling1D)       (None, 241, 2)       0           dropout_11[0][0]                 
+__________________________________________________________________________________________________
+flatten_00 (Flatten)            (None, 482)          0           pooling_00[0][0]                 
+__________________________________________________________________________________________________
+flatten_01 (Flatten)            (None, 482)          0           pooling_01[0][0]                 
+__________________________________________________________________________________________________
+flatten_10 (Flatten)            (None, 482)          0           pooling_10[0][0]                 
+__________________________________________________________________________________________________
+flatten_11 (Flatten)            (None, 482)          0           pooling_11[0][0]                 
+__________________________________________________________________________________________________
+concatenate (Concatenate)       (None, 1928)         0           flatten_00[0][0]                 
+                                                                 flatten_01[0][0]                 
+                                                                 flatten_10[0][0]                 
+                                                                 flatten_11[0][0]                 
+__________________________________________________________________________________________________
+dense (Dense)                   (None, 1)            1928        concatenate[0][0]                
+__________________________________________________________________________________________________
+activation (Activation)         (None, 1)            0           dense[0][0]                      
+==================================================================================================
+Total params: 2,120
+Trainable params: 2,104
+Non-trainable params: 16
+__________________________________________________________________________________________________
+LOG:CROSS_VALIDATE: > train model [~]
+Epoch 00018: early stopping
+  1/429 [..............................] - ETA: 8s - loss: 0.6875 - binary_accuracy: 0.5625 32/429 [=>............................] - ETA: 0s - loss: 0.6718 - binary_accuracy: 0.5732 66/429 [===>..........................] - ETA: 0s - loss: 0.6929 - binary_accuracy: 0.5819100/429 [=====>........................] - ETA: 0s - loss: 0.6900 - binary_accuracy: 0.5769134/429 [========>.....................] - ETA: 0s - loss: 0.6859 - binary_accuracy: 0.5837168/429 [==========>...................] - ETA: 0s - loss: 0.6829 - binary_accuracy: 0.5858202/429 [=============>................] - ETA: 0s - loss: 0.6815 - binary_accuracy: 0.5854236/429 [===============>..............] - ETA: 0s - loss: 0.6794 - binary_accuracy: 0.5855270/429 [=================>............] - ETA: 0s - loss: 0.6784 - binary_accuracy: 0.5852304/429 [====================>.........] - ETA: 0s - loss: 0.6782 - binary_accuracy: 0.5823338/429 [======================>.......] - ETA: 0s - loss: 0.6785 - binary_accuracy: 0.5792372/429 [=========================>....] - ETA: 0s - loss: 0.6794 - binary_accuracy: 0.5748406/429 [===========================>..] - ETA: 0s - loss: 0.6795 - binary_accuracy: 0.5725429/429 [==============================] - 1s 2ms/step - loss: 0.6792 - binary_accuracy: 0.5723
+LOG:CROSS_VALIDATE: > Completed training..
+LOG:CROSS_VALIDATE: > Accuracy on validation data: 0.5723453760147095 - Loss on validation data: 0.6791612505912781 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_kbsf_K2_0-1_without_3_model.h5
+/home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_kbsf_K2_0-1_without_3_model.h5
+[LOG][CROSS_VALIDATE]: Got OSError while saving
+LOG:RUN: > trained model [x]
+LOG:RUN: > run time: 121.64062664099038
+LOG:MAIN: writing to csv model_index;[0, 1];3
+LOG:MAIN:INFO: Excluded number: 4
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_kbsf.py'>) with channels [0, 1] (#2) and excluded 4
+
+LOG:RUN: > data loaded.
+LOG:CROSS_VALIDATE: NO SIGNALS USED: 2
+LOG:CROSS_VALIDATE: start LOOCV training
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+Model: "model"
+__________________________________________________________________________________________________
+Layer (type)                    Output Shape         Param #     Connected to                     
+==================================================================================================
+input_0 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+input_1 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+conv_00 (Conv1D)                (None, 482, 2)       40          input_0[0][0]                    
+__________________________________________________________________________________________________
+conv_01 (Conv1D)                (None, 482, 2)       40          input_0[0][0]                    
+__________________________________________________________________________________________________
+conv_10 (Conv1D)                (None, 482, 2)       40          input_1[0][0]                    
+__________________________________________________________________________________________________
+conv_11 (Conv1D)                (None, 482, 2)       40          input_1[0][0]                    
+__________________________________________________________________________________________________
+activation_00 (Activation)      (None, 482, 2)       0           conv_00[0][0]                    
+__________________________________________________________________________________________________
+activation_01 (Activation)      (None, 482, 2)       0           conv_01[0][0]                    
+__________________________________________________________________________________________________
+activation_10 (Activation)      (None, 482, 2)       0           conv_10[0][0]                    
+__________________________________________________________________________________________________
+activation_11 (Activation)      (None, 482, 2)       0           conv_11[0][0]                    
+__________________________________________________________________________________________________
+batch_norm_00 (BatchNormalizati (None, 482, 2)       8           activation_00[0][0]              
+__________________________________________________________________________________________________
+batch_norm_01 (BatchNormalizati (None, 482, 2)       8           activation_01[0][0]              
+__________________________________________________________________________________________________
+batch_norm_10 (BatchNormalizati (None, 482, 2)       8           activation_10[0][0]              
+__________________________________________________________________________________________________
+batch_norm_11 (BatchNormalizati (None, 482, 2)       8           activation_11[0][0]              
+__________________________________________________________________________________________________
+dropout_00 (Dropout)            (None, 482, 2)       0           batch_norm_00[0][0]              
+__________________________________________________________________________________________________
+dropout_01 (Dropout)            (None, 482, 2)       0           batch_norm_01[0][0]              
+__________________________________________________________________________________________________
+dropout_10 (Dropout)            (None, 482, 2)       0           batch_norm_10[0][0]              
+__________________________________________________________________________________________________
+dropout_11 (Dropout)            (None, 482, 2)       0           batch_norm_11[0][0]              
+__________________________________________________________________________________________________
+pooling_00 (MaxPooling1D)       (None, 241, 2)       0           dropout_00[0][0]                 
+__________________________________________________________________________________________________
+pooling_01 (MaxPooling1D)       (None, 241, 2)       0           dropout_01[0][0]                 
+__________________________________________________________________________________________________
+pooling_10 (MaxPooling1D)       (None, 241, 2)       0           dropout_10[0][0]                 
+__________________________________________________________________________________________________
+pooling_11 (MaxPooling1D)       (None, 241, 2)       0           dropout_11[0][0]                 
+__________________________________________________________________________________________________
+flatten_00 (Flatten)            (None, 482)          0           pooling_00[0][0]                 
+__________________________________________________________________________________________________
+flatten_01 (Flatten)            (None, 482)          0           pooling_01[0][0]                 
+__________________________________________________________________________________________________
+flatten_10 (Flatten)            (None, 482)          0           pooling_10[0][0]                 
+__________________________________________________________________________________________________
+flatten_11 (Flatten)            (None, 482)          0           pooling_11[0][0]                 
+__________________________________________________________________________________________________
+concatenate (Concatenate)       (None, 1928)         0           flatten_00[0][0]                 
+                                                                 flatten_01[0][0]                 
+                                                                 flatten_10[0][0]                 
+                                                                 flatten_11[0][0]                 
+__________________________________________________________________________________________________
+dense (Dense)                   (None, 1)            1928        concatenate[0][0]                
+__________________________________________________________________________________________________
+activation (Activation)         (None, 1)            0           dense[0][0]                      
+==================================================================================================
+Total params: 2,120
+Trainable params: 2,104
+Non-trainable params: 16
+__________________________________________________________________________________________________
+LOG:CROSS_VALIDATE: > train model [~]
+Epoch 00014: early stopping
+  1/427 [..............................] - ETA: 1:22 - loss: 0.6024 - binary_accuracy: 0.6875 29/427 [=>............................] - ETA: 0s - loss: 0.6262 - binary_accuracy: 0.6821   57/427 [===>..........................] - ETA: 0s - loss: 0.6295 - binary_accuracy: 0.6798 85/427 [====>.........................] - ETA: 0s - loss: 0.6349 - binary_accuracy: 0.6816113/427 [======>.......................] - ETA: 0s - loss: 0.6386 - binary_accuracy: 0.6798141/427 [========>.....................] - ETA: 0s - loss: 0.6398 - binary_accuracy: 0.6793169/427 [==========>...................] - ETA: 0s - loss: 0.6402 - binary_accuracy: 0.6783197/427 [============>.................] - ETA: 0s - loss: 0.6417 - binary_accuracy: 0.6761225/427 [==============>...............] - ETA: 0s - loss: 0.6420 - binary_accuracy: 0.6747253/427 [================>.............] - ETA: 0s - loss: 0.6413 - binary_accuracy: 0.6772281/427 [==================>...........] - ETA: 0s - loss: 0.6408 - binary_accuracy: 0.6776309/427 [====================>.........] - ETA: 0s - loss: 0.6409 - binary_accuracy: 0.6776337/427 [======================>.......] - ETA: 0s - loss: 0.6407 - binary_accuracy: 0.6778365/427 [========================>.....] - ETA: 0s - loss: 0.6407 - binary_accuracy: 0.6784393/427 [==========================>...] - ETA: 0s - loss: 0.6412 - binary_accuracy: 0.6775421/427 [============================>.] - ETA: 0s - loss: 0.6408 - binary_accuracy: 0.6785427/427 [==============================] - 1s 2ms/step - loss: 0.6408 - binary_accuracy: 0.6787
+LOG:CROSS_VALIDATE: > Completed training..
+LOG:CROSS_VALIDATE: > Accuracy on validation data: 0.6786813139915466 - Loss on validation data: 0.6408166885375977 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_kbsf_K2_0-1_without_4_model.h5
+/home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_kbsf_K2_0-1_without_4_model.h5
+[LOG][CROSS_VALIDATE]: Got OSError while saving
+LOG:RUN: > trained model [x]
+LOG:RUN: > run time: 94.41314528882504
+LOG:MAIN: writing to csv model_index;[0, 1];4
+LOG:MAIN:INFO: Excluded number: 5
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_kbsf.py'>) with channels [0, 1] (#2) and excluded 5
+
+LOG:RUN: > data loaded.
+LOG:CROSS_VALIDATE: NO SIGNALS USED: 2
+LOG:CROSS_VALIDATE: start LOOCV training
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg and ppg data.
+Model: "model"
+__________________________________________________________________________________________________
+Layer (type)                    Output Shape         Param #     Connected to                     
+==================================================================================================
+input_0 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+input_1 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+conv_00 (Conv1D)                (None, 482, 2)       40          input_0[0][0]                    
+__________________________________________________________________________________________________
+conv_01 (Conv1D)                (None, 482, 2)       40          input_0[0][0]                    
+__________________________________________________________________________________________________
+conv_10 (Conv1D)                (None, 482, 2)       40          input_1[0][0]                    
+__________________________________________________________________________________________________
+conv_11 (Conv1D)                (None, 482, 2)       40          input_1[0][0]                    
+__________________________________________________________________________________________________
+activation_00 (Activation)      (None, 482, 2)       0           conv_00[0][0]                    
+__________________________________________________________________________________________________
+activation_01 (Activation)      (None, 482, 2)       0           conv_01[0][0]                    
+__________________________________________________________________________________________________
+activation_10 (Activation)      (None, 482, 2)       0           conv_10[0][0]                    
+__________________________________________________________________________________________________
+activation_11 (Activation)      (None, 482, 2)       0           conv_11[0][0]                    
+__________________________________________________________________________________________________
+batch_norm_00 (BatchNormalizati (None, 482, 2)       8           activation_00[0][0]              
+__________________________________________________________________________________________________
+batch_norm_01 (BatchNormalizati (None, 482, 2)       8           activation_01[0][0]              
+__________________________________________________________________________________________________
+batch_norm_10 (BatchNormalizati (None, 482, 2)       8           activation_10[0][0]              
+__________________________________________________________________________________________________
+batch_norm_11 (BatchNormalizati (None, 482, 2)       8           activation_11[0][0]              
+__________________________________________________________________________________________________
+dropout_00 (Dropout)            (None, 482, 2)       0           batch_norm_00[0][0]              
+__________________________________________________________________________________________________
+dropout_01 (Dropout)            (None, 482, 2)       0           batch_norm_01[0][0]              
+__________________________________________________________________________________________________
+dropout_10 (Dropout)            (None, 482, 2)       0           batch_norm_10[0][0]              
+__________________________________________________________________________________________________
+dropout_11 (Dropout)            (None, 482, 2)       0           batch_norm_11[0][0]              
+__________________________________________________________________________________________________
+pooling_00 (MaxPooling1D)       (None, 241, 2)       0           dropout_00[0][0]                 
+__________________________________________________________________________________________________
+pooling_01 (MaxPooling1D)       (None, 241, 2)       0           dropout_01[0][0]                 
+__________________________________________________________________________________________________
+pooling_10 (MaxPooling1D)       (None, 241, 2)       0           dropout_10[0][0]                 
+__________________________________________________________________________________________________
+pooling_11 (MaxPooling1D)       (None, 241, 2)       0           dropout_11[0][0]                 
+__________________________________________________________________________________________________
+flatten_00 (Flatten)            (None, 482)          0           pooling_00[0][0]                 
+__________________________________________________________________________________________________
+flatten_01 (Flatten)            (None, 482)          0           pooling_01[0][0]                 
+__________________________________________________________________________________________________
+flatten_10 (Flatten)            (None, 482)          0           pooling_10[0][0]                 
+__________________________________________________________________________________________________
+flatten_11 (Flatten)            (None, 482)          0           pooling_11[0][0]                 
+__________________________________________________________________________________________________
+concatenate (Concatenate)       (None, 1928)         0           flatten_00[0][0]                 
+                                                                 flatten_01[0][0]                 
+                                                                 flatten_10[0][0]                 
+                                                                 flatten_11[0][0]                 
+__________________________________________________________________________________________________
+dense (Dense)                   (None, 1)            1928        concatenate[0][0]                
+__________________________________________________________________________________________________
+activation (Activation)         (None, 1)            0           dense[0][0]                      
+==================================================================================================
+Total params: 2,120
+Trainable params: 2,104
+Non-trainable params: 16
+__________________________________________________________________________________________________
+LOG:CROSS_VALIDATE: > train model [~]
+Epoch 00017: early stopping
+  1/430 [..............................] - ETA: 8s - loss: 0.7076 - binary_accuracy: 0.5938 36/430 [=>............................] - ETA: 0s - loss: 0.6771 - binary_accuracy: 0.6016 71/430 [===>..........................] - ETA: 0s - loss: 0.6740 - binary_accuracy: 0.6083106/430 [======>.......................] - ETA: 0s - loss: 0.6661 - binary_accuracy: 0.6206141/430 [========>.....................] - ETA: 0s - loss: 0.6634 - binary_accuracy: 0.6246176/430 [===========>..................] - ETA: 0s - loss: 0.6644 - binary_accuracy: 0.6227211/430 [=============>................] - ETA: 0s - loss: 0.6656 - binary_accuracy: 0.6204246/430 [================>.............] - ETA: 0s - loss: 0.6662 - binary_accuracy: 0.6174281/430 [==================>...........] - ETA: 0s - loss: 0.6660 - binary_accuracy: 0.6177316/430 [=====================>........] - ETA: 0s - loss: 0.6667 - binary_accuracy: 0.6161351/430 [=======================>......] - ETA: 0s - loss: 0.6665 - binary_accuracy: 0.6160386/430 [=========================>....] - ETA: 0s - loss: 0.6673 - binary_accuracy: 0.6130421/430 [============================>.] - ETA: 0s - loss: 0.6678 - binary_accuracy: 0.6110430/430 [==============================] - 1s 1ms/step - loss: 0.6678 - binary_accuracy: 0.6109
+LOG:CROSS_VALIDATE: > Completed training..
+LOG:CROSS_VALIDATE: > Accuracy on validation data: 0.6109371781349182 - Loss on validation data: 0.667844295501709 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_kbsf_K2_0-1_without_5_model.h5
+/home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_kbsf_K2_0-1_without_5_model.h5
+[LOG][CROSS_VALIDATE]: Got OSError while saving
+LOG:RUN: > trained model [x]
+LOG:RUN: > run time: 113.99810634925961
+LOG:MAIN: writing to csv model_index;[0, 1];5
+LOG:MAIN:INFO: All done.
+
+
+LOG:Timestamp: DATE:  2023-03-08   TIME:  11:49:19 
+
+

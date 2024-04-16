@@ -1,0 +1,401 @@
+cat: cheatsheet: No such file or directory
+
+
+LOG:Timestamp: DATE:  2023-03-08   TIME:  13:45:11 
+
+
+2023-03-08 13:45:12.101087: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-08 13:45:15.157814: I tensorflow/compiler/jit/xla_cpu_device.cc:41] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-03-08 13:45:15.158991: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcuda.so.1
+2023-03-08 13:45:15.242781: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:05:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-08 13:45:15.243927: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 1 with properties: 
+pciBusID: 0000:06:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-08 13:45:15.245056: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 2 with properties: 
+pciBusID: 0000:84:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-08 13:45:15.246160: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 3 with properties: 
+pciBusID: 0000:85:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-08 13:45:15.246191: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-08 13:45:15.248689: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-08 13:45:15.248731: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.10
+2023-03-08 13:45:15.250648: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2023-03-08 13:45:15.251183: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2023-03-08 13:45:15.253373: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2023-03-08 13:45:15.254718: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.10
+2023-03-08 13:45:15.259050: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-08 13:45:15.267739: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0, 1, 2, 3
+2023-03-08 13:45:15.268039: I tensorflow/core/platform/cpu_feature_guard.cc:142] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  SSE4.1 SSE4.2 AVX AVX2 FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2023-03-08 13:45:15.268570: I tensorflow/compiler/jit/xla_gpu_device.cc:99] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-03-08 13:45:15.792287: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:05:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-08 13:45:15.793420: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 1 with properties: 
+pciBusID: 0000:06:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-08 13:45:15.794518: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 2 with properties: 
+pciBusID: 0000:84:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-08 13:45:15.795620: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 3 with properties: 
+pciBusID: 0000:85:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-08 13:45:15.795660: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-08 13:45:15.795688: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-08 13:45:15.795707: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.10
+2023-03-08 13:45:15.795725: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2023-03-08 13:45:15.795743: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2023-03-08 13:45:15.795761: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2023-03-08 13:45:15.795779: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.10
+2023-03-08 13:45:15.795797: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-08 13:45:15.804463: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0, 1, 2, 3
+2023-03-08 13:45:15.804502: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-08 13:45:17.734870: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1261] Device interconnect StreamExecutor with strength 1 edge matrix:
+2023-03-08 13:45:17.734915: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1267]      0 1 2 3 
+2023-03-08 13:45:17.734932: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 0:   N Y Y Y 
+2023-03-08 13:45:17.734937: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 1:   Y N Y Y 
+2023-03-08 13:45:17.734941: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 2:   Y Y N Y 
+2023-03-08 13:45:17.734945: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 3:   Y Y Y N 
+2023-03-08 13:45:17.741839: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 14957 MB memory) -> physical GPU (device: 0, name: Tesla P100-SXM2-16GB, pci bus id: 0000:05:00.0, compute capability: 6.0)
+2023-03-08 13:45:17.744313: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:1 with 14957 MB memory) -> physical GPU (device: 1, name: Tesla P100-SXM2-16GB, pci bus id: 0000:06:00.0, compute capability: 6.0)
+2023-03-08 13:45:17.746674: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:2 with 14957 MB memory) -> physical GPU (device: 2, name: Tesla P100-SXM2-16GB, pci bus id: 0000:84:00.0, compute capability: 6.0)
+2023-03-08 13:45:17.749034: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:3 with 14957 MB memory) -> physical GPU (device: 3, name: Tesla P100-SXM2-16GB, pci bus id: 0000:85:00.0, compute capability: 6.0)
+2023-03-08 13:45:19.213000: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:116] None of the MLIR optimization passes are enabled (registered 2)
+2023-03-08 13:45:19.213489: I tensorflow/core/platform/profile_utils/cpu_utils.cc:112] CPU Frequency: 2400205000 Hz
+2023-03-08 13:45:19.745709: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-08 13:45:19.927624: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-08 13:45:20.728807: W tensorflow/stream_executor/gpu/asm_compiler.cc:63] Running ptxas --version returned 256
+2023-03-08 13:45:20.819190: W tensorflow/stream_executor/gpu/redzone_allocator.cc:314] Internal: ptxas exited with non-zero error code 256, output: 
+Relying on driver to perform ptx compilation. 
+Modify $PATH to customize ptxas location.
+This message will be only logged once.
+LOG:GET_LAST_TRAINING: Exception occourd: 'excluded'
+LOG:MAIN: Last model number: None
+LOG:MAIN: Last channels: None
+LOG:MAIN: Last excluded: None
+LOG:MAIN: First training. Resetting all starting points.
+============================================================
+LOG:MAIN: STARTING TRAININGS with 0;0;0
+============================================================
+LOG:MAIN: saving config.py to train folder for backup
+LOG:MAIN:INFO: chandra_basic
+LOG:MAIN:INFO: Channels=[0]
+LOG:MAIN:INFO: Excluded number: 4
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_basic.py'>) with channels [0] (#1) and excluded 4
+
+LOG:RUN: > data loaded.
+LOG:CROSS_VALIDATE: NO SIGNALS USED: 1
+LOG:CROSS_VALIDATE: start LOOCV training
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(54598, 501, 1)
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(13650, 501, 1)
+Model: "model"
+_________________________________________________________________
+Layer (type)                 Output Shape              Param #   
+=================================================================
+input_1 (InputLayer)         [(None, 501, 1)]          0         
+_________________________________________________________________
+conv1d (Conv1D)              (None, 482, 2)            40        
+_________________________________________________________________
+activation (Activation)      (None, 482, 2)            0         
+_________________________________________________________________
+batch_normalization (BatchNo (None, 482, 2)            8         
+_________________________________________________________________
+dropout (Dropout)            (None, 482, 2)            0         
+_________________________________________________________________
+max_pooling1d (MaxPooling1D) (None, 241, 2)            0         
+_________________________________________________________________
+flatten (Flatten)            (None, 482)               0         
+_________________________________________________________________
+dense (Dense)                (None, 1)                 482       
+_________________________________________________________________
+activation_1 (Activation)    (None, 1)                 0         
+=================================================================
+Total params: 530
+Trainable params: 526
+Non-trainable params: 4
+_________________________________________________________________
+LOG:CROSS_VALIDATE: > train model [~]
+Epoch 00024: early stopping
+  1/427 [..............................] - ETA: 6:07 - loss: 0.1292 - binary_accuracy: 0.9688 38/427 [=>............................] - ETA: 0s - loss: 0.0576 - binary_accuracy: 0.9860   76/427 [====>.........................] - ETA: 0s - loss: 0.0610 - binary_accuracy: 0.9819114/427 [=======>......................] - ETA: 0s - loss: 0.0677 - binary_accuracy: 0.9792153/427 [=========>....................] - ETA: 0s - loss: 0.0705 - binary_accuracy: 0.9794191/427 [============>.................] - ETA: 0s - loss: 0.0712 - binary_accuracy: 0.9807229/427 [===============>..............] - ETA: 0s - loss: 0.0719 - binary_accuracy: 0.9806268/427 [=================>............] - ETA: 0s - loss: 0.0717 - binary_accuracy: 0.9815307/427 [====================>.........] - ETA: 0s - loss: 0.0716 - binary_accuracy: 0.9809346/427 [=======================>......] - ETA: 0s - loss: 0.0721 - binary_accuracy: 0.9809385/427 [==========================>...] - ETA: 0s - loss: 0.0734 - binary_accuracy: 0.9803424/427 [============================>.] - ETA: 0s - loss: 0.0737 - binary_accuracy: 0.9804427/427 [==============================] - ETA: 0s - loss: 0.0738 - binary_accuracy: 0.9803427/427 [==============================] - 2s 3ms/step - loss: 0.0738 - binary_accuracy: 0.9803
+LOG:CROSS_VALIDATE: > Completed training..
+LOG:CROSS_VALIDATE: > Accuracy on validation data: 0.9802930355072021 - Loss on validation data: 0.07377441227436066 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_basic_K1_0_without_4_model.h5
+[LOG][CROSS_VALIDATE]: Saved model and weights
+LOG:RUN: > trained model [x]
+LOG:RUN: > run time: 85.53018913604319
+LOG:MAIN: writing to csv model_index;[0];4
+LOG:MAIN:INFO: Excluded number: 5
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_basic.py'>) with channels [0] (#1) and excluded 5
+
+LOG:RUN: > data loaded.
+LOG:CROSS_VALIDATE: NO SIGNALS USED: 1
+LOG:CROSS_VALIDATE: start LOOCV training
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(54931, 501, 1)
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(13733, 501, 1)
+Model: "model"
+_________________________________________________________________
+Layer (type)                 Output Shape              Param #   
+=================================================================
+input_1 (InputLayer)         [(None, 501, 1)]          0         
+_________________________________________________________________
+conv1d (Conv1D)              (None, 482, 2)            40        
+_________________________________________________________________
+activation (Activation)      (None, 482, 2)            0         
+_________________________________________________________________
+batch_normalization (BatchNo (None, 482, 2)            8         
+_________________________________________________________________
+dropout (Dropout)            (None, 482, 2)            0         
+_________________________________________________________________
+max_pooling1d (MaxPooling1D) (None, 241, 2)            0         
+_________________________________________________________________
+flatten (Flatten)            (None, 482)               0         
+_________________________________________________________________
+dense (Dense)                (None, 1)                 482       
+_________________________________________________________________
+activation_1 (Activation)    (None, 1)                 0         
+=================================================================
+Total params: 530
+Trainable params: 526
+Non-trainable params: 4
+_________________________________________________________________
+LOG:CROSS_VALIDATE: > train model [~]
+Epoch 00028: early stopping
+  1/430 [..............................] - ETA: 7s - loss: 0.6610 - binary_accuracy: 0.5938 49/430 [==>...........................] - ETA: 0s - loss: 0.6307 - binary_accuracy: 0.6518 98/430 [=====>........................] - ETA: 0s - loss: 0.6498 - binary_accuracy: 0.6400148/430 [=========>....................] - ETA: 0s - loss: 0.6547 - binary_accuracy: 0.6322198/430 [============>.................] - ETA: 0s - loss: 0.6551 - binary_accuracy: 0.6296247/430 [================>.............] - ETA: 0s - loss: 0.6545 - binary_accuracy: 0.6289296/430 [===================>..........] - ETA: 0s - loss: 0.6536 - binary_accuracy: 0.6300345/430 [=======================>......] - ETA: 0s - loss: 0.6526 - binary_accuracy: 0.6308394/430 [==========================>...] - ETA: 0s - loss: 0.6521 - binary_accuracy: 0.6309430/430 [==============================] - ETA: 0s - loss: 0.6518 - binary_accuracy: 0.6312430/430 [==============================] - 1s 3ms/step - loss: 0.6518 - binary_accuracy: 0.6312
+LOG:CROSS_VALIDATE: > Completed training..
+LOG:CROSS_VALIDATE: > Accuracy on validation data: 0.6311803460121155 - Loss on validation data: 0.6518183946609497 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_basic_K1_0_without_5_model.h5
+[LOG][CROSS_VALIDATE]: Got OSError while saving
+LOG:RUN: > trained model [x]
+LOG:RUN: > run time: 94.61898230016232
+LOG:MAIN: writing to csv model_index;[0];5
+LOG:MAIN:INFO: chandra_sbsf
+LOG:MAIN:INFO: Channels=[0]
+LOG:MAIN:INFO: Excluded number: 4
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_sbsf.py'>) with channels [0] (#1) and excluded 4
+
+LOG:RUN: > data loaded.
+LOG:CROSS_VALIDATE: NO SIGNALS USED: 1
+>> model created.
+LOG:CROSS_VALIDATE: start LOOCV training
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+Model: "model"
+_________________________________________________________________
+Layer (type)                 Output Shape              Param #   
+=================================================================
+input_0 (InputLayer)         [(None, 501, 1)]          0         
+_________________________________________________________________
+conv_0 (Conv1D)              (None, 482, 2)            40        
+_________________________________________________________________
+activation_0 (Activation)    (None, 482, 2)            0         
+_________________________________________________________________
+batch_norm_0 (BatchNormaliza (None, 482, 2)            8         
+_________________________________________________________________
+dropout_0 (Dropout)          (None, 482, 2)            0         
+_________________________________________________________________
+pooling_0 (MaxPooling1D)     (None, 241, 2)            0         
+_________________________________________________________________
+flatten_0 (Flatten)          (None, 482)               0         
+_________________________________________________________________
+dense (Dense)                (None, 1)                 482       
+_________________________________________________________________
+activation (Activation)      (None, 1)                 0         
+=================================================================
+Total params: 530
+Trainable params: 526
+Non-trainable params: 4
+_________________________________________________________________
+LOG:CROSS_VALIDATE: > train model [~]
+Epoch 00036: early stopping
+  1/427 [..............................] - ETA: 48s - loss: 0.1029 - binary_accuracy: 0.9688 40/427 [=>............................] - ETA: 0s - loss: 0.0406 - binary_accuracy: 0.9875  79/427 [====>.........................] - ETA: 0s - loss: 0.0443 - binary_accuracy: 0.9850118/427 [=======>......................] - ETA: 0s - loss: 0.0480 - binary_accuracy: 0.9836157/427 [==========>...................] - ETA: 0s - loss: 0.0493 - binary_accuracy: 0.9845196/427 [============>.................] - ETA: 0s - loss: 0.0494 - binary_accuracy: 0.9857235/427 [===============>..............] - ETA: 0s - loss: 0.0491 - binary_accuracy: 0.9862274/427 [==================>...........] - ETA: 0s - loss: 0.0482 - binary_accuracy: 0.9873314/427 [=====================>........] - ETA: 0s - loss: 0.0475 - binary_accuracy: 0.9876353/427 [=======================>......] - ETA: 0s - loss: 0.0475 - binary_accuracy: 0.9875392/427 [==========================>...] - ETA: 0s - loss: 0.0483 - binary_accuracy: 0.9872427/427 [==============================] - 1s 1ms/step - loss: 0.0483 - binary_accuracy: 0.9875
+LOG:CROSS_VALIDATE: > Completed training..
+LOG:CROSS_VALIDATE: > Accuracy on validation data: 0.9874725341796875 - Loss on validation data: 0.048288602381944656 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_sbsf_K1_0_without_4_model.h5
+[LOG][CROSS_VALIDATE]: Saved model and weights
+LOG:RUN: > trained model [x]
+LOG:RUN: > run time: 114.56217270344496
+LOG:MAIN: writing to csv model_index;[0];4
+LOG:MAIN:INFO: Excluded number: 5
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_sbsf.py'>) with channels [0] (#1) and excluded 5
+
+LOG:RUN: > data loaded.
+LOG:CROSS_VALIDATE: NO SIGNALS USED: 1
+>> model created.
+LOG:CROSS_VALIDATE: start LOOCV training
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+Model: "model"
+_________________________________________________________________
+Layer (type)                 Output Shape              Param #   
+=================================================================
+input_0 (InputLayer)         [(None, 501, 1)]          0         
+_________________________________________________________________
+conv_0 (Conv1D)              (None, 482, 2)            40        
+_________________________________________________________________
+activation_0 (Activation)    (None, 482, 2)            0         
+_________________________________________________________________
+batch_norm_0 (BatchNormaliza (None, 482, 2)            8         
+_________________________________________________________________
+dropout_0 (Dropout)          (None, 482, 2)            0         
+_________________________________________________________________
+pooling_0 (MaxPooling1D)     (None, 241, 2)            0         
+_________________________________________________________________
+flatten_0 (Flatten)          (None, 482)               0         
+_________________________________________________________________
+dense (Dense)                (None, 1)                 482       
+_________________________________________________________________
+activation (Activation)      (None, 1)                 0         
+=================================================================
+Total params: 530
+Trainable params: 526
+Non-trainable params: 4
+_________________________________________________________________
+LOG:CROSS_VALIDATE: > train model [~]
+Epoch 00012: early stopping
+  1/430 [..............................] - ETA: 7s - loss: 0.8838 - binary_accuracy: 0.1875 51/430 [==>...........................] - ETA: 0s - loss: 0.8671 - binary_accuracy: 0.2635101/430 [======>.......................] - ETA: 0s - loss: 0.9220 - binary_accuracy: 0.2546152/430 [=========>....................] - ETA: 0s - loss: 0.9151 - binary_accuracy: 0.2510203/430 [=============>................] - ETA: 0s - loss: 0.8998 - binary_accuracy: 0.2594254/430 [================>.............] - ETA: 0s - loss: 0.8984 - binary_accuracy: 0.2557305/430 [====================>.........] - ETA: 0s - loss: 0.8900 - binary_accuracy: 0.2571356/430 [=======================>......] - ETA: 0s - loss: 0.8859 - binary_accuracy: 0.2566407/430 [===========================>..] - ETA: 0s - loss: 0.8807 - binary_accuracy: 0.2558430/430 [==============================] - 0s 994us/step - loss: 0.8788 - binary_accuracy: 0.2568
+LOG:CROSS_VALIDATE: > Completed training..
+LOG:CROSS_VALIDATE: > Accuracy on validation data: 0.2567538022994995 - Loss on validation data: 0.8788232803344727 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_sbsf_K1_0_without_5_model.h5
+[LOG][CROSS_VALIDATE]: Got OSError while saving
+LOG:RUN: > trained model [x]
+LOG:RUN: > run time: 40.45633429661393
+LOG:MAIN: writing to csv model_index;[0];5
+LOG:MAIN:INFO: chandra_kbsf
+LOG:MAIN:INFO: Channels=[0]
+LOG:MAIN:INFO: Excluded number: 4
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_kbsf.py'>) with channels [0] (#1) and excluded 4
+
+LOG:RUN: > data loaded.
+LOG:CROSS_VALIDATE: NO SIGNALS USED: 1
+LOG:CROSS_VALIDATE: start LOOCV training
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+Model: "model"
+_________________________________________________________________
+Layer (type)                 Output Shape              Param #   
+=================================================================
+input_0 (InputLayer)         [(None, 501, 1)]          0         
+_________________________________________________________________
+conv_01 (Conv1D)             (None, 482, 2)            40        
+_________________________________________________________________
+activation_01 (Activation)   (None, 482, 2)            0         
+_________________________________________________________________
+batch_norm_01 (BatchNormaliz (None, 482, 2)            8         
+_________________________________________________________________
+dropout_01 (Dropout)         (None, 482, 2)            0         
+_________________________________________________________________
+pooling_01 (MaxPooling1D)    (None, 241, 2)            0         
+_________________________________________________________________
+flatten_01 (Flatten)         (None, 482)               0         
+_________________________________________________________________
+dense (Dense)                (None, 1)                 482       
+_________________________________________________________________
+activation (Activation)      (None, 1)                 0         
+=================================================================
+Total params: 530
+Trainable params: 526
+Non-trainable params: 4
+_________________________________________________________________
+LOG:CROSS_VALIDATE: > train model [~]
+Epoch 00016: early stopping
+  1/427 [..............................] - ETA: 48s - loss: 0.1397 - binary_accuracy: 0.9688 39/427 [=>............................] - ETA: 0s - loss: 0.0593 - binary_accuracy: 0.9848  78/427 [====>.........................] - ETA: 0s - loss: 0.0614 - binary_accuracy: 0.9820116/427 [=======>......................] - ETA: 0s - loss: 0.0685 - binary_accuracy: 0.9787154/427 [=========>....................] - ETA: 0s - loss: 0.0711 - binary_accuracy: 0.9789193/427 [============>.................] - ETA: 0s - loss: 0.0720 - binary_accuracy: 0.9796232/427 [===============>..............] - ETA: 0s - loss: 0.0730 - binary_accuracy: 0.9801271/427 [==================>...........] - ETA: 0s - loss: 0.0725 - binary_accuracy: 0.9812309/427 [====================>.........] - ETA: 0s - loss: 0.0728 - binary_accuracy: 0.9805348/427 [=======================>......] - ETA: 0s - loss: 0.0735 - binary_accuracy: 0.9804387/427 [==========================>...] - ETA: 0s - loss: 0.0748 - binary_accuracy: 0.9798426/427 [============================>.] - ETA: 0s - loss: 0.0754 - binary_accuracy: 0.9800427/427 [==============================] - 1s 1ms/step - loss: 0.0754 - binary_accuracy: 0.9800
+LOG:CROSS_VALIDATE: > Completed training..
+LOG:CROSS_VALIDATE: > Accuracy on validation data: 0.9800000190734863 - Loss on validation data: 0.07535484433174133 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_kbsf_K1_0_without_4_model.h5
+[LOG][CROSS_VALIDATE]: Saved model and weights
+LOG:RUN: > trained model [x]
+LOG:RUN: > run time: 52.382685497403145
+LOG:MAIN: writing to csv model_index;[0];4
+LOG:MAIN:INFO: Excluded number: 5
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_kbsf.py'>) with channels [0] (#1) and excluded 5
+
+LOG:RUN: > data loaded.
+LOG:CROSS_VALIDATE: NO SIGNALS USED: 1
+LOG:CROSS_VALIDATE: start LOOCV training
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+Model: "model"
+_________________________________________________________________
+Layer (type)                 Output Shape              Param #   
+=================================================================
+input_0 (InputLayer)         [(None, 501, 1)]          0         
+_________________________________________________________________
+conv_01 (Conv1D)             (None, 482, 2)            40        
+_________________________________________________________________
+activation_01 (Activation)   (None, 482, 2)            0         
+_________________________________________________________________
+batch_norm_01 (BatchNormaliz (None, 482, 2)            8         
+_________________________________________________________________
+dropout_01 (Dropout)         (None, 482, 2)            0         
+_________________________________________________________________
+pooling_01 (MaxPooling1D)    (None, 241, 2)            0         
+_________________________________________________________________
+flatten_01 (Flatten)         (None, 482)               0         
+_________________________________________________________________
+dense (Dense)                (None, 1)                 482       
+_________________________________________________________________
+activation (Activation)      (None, 1)                 0         
+=================================================================
+Total params: 530
+Trainable params: 526
+Non-trainable params: 4
+_________________________________________________________________
+LOG:CROSS_VALIDATE: > train model [~]
+Epoch 00063: early stopping
+  1/430 [..............................] - ETA: 7s - loss: 0.5646 - binary_accuracy: 0.7188 51/430 [==>...........................] - ETA: 0s - loss: 0.5751 - binary_accuracy: 0.6654102/430 [======>.......................] - ETA: 0s - loss: 0.5917 - binary_accuracy: 0.6406152/430 [=========>....................] - ETA: 0s - loss: 0.5901 - binary_accuracy: 0.6320203/430 [=============>................] - ETA: 0s - loss: 0.5869 - binary_accuracy: 0.6347254/430 [================>.............] - ETA: 0s - loss: 0.5842 - binary_accuracy: 0.6336305/430 [====================>.........] - ETA: 0s - loss: 0.5840 - binary_accuracy: 0.6349356/430 [=======================>......] - ETA: 0s - loss: 0.5817 - binary_accuracy: 0.6390407/430 [===========================>..] - ETA: 0s - loss: 0.5799 - binary_accuracy: 0.6444430/430 [==============================] - 0s 1000us/step - loss: 0.5800 - binary_accuracy: 0.6456
+LOG:CROSS_VALIDATE: > Completed training..
+LOG:CROSS_VALIDATE: > Accuracy on validation data: 0.6455981731414795 - Loss on validation data: 0.5800447463989258 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/chandra_kbsf_K1_0_without_5_model.h5
+[LOG][CROSS_VALIDATE]: Got OSError while saving
+LOG:RUN: > trained model [x]
+LOG:RUN: > run time: 199.51853249780834
+LOG:MAIN: writing to csv model_index;[0];5
+LOG:MAIN:INFO: All done.
+
+
+LOG:Timestamp: DATE:  2023-03-08   TIME:  13:55:03 
+
+

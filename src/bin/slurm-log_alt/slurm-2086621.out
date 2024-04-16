@@ -1,0 +1,20 @@
+cat: cheatsheet: No such file or directory
+
+
+LOG:Timestamp: DATE:  2023-03-02   TIME:  10:49:11 
+
+
+TEST
+2023-03-02 10:49:12.480913: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+Traceback (most recent call last):
+  File "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/bin/tester_loo.py", line 21, in <module>
+    spec.loader.exec_module(model_dir)
+  File "<frozen importlib._bootstrap_external>", line 846, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 982, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1039, in get_data
+FileNotFoundError: [Errno 2] No such file or directory: '/work/y0088166/Project/redundant-system-car-work/src/model/model_basic.py'
+
+
+LOG:Timestamp: DATE:  2023-03-02   TIME:  10:49:17 
+
+

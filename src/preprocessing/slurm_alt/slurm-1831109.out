@@ -1,0 +1,1098 @@
+> INIT.
+/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/
+> FILES COLLECTED.
+['/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_3001_Stadt.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_3002_Land.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_2291_Stadt.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_1572_Land.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_2292_Land.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_1732_Land.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_0512_Land.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_0312_Land.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_4463_Autobahn.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_7523_Autobahn.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_1011_Stadt.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_2202_Land.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_0002_Land.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_1012_Land.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_7653_Autobahn.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_1432_Land.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_4462_Land.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_1501_Stadt.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_4243_Autobahn.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_2053_Autobahn.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_2001_Stadt.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_4242_Land.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_2201_Stadt.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_0313_Autobahn.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_2002_Land.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_7651_Stadt.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_2003_Autobahn.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_7322_Land.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_7522_Land.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_2203_Autobahn.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_1731_Stadt.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_7521_Stadt.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_1733_Autobahn.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_1431_Stadt.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_0003_Autobahn.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_2051_Stadt.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_7652_Land.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_1013_Autobahn.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_1232_Land.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_1573_Autobahn.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_5672_Land.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_0001_Stadt.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_0511_Stadt.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_7323_Autobahn.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_0513_Autobahn.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_2293_Autobahn.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_1571_Stadt.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_1231_Stadt.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_3003_Autobahn.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_4461_Stadt.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_1503_Autobahn.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_0311_Stadt.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_2052_Land.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_1433_Autobahn.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_1233_Autobahn.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_4241_Stadt.npy', '/beegfs/work/y0088163/Project/redundant-system-car-work/data/merged/motion/merge_data_7321_Stadt.npy']
+
+#----- GENERAL META DATA -----#
+TRAIN FILES: ['0001', '0002', '0003', '0311', '0312', '0313', '0511', '0512', '0513', '1011', '1012', '1013', '1231', '1232', '1233', '1431', '1432', '1433', '1501', '1503', '1571', '1572', '1573', '1731', '1732', '1733', '2001', '2002', '2003', '2051', '2052', '2053', '2201', '2202', '2203', '2291', '2292', '2293', '3001', '3002', '3003', '4241', '4242', '4243', '4461', '4462', '4463', '5672', '7321', '7322', '7323', '7521', '7522', '7523', '7651', '7652', '7653']
+RECORD TYPE: motion
+NO SIGNALS: 3
+SEGMENT LENGTH: 501
+OVERLAP TRAIN: 10
+OVERLAP TEST: 2
+
+#----- GENERATING TEST DATA -----#
+
+ACTUAL DATA: 0001
+ACTUAL ANNOTATIONS: 0001
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224649
+=> total number of counted beats: 50005
+=> maintaining class balance.
+==> removing #124639 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 100010 == len(y): 100010
+==> segment length checked.
+=> new total number of beats: 50005
+=> new total number of non beats: 50005
+=> add #100010 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 0002
+ACTUAL ANNOTATIONS: 0002
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224649
+=> total number of counted beats: 50096
+=> maintaining class balance.
+==> removing #124457 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 100192 == len(y): 100192
+==> segment length checked.
+=> new total number of beats: 50096
+=> new total number of non beats: 50096
+=> add #100192 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 0003
+ACTUAL ANNOTATIONS: 0003
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224724
+=> total number of counted beats: 51413
+=> maintaining class balance.
+==> removing #121898 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 102826 == len(y): 102826
+==> segment length checked.
+=> new total number of beats: 51413
+=> new total number of non beats: 51413
+=> add #102826 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 0311
+ACTUAL ANNOTATIONS: 0311
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224699
+=> total number of counted beats: 38021
+=> maintaining class balance.
+==> removing #148657 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 76042 == len(y): 76042
+==> segment length checked.
+=> new total number of beats: 38021
+=> new total number of non beats: 38021
+=> add #76042 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 0312
+ACTUAL ANNOTATIONS: 0312
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224574
+=> total number of counted beats: 38026
+=> maintaining class balance.
+==> removing #148522 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 76052 == len(y): 76052
+==> segment length checked.
+=> new total number of beats: 38026
+=> new total number of non beats: 38026
+=> add #76052 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 0313
+ACTUAL ANNOTATIONS: 0313
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224750
+=> total number of counted beats: 36338
+=> maintaining class balance.
+==> removing #152074 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 72676 == len(y): 72676
+==> segment length checked.
+=> new total number of beats: 36338
+=> new total number of non beats: 36338
+=> add #72676 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 0511
+ACTUAL ANNOTATIONS: 0511
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224724
+=> total number of counted beats: 50940
+=> maintaining class balance.
+==> removing #122844 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 101880 == len(y): 101880
+==> segment length checked.
+=> new total number of beats: 50940
+=> new total number of non beats: 50940
+=> add #101880 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 0512
+ACTUAL ANNOTATIONS: 0512
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224674
+=> total number of counted beats: 51189
+=> maintaining class balance.
+==> removing #122296 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 102378 == len(y): 102378
+==> segment length checked.
+=> new total number of beats: 51189
+=> new total number of non beats: 51189
+=> add #102378 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 0513
+ACTUAL ANNOTATIONS: 0513
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224599
+=> total number of counted beats: 52248
+=> maintaining class balance.
+==> removing #120103 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 104496 == len(y): 104496
+==> segment length checked.
+=> new total number of beats: 52248
+=> new total number of non beats: 52248
+=> add #104496 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 1011
+ACTUAL ANNOTATIONS: 1011
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224599
+=> total number of counted beats: 43566
+=> maintaining class balance.
+==> removing #137467 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 87132 == len(y): 87132
+==> segment length checked.
+=> new total number of beats: 43566
+=> new total number of non beats: 43566
+=> add #87132 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 1012
+ACTUAL ANNOTATIONS: 1012
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224599
+=> total number of counted beats: 43561
+=> maintaining class balance.
+==> removing #137477 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 87122 == len(y): 87122
+==> segment length checked.
+=> new total number of beats: 43561
+=> new total number of non beats: 43561
+=> add #87122 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 1013
+ACTUAL ANNOTATIONS: 1013
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224649
+=> total number of counted beats: 43259
+=> maintaining class balance.
+==> removing #138131 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 86518 == len(y): 86518
+==> segment length checked.
+=> new total number of beats: 43259
+=> new total number of non beats: 43259
+=> add #86518 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 1231
+ACTUAL ANNOTATIONS: 1231
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224599
+=> total number of counted beats: 47311
+=> maintaining class balance.
+==> removing #129977 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 94622 == len(y): 94622
+==> segment length checked.
+=> new total number of beats: 47311
+=> new total number of non beats: 47311
+=> add #94622 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 1232
+ACTUAL ANNOTATIONS: 1232
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224649
+=> total number of counted beats: 46053
+=> maintaining class balance.
+==> removing #132543 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 92106 == len(y): 92106
+==> segment length checked.
+=> new total number of beats: 46053
+=> new total number of non beats: 46053
+=> add #92106 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 1233
+ACTUAL ANNOTATIONS: 1233
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224724
+=> total number of counted beats: 47774
+=> maintaining class balance.
+==> removing #129176 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 95548 == len(y): 95548
+==> segment length checked.
+=> new total number of beats: 47774
+=> new total number of non beats: 47774
+=> add #95548 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 1431
+ACTUAL ANNOTATIONS: 1431
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224649
+=> total number of counted beats: 46719
+=> maintaining class balance.
+==> removing #131211 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 93438 == len(y): 93438
+==> segment length checked.
+=> new total number of beats: 46719
+=> new total number of non beats: 46719
+=> add #93438 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 1432
+ACTUAL ANNOTATIONS: 1432
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224599
+=> total number of counted beats: 43297
+=> maintaining class balance.
+==> removing #138005 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 86594 == len(y): 86594
+==> segment length checked.
+=> new total number of beats: 43297
+=> new total number of non beats: 43297
+=> add #86594 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 1433
+ACTUAL ANNOTATIONS: 1433
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224549
+=> total number of counted beats: 44634
+=> maintaining class balance.
+==> removing #135281 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 89268 == len(y): 89268
+==> segment length checked.
+=> new total number of beats: 44634
+=> new total number of non beats: 44634
+=> add #89268 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 1501
+ACTUAL ANNOTATIONS: 1501
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224624
+=> total number of counted beats: 49137
+=> maintaining class balance.
+==> removing #126350 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 98274 == len(y): 98274
+==> segment length checked.
+=> new total number of beats: 49137
+=> new total number of non beats: 49137
+=> add #98274 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 1503
+ACTUAL ANNOTATIONS: 1503
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224624
+=> total number of counted beats: 47785
+=> maintaining class balance.
+==> removing #129054 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 95570 == len(y): 95570
+==> segment length checked.
+=> new total number of beats: 47785
+=> new total number of non beats: 47785
+=> add #95570 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 1571
+ACTUAL ANNOTATIONS: 1571
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224624
+=> total number of counted beats: 40788
+=> maintaining class balance.
+==> removing #143048 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 81576 == len(y): 81576
+==> segment length checked.
+=> new total number of beats: 40788
+=> new total number of non beats: 40788
+=> add #81576 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 1572
+ACTUAL ANNOTATIONS: 1572
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224549
+=> total number of counted beats: 40504
+=> maintaining class balance.
+==> removing #143541 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 81008 == len(y): 81008
+==> segment length checked.
+=> new total number of beats: 40504
+=> new total number of non beats: 40504
+=> add #81008 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 1573
+ACTUAL ANNOTATIONS: 1573
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224699
+=> total number of counted beats: 40806
+=> maintaining class balance.
+==> removing #143087 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 81612 == len(y): 81612
+==> segment length checked.
+=> new total number of beats: 40806
+=> new total number of non beats: 40806
+=> add #81612 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 1731
+ACTUAL ANNOTATIONS: 1731
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224624
+=> total number of counted beats: 53044
+=> maintaining class balance.
+==> removing #118536 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 106088 == len(y): 106088
+==> segment length checked.
+=> new total number of beats: 53044
+=> new total number of non beats: 53044
+=> add #106088 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 1732
+ACTUAL ANNOTATIONS: 1732
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224624
+=> total number of counted beats: 50980
+=> maintaining class balance.
+==> removing #122664 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 101960 == len(y): 101960
+==> segment length checked.
+=> new total number of beats: 50980
+=> new total number of non beats: 50980
+=> add #101960 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 1733
+ACTUAL ANNOTATIONS: 1733
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224574
+=> total number of counted beats: 51020
+=> maintaining class balance.
+==> removing #122534 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 102040 == len(y): 102040
+==> segment length checked.
+=> new total number of beats: 51020
+=> new total number of non beats: 51020
+=> add #102040 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 2001
+ACTUAL ANNOTATIONS: 2001
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224624
+=> total number of counted beats: 48628
+=> maintaining class balance.
+==> removing #127368 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 97256 == len(y): 97256
+==> segment length checked.
+=> new total number of beats: 48628
+=> new total number of non beats: 48628
+=> add #97256 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 2002
+ACTUAL ANNOTATIONS: 2002
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224599
+=> total number of counted beats: 48552
+=> maintaining class balance.
+==> removing #127495 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 97104 == len(y): 97104
+==> segment length checked.
+=> new total number of beats: 48552
+=> new total number of non beats: 48552
+=> add #97104 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 2003
+ACTUAL ANNOTATIONS: 2003
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224674
+=> total number of counted beats: 47944
+=> maintaining class balance.
+==> removing #128786 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 95888 == len(y): 95888
+==> segment length checked.
+=> new total number of beats: 47944
+=> new total number of non beats: 47944
+=> add #95888 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 2051
+ACTUAL ANNOTATIONS: 2051
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224624
+=> total number of counted beats: 47338
+=> maintaining class balance.
+==> removing #129948 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 94676 == len(y): 94676
+==> segment length checked.
+=> new total number of beats: 47338
+=> new total number of non beats: 47338
+=> add #94676 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 2052
+ACTUAL ANNOTATIONS: 2052
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224624
+=> total number of counted beats: 43296
+=> maintaining class balance.
+==> removing #138032 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 86592 == len(y): 86592
+==> segment length checked.
+=> new total number of beats: 43296
+=> new total number of non beats: 43296
+=> add #86592 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 2053
+ACTUAL ANNOTATIONS: 2053
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224599
+=> total number of counted beats: 44388
+=> maintaining class balance.
+==> removing #135823 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 88776 == len(y): 88776
+==> segment length checked.
+=> new total number of beats: 44388
+=> new total number of non beats: 44388
+=> add #88776 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 2201
+ACTUAL ANNOTATIONS: 2201
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 74624
+=> total number of counted beats: 17403
+=> maintaining class balance.
+==> removing #39818 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 34806 == len(y): 34806
+==> segment length checked.
+=> new total number of beats: 17403
+=> new total number of non beats: 17403
+=> add #34806 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 2202
+ACTUAL ANNOTATIONS: 2202
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 74624
+=> total number of counted beats: 16873
+=> maintaining class balance.
+==> removing #40878 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 33746 == len(y): 33746
+==> segment length checked.
+=> new total number of beats: 16873
+=> new total number of non beats: 16873
+=> add #33746 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 2203
+ACTUAL ANNOTATIONS: 2203
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224674
+=> total number of counted beats: 51011
+=> maintaining class balance.
+==> removing #122652 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 102022 == len(y): 102022
+==> segment length checked.
+=> new total number of beats: 51011
+=> new total number of non beats: 51011
+=> add #102022 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 2291
+ACTUAL ANNOTATIONS: 2291
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224674
+=> total number of counted beats: 51306
+=> maintaining class balance.
+==> removing #122062 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 102612 == len(y): 102612
+==> segment length checked.
+=> new total number of beats: 51306
+=> new total number of non beats: 51306
+=> add #102612 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 2292
+ACTUAL ANNOTATIONS: 2292
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224749
+=> total number of counted beats: 48089
+=> maintaining class balance.
+==> removing #128571 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 96178 == len(y): 96178
+==> segment length checked.
+=> new total number of beats: 48089
+=> new total number of non beats: 48089
+=> add #96178 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 2293
+ACTUAL ANNOTATIONS: 2293
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224749
+=> total number of counted beats: 47570
+=> maintaining class balance.
+==> removing #129609 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 95140 == len(y): 95140
+==> segment length checked.
+=> new total number of beats: 47570
+=> new total number of non beats: 47570
+=> add #95140 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 3001
+ACTUAL ANNOTATIONS: 3001
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224674
+=> total number of counted beats: 48691
+=> maintaining class balance.
+==> removing #127292 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 97382 == len(y): 97382
+==> segment length checked.
+=> new total number of beats: 48691
+=> new total number of non beats: 48691
+=> add #97382 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 3002
+ACTUAL ANNOTATIONS: 3002
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224649
+=> total number of counted beats: 45814
+=> maintaining class balance.
+==> removing #133021 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 91628 == len(y): 91628
+==> segment length checked.
+=> new total number of beats: 45814
+=> new total number of non beats: 45814
+=> add #91628 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 3003
+ACTUAL ANNOTATIONS: 3003
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224599
+=> total number of counted beats: 47738
+=> maintaining class balance.
+==> removing #129123 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 95476 == len(y): 95476
+==> segment length checked.
+=> new total number of beats: 47738
+=> new total number of non beats: 47738
+=> add #95476 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 4241
+ACTUAL ANNOTATIONS: 4241
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224649
+=> total number of counted beats: 866
+=> maintaining class balance.
+==> removing #222917 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 1732 == len(y): 1732
+==> segment length checked.
+=> new total number of beats: 866
+=> new total number of non beats: 866
+=> add #1732 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 4242
+ACTUAL ANNOTATIONS: 4242
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224724
+=> total number of counted beats: 2023
+=> maintaining class balance.
+==> removing #220678 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 4046 == len(y): 4046
+==> segment length checked.
+=> new total number of beats: 2023
+=> new total number of non beats: 2023
+=> add #4046 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 4243
+ACTUAL ANNOTATIONS: 4243
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224724
+=> total number of counted beats: 185
+=> maintaining class balance.
+==> removing #224354 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 370 == len(y): 370
+==> segment length checked.
+=> new total number of beats: 185
+=> new total number of non beats: 185
+=> add #370 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 4461
+ACTUAL ANNOTATIONS: 4461
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224674
+=> total number of counted beats: 53253
+=> maintaining class balance.
+==> removing #118168 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 106506 == len(y): 106506
+==> segment length checked.
+=> new total number of beats: 53253
+=> new total number of non beats: 53253
+=> add #106506 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 4462
+ACTUAL ANNOTATIONS: 4462
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224649
+=> total number of counted beats: 52636
+=> maintaining class balance.
+==> removing #119377 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 105272 == len(y): 105272
+==> segment length checked.
+=> new total number of beats: 52636
+=> new total number of non beats: 52636
+=> add #105272 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 4463
+ACTUAL ANNOTATIONS: 4463
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224574
+=> total number of counted beats: 54950
+=> maintaining class balance.
+==> removing #114674 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 109900 == len(y): 109900
+==> segment length checked.
+=> new total number of beats: 54950
+=> new total number of non beats: 54950
+=> add #109900 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 5672
+ACTUAL ANNOTATIONS: 5672
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224749
+=> total number of counted beats: 38833
+=> maintaining class balance.
+==> removing #147083 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 77666 == len(y): 77666
+==> segment length checked.
+=> new total number of beats: 38833
+=> new total number of non beats: 38833
+=> add #77666 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 7321
+ACTUAL ANNOTATIONS: 7321
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224599
+=> total number of counted beats: 40899
+=> maintaining class balance.
+==> removing #142801 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 81798 == len(y): 81798
+==> segment length checked.
+=> new total number of beats: 40899
+=> new total number of non beats: 40899
+=> add #81798 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 7322
+ACTUAL ANNOTATIONS: 7322
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224599
+=> total number of counted beats: 39634
+=> maintaining class balance.
+==> removing #145331 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 79268 == len(y): 79268
+==> segment length checked.
+=> new total number of beats: 39634
+=> new total number of non beats: 39634
+=> add #79268 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 7323
+ACTUAL ANNOTATIONS: 7323
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224724
+=> total number of counted beats: 40462
+=> maintaining class balance.
+==> removing #143800 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 80924 == len(y): 80924
+==> segment length checked.
+=> new total number of beats: 40462
+=> new total number of non beats: 40462
+=> add #80924 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 7521
+ACTUAL ANNOTATIONS: 7521
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224649
+=> total number of counted beats: 41505
+=> maintaining class balance.
+==> removing #141639 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 83010 == len(y): 83010
+==> segment length checked.
+=> new total number of beats: 41505
+=> new total number of non beats: 41505
+=> add #83010 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 7522
+ACTUAL ANNOTATIONS: 7522
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224624
+=> total number of counted beats: 51312
+=> maintaining class balance.
+==> removing #122000 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 102624 == len(y): 102624
+==> segment length checked.
+=> new total number of beats: 51312
+=> new total number of non beats: 51312
+=> add #102624 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 7523
+ACTUAL ANNOTATIONS: 7523
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224724
+=> total number of counted beats: 41367
+=> maintaining class balance.
+==> removing #141990 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 82734 == len(y): 82734
+==> segment length checked.
+=> new total number of beats: 41367
+=> new total number of non beats: 41367
+=> add #82734 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 7651
+ACTUAL ANNOTATIONS: 7651
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224699
+=> total number of counted beats: 40702
+=> maintaining class balance.
+==> removing #143295 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 81404 == len(y): 81404
+==> segment length checked.
+=> new total number of beats: 40702
+=> new total number of non beats: 40702
+=> add #81404 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 7652
+ACTUAL ANNOTATIONS: 7652
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224624
+=> total number of counted beats: 42365
+=> maintaining class balance.
+==> removing #139894 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 84730 == len(y): 84730
+==> segment length checked.
+=> new total number of beats: 42365
+=> new total number of non beats: 42365
+=> add #84730 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+
+ACTUAL DATA: 7653
+ACTUAL ANNOTATIONS: 7653
+=> channels [0, 1, 3] selected.
+=> data loaded.
+=> location pulses defined.
+=> generating snippets.
+=> total segments before applying class balance: 224624
+=> total number of counted beats: 41058
+=> maintaining class balance.
+==> removing #142508 zero-labeled snippets.
+=> checking processed data.
+==> len(x): 82116 == len(y): 82116
+==> segment length checked.
+=> new total number of beats: 41058
+=> new total number of non beats: 41058
+=> add #82116 snippets to container.
+==> saving test set to disk.
+#------------------------------------#
+> DONE.

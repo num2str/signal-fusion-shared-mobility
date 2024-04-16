@@ -1,0 +1,5 @@
+cat: cheatsheet: No such file or directory
+/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/preprocessing/preprocessing.py:151: DeprecationWarning: `np.float` is a deprecated alias for the builtin `float`. To silence this warning, use `float` by itself. Doing this will not modify any behavior and is safe. If you specifically wanted the numpy scalar type, use `np.float64` here.
+Deprecated in NumPy 1.20; for more details and guidance: https://numpy.org/devdocs/release/1.20.0-notes.html#deprecations
+  signal_data = signal_data.astype(np.float)
+slurmstepd: error: *** JOB 2086588 ON fat001 CANCELLED AT 2023-03-01T19:41:05 ***

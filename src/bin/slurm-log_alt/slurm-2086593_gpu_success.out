@@ -1,0 +1,768 @@
+cat: cheatsheet: No such file or directory
+2023-03-01 21:23:41.536262: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-01 21:24:35.916846: I tensorflow/compiler/jit/xla_cpu_device.cc:41] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-03-01 21:24:35.918399: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcuda.so.1
+2023-03-01 21:24:36.002137: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:05:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-01 21:24:36.003274: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 1 with properties: 
+pciBusID: 0000:06:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-01 21:24:36.004385: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 2 with properties: 
+pciBusID: 0000:84:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-01 21:24:36.005491: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 3 with properties: 
+pciBusID: 0000:85:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-01 21:24:36.005516: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-01 21:24:36.518497: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-01 21:24:36.518577: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.10
+2023-03-01 21:24:36.770017: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2023-03-01 21:24:37.313720: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2023-03-01 21:24:37.676912: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2023-03-01 21:24:37.900843: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.10
+2023-03-01 21:24:38.002001: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-01 21:24:38.010849: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0, 1, 2, 3
+2023-03-01 21:24:38.011150: I tensorflow/core/platform/cpu_feature_guard.cc:142] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  SSE4.1 SSE4.2 AVX AVX2 FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2023-03-01 21:24:38.011684: I tensorflow/compiler/jit/xla_gpu_device.cc:99] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-03-01 21:24:38.514770: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:05:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-01 21:24:38.515904: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 1 with properties: 
+pciBusID: 0000:06:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-01 21:24:38.517022: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 2 with properties: 
+pciBusID: 0000:84:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-01 21:24:38.518163: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 3 with properties: 
+pciBusID: 0000:85:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-01 21:24:38.518202: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-01 21:24:38.518227: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-01 21:24:38.518246: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.10
+2023-03-01 21:24:38.518263: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2023-03-01 21:24:38.518281: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2023-03-01 21:24:38.518299: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2023-03-01 21:24:38.518316: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.10
+2023-03-01 21:24:38.518334: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-01 21:24:38.526832: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0, 1, 2, 3
+2023-03-01 21:24:38.526869: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-01 21:24:43.412292: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1261] Device interconnect StreamExecutor with strength 1 edge matrix:
+2023-03-01 21:24:43.412492: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1267]      0 1 2 3 
+2023-03-01 21:24:43.412510: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 0:   N Y Y Y 
+2023-03-01 21:24:43.412515: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 1:   Y N Y Y 
+2023-03-01 21:24:43.412519: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 2:   Y Y N Y 
+2023-03-01 21:24:43.412523: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 3:   Y Y Y N 
+2023-03-01 21:24:43.419362: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 14957 MB memory) -> physical GPU (device: 0, name: Tesla P100-SXM2-16GB, pci bus id: 0000:05:00.0, compute capability: 6.0)
+2023-03-01 21:24:43.421815: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:1 with 14957 MB memory) -> physical GPU (device: 1, name: Tesla P100-SXM2-16GB, pci bus id: 0000:06:00.0, compute capability: 6.0)
+2023-03-01 21:24:43.424165: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:2 with 14957 MB memory) -> physical GPU (device: 2, name: Tesla P100-SXM2-16GB, pci bus id: 0000:84:00.0, compute capability: 6.0)
+2023-03-01 21:24:43.426506: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:3 with 14957 MB memory) -> physical GPU (device: 3, name: Tesla P100-SXM2-16GB, pci bus id: 0000:85:00.0, compute capability: 6.0)
+2023-03-01 21:24:47.901167: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:116] None of the MLIR optimization passes are enabled (registered 2)
+2023-03-01 21:24:47.901648: I tensorflow/core/platform/profile_utils/cpu_utils.cc:112] CPU Frequency: 2400130000 Hz
+2023-03-01 21:24:48.421570: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-01 21:24:48.970699: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-01 21:24:49.727714: W tensorflow/stream_executor/gpu/asm_compiler.cc:63] Running ptxas --version returned 256
+2023-03-01 21:24:49.849523: W tensorflow/stream_executor/gpu/redzone_allocator.cc:314] Internal: ptxas exited with non-zero error code 256, output: 
+Relying on driver to perform ptx compilation. 
+Modify $PATH to customize ptxas location.
+This message will be only logged once.
+LOG:GET_LAST_TRAINING: Exception occourd: 'excluded'
+LOG:MAIN: Last model number: None
+LOG:MAIN: Last channels: None
+LOG:MAIN: Last excluded: None
+LOG:MAIN: First training. Resetting all starting points.
+============================================================
+LOG:MAIN: STARTING TRAININGS with 0;0;0
+============================================================
+LOG:MAIN:INFO: chandra_basic
+LOG:MAIN:INFO: Channels=[0, 1]
+LOG:MAIN:INFO: Excluded number: 0
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_basic.py'>) with channels [0, 1] (#2) and excluded 0
+
+> data loaded.
+NO SIGNALS USED: 2
+start LOOCV training
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+2
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(151230, 501, 2)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+2
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(37808, 501, 2)
+Model: "model"
+_________________________________________________________________
+Layer (type)                 Output Shape              Param #   
+=================================================================
+input_1 (InputLayer)         [(None, 501, 2)]          0         
+_________________________________________________________________
+conv1d (Conv1D)              (None, 482, 2)            80        
+_________________________________________________________________
+activation (Activation)      (None, 482, 2)            0         
+_________________________________________________________________
+batch_normalization (BatchNo (None, 482, 2)            8         
+_________________________________________________________________
+dropout (Dropout)            (None, 482, 2)            0         
+_________________________________________________________________
+max_pooling1d (MaxPooling1D) (None, 241, 2)            0         
+_________________________________________________________________
+flatten (Flatten)            (None, 482)               0         
+_________________________________________________________________
+dense (Dense)                (None, 1)                 482       
+_________________________________________________________________
+activation_1 (Activation)    (None, 1)                 0         
+=================================================================
+Total params: 570
+Trainable params: 566
+Non-trainable params: 4
+_________________________________________________________________
+> train model [~]
+Epoch 00012: early stopping
+   1/1182 [..............................] - ETA: 19:57 - loss: 0.6716 - binary_accuracy: 0.6875  49/1182 [>.............................] - ETA: 1s - loss: 0.7133 - binary_accuracy: 0.4987     99/1182 [=>............................] - ETA: 1s - loss: 0.7010 - binary_accuracy: 0.5915 149/1182 [==>...........................] - ETA: 1s - loss: 0.6898 - binary_accuracy: 0.6518 199/1182 [====>.........................] - ETA: 1s - loss: 0.6845 - binary_accuracy: 0.6807 249/1182 [=====>........................] - ETA: 0s - loss: 0.6814 - binary_accuracy: 0.6953 299/1182 [======>.......................] - ETA: 0s - loss: 0.6793 - binary_accuracy: 0.7062 349/1182 [=======>......................] - ETA: 0s - loss: 0.6778 - binary_accuracy: 0.7117 399/1182 [=========>....................] - ETA: 0s - loss: 0.6768 - binary_accuracy: 0.7176 449/1182 [==========>...................] - ETA: 0s - loss: 0.6754 - binary_accuracy: 0.7257 499/1182 [===========>..................] - ETA: 0s - loss: 0.6742 - binary_accuracy: 0.7380 549/1182 [============>.................] - ETA: 0s - loss: 0.6731 - binary_accuracy: 0.7486 599/1182 [==============>...............] - ETA: 0s - loss: 0.6724 - binary_accuracy: 0.7537 649/1182 [===============>..............] - ETA: 0s - loss: 0.6718 - binary_accuracy: 0.7598 699/1182 [================>.............] - ETA: 0s - loss: 0.6713 - binary_accuracy: 0.7632 749/1182 [==================>...........] - ETA: 0s - loss: 0.6709 - binary_accuracy: 0.7669 799/1182 [===================>..........] - ETA: 0s - loss: 0.6707 - binary_accuracy: 0.7677 849/1182 [====================>.........] - ETA: 0s - loss: 0.6705 - binary_accuracy: 0.7699 899/1182 [=====================>........] - ETA: 0s - loss: 0.6704 - binary_accuracy: 0.7708 949/1182 [=======================>......] - ETA: 0s - loss: 0.6705 - binary_accuracy: 0.7697 999/1182 [========================>.....] - ETA: 0s - loss: 0.6706 - binary_accuracy: 0.76821049/1182 [=========================>....] - ETA: 0s - loss: 0.6706 - binary_accuracy: 0.76681099/1182 [==========================>...] - ETA: 0s - loss: 0.6707 - binary_accuracy: 0.76591149/1182 [============================>.] - ETA: 0s - loss: 0.6707 - binary_accuracy: 0.76601182/1182 [==============================] - ETA: 0s - loss: 0.6708 - binary_accuracy: 0.76491182/1182 [==============================] - 3s 2ms/step - loss: 0.6708 - binary_accuracy: 0.7649
+> Completed training..
+> Accuracy on validation data: 0.7649174928665161 - Loss on validation data: 0.6707997918128967 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/motion/chandra_basic_K2_0-1_without_0_model.h5
+/home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/motion/chandra_basic_K2_0-1_without_0_model.h5
+[LOG][CROSS_VALIDATE]: Saved model and weights
+> trained model [x]
+> run time: 118.42630389332771
+LOG:MAIN: writing to csv model_index;[0, 1];0
+LOG:MAIN:INFO: Excluded number: 1
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_basic.py'>) with channels [0, 1] (#2) and excluded 1
+
+> data loaded.
+NO SIGNALS USED: 2
+start LOOCV training
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+2
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(151908, 501, 2)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+2
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(37978, 501, 2)
+Model: "model"
+_________________________________________________________________
+Layer (type)                 Output Shape              Param #   
+=================================================================
+input_1 (InputLayer)         [(None, 501, 2)]          0         
+_________________________________________________________________
+conv1d (Conv1D)              (None, 482, 2)            80        
+_________________________________________________________________
+activation (Activation)      (None, 482, 2)            0         
+_________________________________________________________________
+batch_normalization (BatchNo (None, 482, 2)            8         
+_________________________________________________________________
+dropout (Dropout)            (None, 482, 2)            0         
+_________________________________________________________________
+max_pooling1d (MaxPooling1D) (None, 241, 2)            0         
+_________________________________________________________________
+flatten (Flatten)            (None, 482)               0         
+_________________________________________________________________
+dense (Dense)                (None, 1)                 482       
+_________________________________________________________________
+activation_1 (Activation)    (None, 1)                 0         
+=================================================================
+Total params: 570
+Trainable params: 566
+Non-trainable params: 4
+_________________________________________________________________
+> train model [~]
+Epoch 00027: early stopping
+   1/1187 [..............................] - ETA: 22s - loss: 0.7392 - binary_accuracy: 0.5000  49/1187 [>.............................] - ETA: 1s - loss: 0.8033 - binary_accuracy: 0.4981   98/1187 [=>............................] - ETA: 1s - loss: 0.7816 - binary_accuracy: 0.4764 146/1187 [==>...........................] - ETA: 1s - loss: 0.7633 - binary_accuracy: 0.4540 195/1187 [===>..........................] - ETA: 1s - loss: 0.7546 - binary_accuracy: 0.4394 244/1187 [=====>........................] - ETA: 0s - loss: 0.7493 - binary_accuracy: 0.4311 293/1187 [======>.......................] - ETA: 0s - loss: 0.7454 - binary_accuracy: 0.4278 342/1187 [=======>......................] - ETA: 0s - loss: 0.7425 - binary_accuracy: 0.4265 391/1187 [========>.....................] - ETA: 0s - loss: 0.7406 - binary_accuracy: 0.4230 440/1187 [==========>...................] - ETA: 0s - loss: 0.7387 - binary_accuracy: 0.4230 489/1187 [===========>..................] - ETA: 0s - loss: 0.7374 - binary_accuracy: 0.4219 538/1187 [============>.................] - ETA: 0s - loss: 0.7363 - binary_accuracy: 0.4210 587/1187 [=============>................] - ETA: 0s - loss: 0.7357 - binary_accuracy: 0.4190 636/1187 [===============>..............] - ETA: 0s - loss: 0.7349 - binary_accuracy: 0.4194 685/1187 [================>.............] - ETA: 0s - loss: 0.7343 - binary_accuracy: 0.4201 734/1187 [=================>............] - ETA: 0s - loss: 0.7339 - binary_accuracy: 0.4199 783/1187 [==================>...........] - ETA: 0s - loss: 0.7336 - binary_accuracy: 0.4188 832/1187 [====================>.........] - ETA: 0s - loss: 0.7333 - binary_accuracy: 0.4183 881/1187 [=====================>........] - ETA: 0s - loss: 0.7326 - binary_accuracy: 0.4176 930/1187 [======================>.......] - ETA: 0s - loss: 0.7320 - binary_accuracy: 0.4174 979/1187 [=======================>......] - ETA: 0s - loss: 0.7316 - binary_accuracy: 0.41621028/1187 [========================>.....] - ETA: 0s - loss: 0.7312 - binary_accuracy: 0.41561077/1187 [==========================>...] - ETA: 0s - loss: 0.7307 - binary_accuracy: 0.41571126/1187 [===========================>..] - ETA: 0s - loss: 0.7303 - binary_accuracy: 0.41521175/1187 [============================>.] - ETA: 0s - loss: 0.7300 - binary_accuracy: 0.41431187/1187 [==============================] - ETA: 0s - loss: 0.7299 - binary_accuracy: 0.41401187/1187 [==============================] - 2s 2ms/step - loss: 0.7299 - binary_accuracy: 0.4140
+> Completed training..
+> Accuracy on validation data: 0.41402918100357056 - Loss on validation data: 0.7298986315727234 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/motion/chandra_basic_K2_0-1_without_1_model.h5
+/home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/motion/chandra_basic_K2_0-1_without_1_model.h5
+[LOG][CROSS_VALIDATE]: Got OSError while saving
+> trained model [x]
+> run time: 265.1673689857125
+LOG:MAIN: writing to csv model_index;[0, 1];1
+LOG:MAIN:INFO: Excluded number: 2
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_basic.py'>) with channels [0, 1] (#2) and excluded 2
+
+> data loaded.
+NO SIGNALS USED: 2
+start LOOCV training
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+2
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(151705, 501, 2)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+2
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(37927, 501, 2)
+Model: "model"
+_________________________________________________________________
+Layer (type)                 Output Shape              Param #   
+=================================================================
+input_1 (InputLayer)         [(None, 501, 2)]          0         
+_________________________________________________________________
+conv1d (Conv1D)              (None, 482, 2)            80        
+_________________________________________________________________
+activation (Activation)      (None, 482, 2)            0         
+_________________________________________________________________
+batch_normalization (BatchNo (None, 482, 2)            8         
+_________________________________________________________________
+dropout (Dropout)            (None, 482, 2)            0         
+_________________________________________________________________
+max_pooling1d (MaxPooling1D) (None, 241, 2)            0         
+_________________________________________________________________
+flatten (Flatten)            (None, 482)               0         
+_________________________________________________________________
+dense (Dense)                (None, 1)                 482       
+_________________________________________________________________
+activation_1 (Activation)    (None, 1)                 0         
+=================================================================
+Total params: 570
+Trainable params: 566
+Non-trainable params: 4
+_________________________________________________________________
+> train model [~]
+Epoch 00011: early stopping
+   1/1186 [..............................] - ETA: 22s - loss: 1.0507 - binary_accuracy: 0.5000  49/1186 [>.............................] - ETA: 1s - loss: 0.8233 - binary_accuracy: 0.4955   98/1186 [=>............................] - ETA: 1s - loss: 0.8029 - binary_accuracy: 0.5185 146/1186 [==>...........................] - ETA: 1s - loss: 0.7664 - binary_accuracy: 0.5342 194/1186 [===>..........................] - ETA: 1s - loss: 0.7481 - binary_accuracy: 0.5406 243/1186 [=====>........................] - ETA: 0s - loss: 0.7368 - binary_accuracy: 0.5422 292/1186 [======>.......................] - ETA: 0s - loss: 0.7297 - binary_accuracy: 0.5418 341/1186 [=======>......................] - ETA: 0s - loss: 0.7245 - binary_accuracy: 0.5419 389/1186 [========>.....................] - ETA: 0s - loss: 0.7206 - binary_accuracy: 0.5441 437/1186 [==========>...................] - ETA: 0s - loss: 0.7177 - binary_accuracy: 0.5444 486/1186 [===========>..................] - ETA: 0s - loss: 0.7151 - binary_accuracy: 0.5460 535/1186 [============>.................] - ETA: 0s - loss: 0.7130 - binary_accuracy: 0.5487 583/1186 [=============>................] - ETA: 0s - loss: 0.7110 - binary_accuracy: 0.5516 631/1186 [==============>...............] - ETA: 0s - loss: 0.7096 - binary_accuracy: 0.5526 680/1186 [================>.............] - ETA: 0s - loss: 0.7084 - binary_accuracy: 0.5531 728/1186 [=================>............] - ETA: 0s - loss: 0.7072 - binary_accuracy: 0.5533 776/1186 [==================>...........] - ETA: 0s - loss: 0.7063 - binary_accuracy: 0.5532 825/1186 [===================>..........] - ETA: 0s - loss: 0.7055 - binary_accuracy: 0.5544 874/1186 [=====================>........] - ETA: 0s - loss: 0.7046 - binary_accuracy: 0.5549 923/1186 [======================>.......] - ETA: 0s - loss: 0.7038 - binary_accuracy: 0.5559 972/1186 [=======================>......] - ETA: 0s - loss: 0.7032 - binary_accuracy: 0.55671020/1186 [========================>.....] - ETA: 0s - loss: 0.7027 - binary_accuracy: 0.55661068/1186 [==========================>...] - ETA: 0s - loss: 0.7024 - binary_accuracy: 0.55601116/1186 [===========================>..] - ETA: 0s - loss: 0.7020 - binary_accuracy: 0.55581165/1186 [============================>.] - ETA: 0s - loss: 0.7016 - binary_accuracy: 0.55571186/1186 [==============================] - 1s 1ms/step - loss: 0.7014 - binary_accuracy: 0.5557
+> Completed training..
+> Accuracy on validation data: 0.5556991100311279 - Loss on validation data: 0.7014083862304688 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/motion/chandra_basic_K2_0-1_without_2_model.h5
+/home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/motion/chandra_basic_K2_0-1_without_2_model.h5
+[LOG][CROSS_VALIDATE]: Got OSError while saving
+> trained model [x]
+> run time: 120.99773855507374
+LOG:MAIN: writing to csv model_index;[0, 1];2
+LOG:MAIN:INFO: chandra_sbsf
+LOG:MAIN:INFO: Channels=[0, 1]
+LOG:MAIN:INFO: Excluded number: 0
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_sbsf.py'>) with channels [0, 1] (#2) and excluded 0
+
+> data loaded.
+NO SIGNALS USED: 2
+>> model created.
+start LOOCV training
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+2
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg and ppg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+2
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg and ppg data.
+Model: "model"
+__________________________________________________________________________________________________
+Layer (type)                    Output Shape         Param #     Connected to                     
+==================================================================================================
+input_0 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+input_1 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+conv_0 (Conv1D)                 (None, 482, 2)       40          input_0[0][0]                    
+__________________________________________________________________________________________________
+conv_1 (Conv1D)                 (None, 482, 2)       40          input_1[0][0]                    
+__________________________________________________________________________________________________
+activation_0 (Activation)       (None, 482, 2)       0           conv_0[0][0]                     
+__________________________________________________________________________________________________
+activation_1 (Activation)       (None, 482, 2)       0           conv_1[0][0]                     
+__________________________________________________________________________________________________
+batch_norm_0 (BatchNormalizatio (None, 482, 2)       8           activation_0[0][0]               
+__________________________________________________________________________________________________
+batch_norm_1 (BatchNormalizatio (None, 482, 2)       8           activation_1[0][0]               
+__________________________________________________________________________________________________
+dropout_0 (Dropout)             (None, 482, 2)       0           batch_norm_0[0][0]               
+__________________________________________________________________________________________________
+dropout_1 (Dropout)             (None, 482, 2)       0           batch_norm_1[0][0]               
+__________________________________________________________________________________________________
+pooling_0 (MaxPooling1D)        (None, 241, 2)       0           dropout_0[0][0]                  
+__________________________________________________________________________________________________
+pooling_1 (MaxPooling1D)        (None, 241, 2)       0           dropout_1[0][0]                  
+__________________________________________________________________________________________________
+flatten_0 (Flatten)             (None, 482)          0           pooling_0[0][0]                  
+__________________________________________________________________________________________________
+flatten_1 (Flatten)             (None, 482)          0           pooling_1[0][0]                  
+__________________________________________________________________________________________________
+concatenate (Concatenate)       (None, 964)          0           flatten_0[0][0]                  
+                                                                 flatten_1[0][0]                  
+__________________________________________________________________________________________________
+dense (Dense)                   (None, 1)            964         concatenate[0][0]                
+__________________________________________________________________________________________________
+activation (Activation)         (None, 1)            0           dense[0][0]                      
+==================================================================================================
+Total params: 1,060
+Trainable params: 1,052
+Non-trainable params: 8
+__________________________________________________________________________________________________
+> train model [~]
+Epoch 00032: early stopping
+   1/1182 [..............................] - ETA: 48:31 - loss: 0.5485 - binary_accuracy: 0.7500  42/1182 [>.............................] - ETA: 1s - loss: 0.7131 - binary_accuracy: 0.6131     84/1182 [=>............................] - ETA: 1s - loss: 0.6747 - binary_accuracy: 0.6801 126/1182 [==>...........................] - ETA: 1s - loss: 0.6242 - binary_accuracy: 0.7607 168/1182 [===>..........................] - ETA: 1s - loss: 0.5972 - binary_accuracy: 0.8064 210/1182 [====>.........................] - ETA: 1s - loss: 0.5809 - binary_accuracy: 0.8347 252/1182 [=====>........................] - ETA: 1s - loss: 0.5699 - binary_accuracy: 0.8527 294/1182 [======>.......................] - ETA: 1s - loss: 0.5617 - binary_accuracy: 0.8663 336/1182 [=======>......................] - ETA: 1s - loss: 0.5555 - binary_accuracy: 0.8765 378/1182 [========>.....................] - ETA: 0s - loss: 0.5510 - binary_accuracy: 0.8841 420/1182 [=========>....................] - ETA: 0s - loss: 0.5473 - binary_accuracy: 0.8899 462/1182 [==========>...................] - ETA: 0s - loss: 0.5424 - binary_accuracy: 0.8955 504/1182 [===========>..................] - ETA: 0s - loss: 0.5381 - binary_accuracy: 0.9004 546/1182 [============>.................] - ETA: 0s - loss: 0.5345 - binary_accuracy: 0.9044 588/1182 [=============>................] - ETA: 0s - loss: 0.5318 - binary_accuracy: 0.9077 630/1182 [==============>...............] - ETA: 0s - loss: 0.5295 - binary_accuracy: 0.9099 672/1182 [================>.............] - ETA: 0s - loss: 0.5274 - binary_accuracy: 0.9127 714/1182 [=================>............] - ETA: 0s - loss: 0.5254 - binary_accuracy: 0.9151 756/1182 [==================>...........] - ETA: 0s - loss: 0.5239 - binary_accuracy: 0.9171 798/1182 [===================>..........] - ETA: 0s - loss: 0.5227 - binary_accuracy: 0.9185 840/1182 [====================>.........] - ETA: 0s - loss: 0.5226 - binary_accuracy: 0.9195 882/1182 [=====================>........] - ETA: 0s - loss: 0.5230 - binary_accuracy: 0.9206 924/1182 [======================>.......] - ETA: 0s - loss: 0.5235 - binary_accuracy: 0.9213 966/1182 [=======================>......] - ETA: 0s - loss: 0.5239 - binary_accuracy: 0.92231008/1182 [========================>.....] - ETA: 0s - loss: 0.5243 - binary_accuracy: 0.92341050/1182 [=========================>....] - ETA: 0s - loss: 0.5245 - binary_accuracy: 0.92431092/1182 [==========================>...] - ETA: 0s - loss: 0.5248 - binary_accuracy: 0.92521134/1182 [===========================>..] - ETA: 0s - loss: 0.5249 - binary_accuracy: 0.92571176/1182 [============================>.] - ETA: 0s - loss: 0.5252 - binary_accuracy: 0.92621182/1182 [==============================] - ETA: 0s - loss: 0.5253 - binary_accuracy: 0.92641182/1182 [==============================] - 5s 2ms/step - loss: 0.5253 - binary_accuracy: 0.9264
+> Completed training..
+> Accuracy on validation data: 0.9263912439346313 - Loss on validation data: 0.5252635478973389 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/motion/chandra_sbsf_K2_0-1_without_0_model.h5
+/home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/motion/chandra_sbsf_K2_0-1_without_0_model.h5
+[LOG][CROSS_VALIDATE]: Saved model and weights
+> trained model [x]
+> run time: 322.6107133869082
+LOG:MAIN: writing to csv model_index;[0, 1];0
+LOG:MAIN:INFO: Excluded number: 1
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_sbsf.py'>) with channels [0, 1] (#2) and excluded 1
+
+> data loaded.
+NO SIGNALS USED: 2
+>> model created.
+start LOOCV training
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+2
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg and ppg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+2
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg and ppg data.
+Model: "model"
+__________________________________________________________________________________________________
+Layer (type)                    Output Shape         Param #     Connected to                     
+==================================================================================================
+input_0 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+input_1 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+conv_0 (Conv1D)                 (None, 482, 2)       40          input_0[0][0]                    
+__________________________________________________________________________________________________
+conv_1 (Conv1D)                 (None, 482, 2)       40          input_1[0][0]                    
+__________________________________________________________________________________________________
+activation_0 (Activation)       (None, 482, 2)       0           conv_0[0][0]                     
+__________________________________________________________________________________________________
+activation_1 (Activation)       (None, 482, 2)       0           conv_1[0][0]                     
+__________________________________________________________________________________________________
+batch_norm_0 (BatchNormalizatio (None, 482, 2)       8           activation_0[0][0]               
+__________________________________________________________________________________________________
+batch_norm_1 (BatchNormalizatio (None, 482, 2)       8           activation_1[0][0]               
+__________________________________________________________________________________________________
+dropout_0 (Dropout)             (None, 482, 2)       0           batch_norm_0[0][0]               
+__________________________________________________________________________________________________
+dropout_1 (Dropout)             (None, 482, 2)       0           batch_norm_1[0][0]               
+__________________________________________________________________________________________________
+pooling_0 (MaxPooling1D)        (None, 241, 2)       0           dropout_0[0][0]                  
+__________________________________________________________________________________________________
+pooling_1 (MaxPooling1D)        (None, 241, 2)       0           dropout_1[0][0]                  
+__________________________________________________________________________________________________
+flatten_0 (Flatten)             (None, 482)          0           pooling_0[0][0]                  
+__________________________________________________________________________________________________
+flatten_1 (Flatten)             (None, 482)          0           pooling_1[0][0]                  
+__________________________________________________________________________________________________
+concatenate (Concatenate)       (None, 964)          0           flatten_0[0][0]                  
+                                                                 flatten_1[0][0]                  
+__________________________________________________________________________________________________
+dense (Dense)                   (None, 1)            964         concatenate[0][0]                
+__________________________________________________________________________________________________
+activation (Activation)         (None, 1)            0           dense[0][0]                      
+==================================================================================================
+Total params: 1,060
+Trainable params: 1,052
+Non-trainable params: 8
+__________________________________________________________________________________________________
+> train model [~]
+Epoch 00044: early stopping
+   1/1187 [..............................] - ETA: 23s - loss: 0.6907 - binary_accuracy: 0.5625  43/1187 [>.............................] - ETA: 1s - loss: 0.7527 - binary_accuracy: 0.4629   85/1187 [=>............................] - ETA: 1s - loss: 0.8599 - binary_accuracy: 0.4603 127/1187 [==>...........................] - ETA: 1s - loss: 0.8082 - binary_accuracy: 0.4400 169/1187 [===>..........................] - ETA: 1s - loss: 0.7820 - binary_accuracy: 0.4283 211/1187 [====>.........................] - ETA: 1s - loss: 0.7659 - binary_accuracy: 0.4203 253/1187 [=====>........................] - ETA: 1s - loss: 0.7552 - binary_accuracy: 0.4155 295/1187 [======>.......................] - ETA: 1s - loss: 0.7474 - binary_accuracy: 0.4139 337/1187 [=======>......................] - ETA: 1s - loss: 0.7417 - binary_accuracy: 0.4120 379/1187 [========>.....................] - ETA: 0s - loss: 0.7372 - binary_accuracy: 0.4098 421/1187 [=========>....................] - ETA: 0s - loss: 0.7340 - binary_accuracy: 0.4031 463/1187 [==========>...................] - ETA: 0s - loss: 0.7311 - binary_accuracy: 0.4033 505/1187 [===========>..................] - ETA: 0s - loss: 0.7287 - binary_accuracy: 0.4034 547/1187 [============>.................] - ETA: 0s - loss: 0.7267 - binary_accuracy: 0.4023 589/1187 [=============>................] - ETA: 0s - loss: 0.7250 - binary_accuracy: 0.4021 631/1187 [==============>...............] - ETA: 0s - loss: 0.7235 - binary_accuracy: 0.4010 673/1187 [================>.............] - ETA: 0s - loss: 0.7222 - binary_accuracy: 0.4009 716/1187 [=================>............] - ETA: 0s - loss: 0.7209 - binary_accuracy: 0.4000 758/1187 [==================>...........] - ETA: 0s - loss: 0.7199 - binary_accuracy: 0.3987 800/1187 [===================>..........] - ETA: 0s - loss: 0.7191 - binary_accuracy: 0.3971 842/1187 [====================>.........] - ETA: 0s - loss: 0.7193 - binary_accuracy: 0.3987 884/1187 [=====================>........] - ETA: 0s - loss: 0.7183 - binary_accuracy: 0.3995 926/1187 [======================>.......] - ETA: 0s - loss: 0.7175 - binary_accuracy: 0.3989 968/1187 [=======================>......] - ETA: 0s - loss: 0.7167 - binary_accuracy: 0.39981010/1187 [========================>.....] - ETA: 0s - loss: 0.7160 - binary_accuracy: 0.39981052/1187 [=========================>....] - ETA: 0s - loss: 0.7153 - binary_accuracy: 0.40031094/1187 [==========================>...] - ETA: 0s - loss: 0.7147 - binary_accuracy: 0.40021136/1187 [===========================>..] - ETA: 0s - loss: 0.7141 - binary_accuracy: 0.40081178/1187 [============================>.] - ETA: 0s - loss: 0.7136 - binary_accuracy: 0.40171187/1187 [==============================] - ETA: 0s - loss: 0.7135 - binary_accuracy: 0.40121187/1187 [==============================] - 4s 3ms/step - loss: 0.7135 - binary_accuracy: 0.4012
+> Completed training..
+> Accuracy on validation data: 0.4012323021888733 - Loss on validation data: 0.7134804725646973 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/motion/chandra_sbsf_K2_0-1_without_1_model.h5
+/home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/motion/chandra_sbsf_K2_0-1_without_1_model.h5
+[LOG][CROSS_VALIDATE]: Got OSError while saving
+> trained model [x]
+> run time: 529.2616148386151
+LOG:MAIN: writing to csv model_index;[0, 1];1
+LOG:MAIN:INFO: Excluded number: 2
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_sbsf.py'>) with channels [0, 1] (#2) and excluded 2
+
+> data loaded.
+NO SIGNALS USED: 2
+>> model created.
+start LOOCV training
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+2
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg and ppg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+2
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg and ppg data.
+Model: "model"
+__________________________________________________________________________________________________
+Layer (type)                    Output Shape         Param #     Connected to                     
+==================================================================================================
+input_0 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+input_1 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+conv_0 (Conv1D)                 (None, 482, 2)       40          input_0[0][0]                    
+__________________________________________________________________________________________________
+conv_1 (Conv1D)                 (None, 482, 2)       40          input_1[0][0]                    
+__________________________________________________________________________________________________
+activation_0 (Activation)       (None, 482, 2)       0           conv_0[0][0]                     
+__________________________________________________________________________________________________
+activation_1 (Activation)       (None, 482, 2)       0           conv_1[0][0]                     
+__________________________________________________________________________________________________
+batch_norm_0 (BatchNormalizatio (None, 482, 2)       8           activation_0[0][0]               
+__________________________________________________________________________________________________
+batch_norm_1 (BatchNormalizatio (None, 482, 2)       8           activation_1[0][0]               
+__________________________________________________________________________________________________
+dropout_0 (Dropout)             (None, 482, 2)       0           batch_norm_0[0][0]               
+__________________________________________________________________________________________________
+dropout_1 (Dropout)             (None, 482, 2)       0           batch_norm_1[0][0]               
+__________________________________________________________________________________________________
+pooling_0 (MaxPooling1D)        (None, 241, 2)       0           dropout_0[0][0]                  
+__________________________________________________________________________________________________
+pooling_1 (MaxPooling1D)        (None, 241, 2)       0           dropout_1[0][0]                  
+__________________________________________________________________________________________________
+flatten_0 (Flatten)             (None, 482)          0           pooling_0[0][0]                  
+__________________________________________________________________________________________________
+flatten_1 (Flatten)             (None, 482)          0           pooling_1[0][0]                  
+__________________________________________________________________________________________________
+concatenate (Concatenate)       (None, 964)          0           flatten_0[0][0]                  
+                                                                 flatten_1[0][0]                  
+__________________________________________________________________________________________________
+dense (Dense)                   (None, 1)            964         concatenate[0][0]                
+__________________________________________________________________________________________________
+activation (Activation)         (None, 1)            0           dense[0][0]                      
+==================================================================================================
+Total params: 1,060
+Trainable params: 1,052
+Non-trainable params: 8
+__________________________________________________________________________________________________
+> train model [~]
+Epoch 00011: early stopping
+   1/1186 [..............................] - ETA: 23s - loss: 0.8264 - binary_accuracy: 0.6250  43/1186 [>.............................] - ETA: 1s - loss: 0.7548 - binary_accuracy: 0.4985   85/1186 [=>............................] - ETA: 1s - loss: 0.7998 - binary_accuracy: 0.4886 127/1186 [==>...........................] - ETA: 1s - loss: 0.7688 - binary_accuracy: 0.4749 169/1186 [===>..........................] - ETA: 1s - loss: 0.7530 - binary_accuracy: 0.4695 211/1186 [====>.........................] - ETA: 1s - loss: 0.7432 - binary_accuracy: 0.4670 253/1186 [=====>........................] - ETA: 1s - loss: 0.7373 - binary_accuracy: 0.4602 295/1186 [======>.......................] - ETA: 1s - loss: 0.7326 - binary_accuracy: 0.4588 337/1186 [=======>......................] - ETA: 1s - loss: 0.7290 - binary_accuracy: 0.4601 379/1186 [========>.....................] - ETA: 0s - loss: 0.7265 - binary_accuracy: 0.4576 421/1186 [=========>....................] - ETA: 0s - loss: 0.7242 - binary_accuracy: 0.4594 462/1186 [==========>...................] - ETA: 0s - loss: 0.7230 - binary_accuracy: 0.4579 504/1186 [===========>..................] - ETA: 0s - loss: 0.7213 - binary_accuracy: 0.4603 546/1186 [============>.................] - ETA: 0s - loss: 0.7200 - binary_accuracy: 0.4617 588/1186 [=============>................] - ETA: 0s - loss: 0.7191 - binary_accuracy: 0.4614 630/1186 [==============>...............] - ETA: 0s - loss: 0.7182 - binary_accuracy: 0.4612 672/1186 [===============>..............] - ETA: 0s - loss: 0.7173 - binary_accuracy: 0.4620 714/1186 [=================>............] - ETA: 0s - loss: 0.7167 - binary_accuracy: 0.4613 756/1186 [==================>...........] - ETA: 0s - loss: 0.7160 - binary_accuracy: 0.4610 798/1186 [===================>..........] - ETA: 0s - loss: 0.7155 - binary_accuracy: 0.4602 840/1186 [====================>.........] - ETA: 0s - loss: 0.7153 - binary_accuracy: 0.4612 882/1186 [=====================>........] - ETA: 0s - loss: 0.7149 - binary_accuracy: 0.4609 924/1186 [======================>.......] - ETA: 0s - loss: 0.7144 - binary_accuracy: 0.4604 966/1186 [=======================>......] - ETA: 0s - loss: 0.7140 - binary_accuracy: 0.46001008/1186 [========================>.....] - ETA: 0s - loss: 0.7137 - binary_accuracy: 0.45961050/1186 [=========================>....] - ETA: 0s - loss: 0.7132 - binary_accuracy: 0.45961092/1186 [==========================>...] - ETA: 0s - loss: 0.7129 - binary_accuracy: 0.45871134/1186 [===========================>..] - ETA: 0s - loss: 0.7126 - binary_accuracy: 0.45751176/1186 [============================>.] - ETA: 0s - loss: 0.7125 - binary_accuracy: 0.45631186/1186 [==============================] - 1s 1ms/step - loss: 0.7124 - binary_accuracy: 0.4564
+> Completed training..
+> Accuracy on validation data: 0.45642945170402527 - Loss on validation data: 0.7123667597770691 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/motion/chandra_sbsf_K2_0-1_without_2_model.h5
+/home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/motion/chandra_sbsf_K2_0-1_without_2_model.h5
+[LOG][CROSS_VALIDATE]: Got OSError while saving
+> trained model [x]
+> run time: 142.41729462333024
+LOG:MAIN: writing to csv model_index;[0, 1];2
+LOG:MAIN:INFO: chandra_kbsf
+LOG:MAIN:INFO: Channels=[0, 1]
+LOG:MAIN:INFO: Excluded number: 0
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_kbsf.py'>) with channels [0, 1] (#2) and excluded 0
+
+> data loaded.
+NO SIGNALS USED: 2
+start LOOCV training
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+2
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg and ppg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+2
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg and ppg data.
+Model: "model"
+__________________________________________________________________________________________________
+Layer (type)                    Output Shape         Param #     Connected to                     
+==================================================================================================
+input_0 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+input_1 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+conv_00 (Conv1D)                (None, 482, 2)       40          input_0[0][0]                    
+__________________________________________________________________________________________________
+conv_01 (Conv1D)                (None, 482, 2)       40          input_0[0][0]                    
+__________________________________________________________________________________________________
+conv_10 (Conv1D)                (None, 482, 2)       40          input_1[0][0]                    
+__________________________________________________________________________________________________
+conv_11 (Conv1D)                (None, 482, 2)       40          input_1[0][0]                    
+__________________________________________________________________________________________________
+activation_00 (Activation)      (None, 482, 2)       0           conv_00[0][0]                    
+__________________________________________________________________________________________________
+activation_01 (Activation)      (None, 482, 2)       0           conv_01[0][0]                    
+__________________________________________________________________________________________________
+activation_10 (Activation)      (None, 482, 2)       0           conv_10[0][0]                    
+__________________________________________________________________________________________________
+activation_11 (Activation)      (None, 482, 2)       0           conv_11[0][0]                    
+__________________________________________________________________________________________________
+batch_norm_00 (BatchNormalizati (None, 482, 2)       8           activation_00[0][0]              
+__________________________________________________________________________________________________
+batch_norm_01 (BatchNormalizati (None, 482, 2)       8           activation_01[0][0]              
+__________________________________________________________________________________________________
+batch_norm_10 (BatchNormalizati (None, 482, 2)       8           activation_10[0][0]              
+__________________________________________________________________________________________________
+batch_norm_11 (BatchNormalizati (None, 482, 2)       8           activation_11[0][0]              
+__________________________________________________________________________________________________
+dropout_00 (Dropout)            (None, 482, 2)       0           batch_norm_00[0][0]              
+__________________________________________________________________________________________________
+dropout_01 (Dropout)            (None, 482, 2)       0           batch_norm_01[0][0]              
+__________________________________________________________________________________________________
+dropout_10 (Dropout)            (None, 482, 2)       0           batch_norm_10[0][0]              
+__________________________________________________________________________________________________
+dropout_11 (Dropout)            (None, 482, 2)       0           batch_norm_11[0][0]              
+__________________________________________________________________________________________________
+pooling_00 (MaxPooling1D)       (None, 241, 2)       0           dropout_00[0][0]                 
+__________________________________________________________________________________________________
+pooling_01 (MaxPooling1D)       (None, 241, 2)       0           dropout_01[0][0]                 
+__________________________________________________________________________________________________
+pooling_10 (MaxPooling1D)       (None, 241, 2)       0           dropout_10[0][0]                 
+__________________________________________________________________________________________________
+pooling_11 (MaxPooling1D)       (None, 241, 2)       0           dropout_11[0][0]                 
+__________________________________________________________________________________________________
+flatten_00 (Flatten)            (None, 482)          0           pooling_00[0][0]                 
+__________________________________________________________________________________________________
+flatten_01 (Flatten)            (None, 482)          0           pooling_01[0][0]                 
+__________________________________________________________________________________________________
+flatten_10 (Flatten)            (None, 482)          0           pooling_10[0][0]                 
+__________________________________________________________________________________________________
+flatten_11 (Flatten)            (None, 482)          0           pooling_11[0][0]                 
+__________________________________________________________________________________________________
+concatenate (Concatenate)       (None, 1928)         0           flatten_00[0][0]                 
+                                                                 flatten_01[0][0]                 
+                                                                 flatten_10[0][0]                 
+                                                                 flatten_11[0][0]                 
+__________________________________________________________________________________________________
+dense (Dense)                   (None, 1)            1928        concatenate[0][0]                
+__________________________________________________________________________________________________
+activation (Activation)         (None, 1)            0           dense[0][0]                      
+==================================================================================================
+Total params: 2,120
+Trainable params: 2,104
+Non-trainable params: 16
+__________________________________________________________________________________________________
+> train model [~]
+Epoch 00032: early stopping
+   1/1182 [..............................] - ETA: 23s - loss: 0.5441 - binary_accuracy: 0.7812  35/1182 [..............................] - ETA: 1s - loss: 0.7096 - binary_accuracy: 0.5982   69/1182 [>.............................] - ETA: 1s - loss: 0.7075 - binary_accuracy: 0.6123 103/1182 [=>............................] - ETA: 1s - loss: 0.6470 - binary_accuracy: 0.7139 138/1182 [==>...........................] - ETA: 1s - loss: 0.6137 - binary_accuracy: 0.7731 173/1182 [===>..........................] - ETA: 1s - loss: 0.5938 - binary_accuracy: 0.8076 207/1182 [====>.........................] - ETA: 1s - loss: 0.5808 - binary_accuracy: 0.8305 242/1182 [=====>........................] - ETA: 1s - loss: 0.5714 - binary_accuracy: 0.8470 276/1182 [======>.......................] - ETA: 1s - loss: 0.5645 - binary_accuracy: 0.8589 310/1182 [======>.......................] - ETA: 1s - loss: 0.5585 - binary_accuracy: 0.8692 345/1182 [=======>......................] - ETA: 1s - loss: 0.5537 - binary_accuracy: 0.8768 380/1182 [========>.....................] - ETA: 1s - loss: 0.5502 - binary_accuracy: 0.8829 414/1182 [=========>....................] - ETA: 1s - loss: 0.5471 - binary_accuracy: 0.8879 448/1182 [==========>...................] - ETA: 1s - loss: 0.5435 - binary_accuracy: 0.8928 482/1182 [===========>..................] - ETA: 1s - loss: 0.5395 - binary_accuracy: 0.8969 516/1182 [============>.................] - ETA: 0s - loss: 0.5362 - binary_accuracy: 0.9008 550/1182 [============>.................] - ETA: 0s - loss: 0.5335 - binary_accuracy: 0.9041 584/1182 [=============>................] - ETA: 0s - loss: 0.5314 - binary_accuracy: 0.9068 618/1182 [==============>...............] - ETA: 0s - loss: 0.5296 - binary_accuracy: 0.9085 652/1182 [===============>..............] - ETA: 0s - loss: 0.5278 - binary_accuracy: 0.9108 687/1182 [================>.............] - ETA: 0s - loss: 0.5262 - binary_accuracy: 0.9129 721/1182 [=================>............] - ETA: 0s - loss: 0.5246 - binary_accuracy: 0.9149 756/1182 [==================>...........] - ETA: 0s - loss: 0.5234 - binary_accuracy: 0.9165 790/1182 [===================>..........] - ETA: 0s - loss: 0.5225 - binary_accuracy: 0.9177 825/1182 [===================>..........] - ETA: 0s - loss: 0.5220 - binary_accuracy: 0.9189 860/1182 [====================>.........] - ETA: 0s - loss: 0.5223 - binary_accuracy: 0.9198 895/1182 [=====================>........] - ETA: 0s - loss: 0.5226 - binary_accuracy: 0.9207 930/1182 [======================>.......] - ETA: 0s - loss: 0.5231 - binary_accuracy: 0.9213 965/1182 [=======================>......] - ETA: 0s - loss: 0.5234 - binary_accuracy: 0.92231000/1182 [========================>.....] - ETA: 0s - loss: 0.5237 - binary_accuracy: 0.92321034/1182 [=========================>....] - ETA: 0s - loss: 0.5239 - binary_accuracy: 0.92431069/1182 [==========================>...] - ETA: 0s - loss: 0.5241 - binary_accuracy: 0.92491104/1182 [===========================>..] - ETA: 0s - loss: 0.5243 - binary_accuracy: 0.92551138/1182 [===========================>..] - ETA: 0s - loss: 0.5245 - binary_accuracy: 0.92581173/1182 [============================>.] - ETA: 0s - loss: 0.5247 - binary_accuracy: 0.92641182/1182 [==============================] - 2s 1ms/step - loss: 0.5248 - binary_accuracy: 0.9266
+> Completed training..
+> Accuracy on validation data: 0.9265763759613037 - Loss on validation data: 0.5247558355331421 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/motion/chandra_kbsf_K2_0-1_without_0_model.h5
+/home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/motion/chandra_kbsf_K2_0-1_without_0_model.h5
+[LOG][CROSS_VALIDATE]: Saved model and weights
+> trained model [x]
+> run time: 470.9202763289213
+LOG:MAIN: writing to csv model_index;[0, 1];0
+LOG:MAIN:INFO: Excluded number: 1
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_kbsf.py'>) with channels [0, 1] (#2) and excluded 1
+
+> data loaded.
+NO SIGNALS USED: 2
+start LOOCV training
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+2
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg and ppg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+2
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg and ppg data.
+Model: "model"
+__________________________________________________________________________________________________
+Layer (type)                    Output Shape         Param #     Connected to                     
+==================================================================================================
+input_0 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+input_1 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+conv_00 (Conv1D)                (None, 482, 2)       40          input_0[0][0]                    
+__________________________________________________________________________________________________
+conv_01 (Conv1D)                (None, 482, 2)       40          input_0[0][0]                    
+__________________________________________________________________________________________________
+conv_10 (Conv1D)                (None, 482, 2)       40          input_1[0][0]                    
+__________________________________________________________________________________________________
+conv_11 (Conv1D)                (None, 482, 2)       40          input_1[0][0]                    
+__________________________________________________________________________________________________
+activation_00 (Activation)      (None, 482, 2)       0           conv_00[0][0]                    
+__________________________________________________________________________________________________
+activation_01 (Activation)      (None, 482, 2)       0           conv_01[0][0]                    
+__________________________________________________________________________________________________
+activation_10 (Activation)      (None, 482, 2)       0           conv_10[0][0]                    
+__________________________________________________________________________________________________
+activation_11 (Activation)      (None, 482, 2)       0           conv_11[0][0]                    
+__________________________________________________________________________________________________
+batch_norm_00 (BatchNormalizati (None, 482, 2)       8           activation_00[0][0]              
+__________________________________________________________________________________________________
+batch_norm_01 (BatchNormalizati (None, 482, 2)       8           activation_01[0][0]              
+__________________________________________________________________________________________________
+batch_norm_10 (BatchNormalizati (None, 482, 2)       8           activation_10[0][0]              
+__________________________________________________________________________________________________
+batch_norm_11 (BatchNormalizati (None, 482, 2)       8           activation_11[0][0]              
+__________________________________________________________________________________________________
+dropout_00 (Dropout)            (None, 482, 2)       0           batch_norm_00[0][0]              
+__________________________________________________________________________________________________
+dropout_01 (Dropout)            (None, 482, 2)       0           batch_norm_01[0][0]              
+__________________________________________________________________________________________________
+dropout_10 (Dropout)            (None, 482, 2)       0           batch_norm_10[0][0]              
+__________________________________________________________________________________________________
+dropout_11 (Dropout)            (None, 482, 2)       0           batch_norm_11[0][0]              
+__________________________________________________________________________________________________
+pooling_00 (MaxPooling1D)       (None, 241, 2)       0           dropout_00[0][0]                 
+__________________________________________________________________________________________________
+pooling_01 (MaxPooling1D)       (None, 241, 2)       0           dropout_01[0][0]                 
+__________________________________________________________________________________________________
+pooling_10 (MaxPooling1D)       (None, 241, 2)       0           dropout_10[0][0]                 
+__________________________________________________________________________________________________
+pooling_11 (MaxPooling1D)       (None, 241, 2)       0           dropout_11[0][0]                 
+__________________________________________________________________________________________________
+flatten_00 (Flatten)            (None, 482)          0           pooling_00[0][0]                 
+__________________________________________________________________________________________________
+flatten_01 (Flatten)            (None, 482)          0           pooling_01[0][0]                 
+__________________________________________________________________________________________________
+flatten_10 (Flatten)            (None, 482)          0           pooling_10[0][0]                 
+__________________________________________________________________________________________________
+flatten_11 (Flatten)            (None, 482)          0           pooling_11[0][0]                 
+__________________________________________________________________________________________________
+concatenate (Concatenate)       (None, 1928)         0           flatten_00[0][0]                 
+                                                                 flatten_01[0][0]                 
+                                                                 flatten_10[0][0]                 
+                                                                 flatten_11[0][0]                 
+__________________________________________________________________________________________________
+dense (Dense)                   (None, 1)            1928        concatenate[0][0]                
+__________________________________________________________________________________________________
+activation (Activation)         (None, 1)            0           dense[0][0]                      
+==================================================================================================
+Total params: 2,120
+Trainable params: 2,104
+Non-trainable params: 16
+__________________________________________________________________________________________________
+> train model [~]
+Epoch 00018: early stopping
+   1/1187 [..............................] - ETA: 23s - loss: 0.7736 - binary_accuracy: 0.5625  35/1187 [..............................] - ETA: 1s - loss: 0.7962 - binary_accuracy: 0.4786   69/1187 [>.............................] - ETA: 1s - loss: 0.8023 - binary_accuracy: 0.4792 103/1187 [=>............................] - ETA: 1s - loss: 0.7656 - binary_accuracy: 0.5121 137/1187 [==>...........................] - ETA: 1s - loss: 0.7420 - binary_accuracy: 0.5301 171/1187 [===>..........................] - ETA: 1s - loss: 0.7286 - binary_accuracy: 0.5369 205/1187 [====>.........................] - ETA: 1s - loss: 0.7190 - binary_accuracy: 0.5450 240/1187 [=====>........................] - ETA: 1s - loss: 0.7124 - binary_accuracy: 0.5484 275/1187 [=====>........................] - ETA: 1s - loss: 0.7072 - binary_accuracy: 0.5526 310/1187 [======>.......................] - ETA: 1s - loss: 0.7034 - binary_accuracy: 0.5547 345/1187 [=======>......................] - ETA: 1s - loss: 0.7006 - binary_accuracy: 0.5544 379/1187 [========>.....................] - ETA: 1s - loss: 0.6983 - binary_accuracy: 0.5562 413/1187 [=========>....................] - ETA: 1s - loss: 0.6959 - binary_accuracy: 0.5604 448/1187 [==========>...................] - ETA: 1s - loss: 0.6939 - binary_accuracy: 0.5618 482/1187 [===========>..................] - ETA: 1s - loss: 0.6922 - binary_accuracy: 0.5626 516/1187 [============>.................] - ETA: 0s - loss: 0.6907 - binary_accuracy: 0.5647 550/1187 [============>.................] - ETA: 0s - loss: 0.6893 - binary_accuracy: 0.5666 584/1187 [=============>................] - ETA: 0s - loss: 0.6882 - binary_accuracy: 0.5685 618/1187 [==============>...............] - ETA: 0s - loss: 0.6872 - binary_accuracy: 0.5688 653/1187 [===============>..............] - ETA: 0s - loss: 0.6861 - binary_accuracy: 0.5707 687/1187 [================>.............] - ETA: 0s - loss: 0.6852 - binary_accuracy: 0.5711 721/1187 [=================>............] - ETA: 0s - loss: 0.6846 - binary_accuracy: 0.5712 756/1187 [==================>...........] - ETA: 0s - loss: 0.6840 - binary_accuracy: 0.5715 791/1187 [==================>...........] - ETA: 0s - loss: 0.6834 - binary_accuracy: 0.5716 826/1187 [===================>..........] - ETA: 0s - loss: 0.6828 - binary_accuracy: 0.5719 861/1187 [====================>.........] - ETA: 0s - loss: 0.6824 - binary_accuracy: 0.5731 895/1187 [=====================>........] - ETA: 0s - loss: 0.6821 - binary_accuracy: 0.5741 930/1187 [======================>.......] - ETA: 0s - loss: 0.6816 - binary_accuracy: 0.5756 965/1187 [=======================>......] - ETA: 0s - loss: 0.6812 - binary_accuracy: 0.57671000/1187 [========================>.....] - ETA: 0s - loss: 0.6809 - binary_accuracy: 0.57721035/1187 [=========================>....] - ETA: 0s - loss: 0.6807 - binary_accuracy: 0.57731069/1187 [==========================>...] - ETA: 0s - loss: 0.6804 - binary_accuracy: 0.57731103/1187 [==========================>...] - ETA: 0s - loss: 0.6803 - binary_accuracy: 0.57701137/1187 [===========================>..] - ETA: 0s - loss: 0.6801 - binary_accuracy: 0.57701171/1187 [============================>.] - ETA: 0s - loss: 0.6799 - binary_accuracy: 0.57741187/1187 [==============================] - 2s 1ms/step - loss: 0.6798 - binary_accuracy: 0.5775
+> Completed training..
+> Accuracy on validation data: 0.5774658918380737 - Loss on validation data: 0.6798290610313416 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/motion/chandra_kbsf_K2_0-1_without_1_model.h5
+/home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/motion/chandra_kbsf_K2_0-1_without_1_model.h5
+[LOG][CROSS_VALIDATE]: Got OSError while saving
+> trained model [x]
+> run time: 326.23655609972775
+LOG:MAIN: writing to csv model_index;[0, 1];1
+LOG:MAIN:INFO: Excluded number: 2
+LOG:MAIN: Run model (<module 'model' from '/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/model/model_kbsf.py'>) with channels [0, 1] (#2) and excluded 2
+
+> data loaded.
+NO SIGNALS USED: 2
+start LOOCV training
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+2
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg and ppg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+2
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg and ppg data.
+Model: "model"
+__________________________________________________________________________________________________
+Layer (type)                    Output Shape         Param #     Connected to                     
+==================================================================================================
+input_0 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+input_1 (InputLayer)            [(None, 501, 1)]     0                                            
+__________________________________________________________________________________________________
+conv_00 (Conv1D)                (None, 482, 2)       40          input_0[0][0]                    
+__________________________________________________________________________________________________
+conv_01 (Conv1D)                (None, 482, 2)       40          input_0[0][0]                    
+__________________________________________________________________________________________________
+conv_10 (Conv1D)                (None, 482, 2)       40          input_1[0][0]                    
+__________________________________________________________________________________________________
+conv_11 (Conv1D)                (None, 482, 2)       40          input_1[0][0]                    
+__________________________________________________________________________________________________
+activation_00 (Activation)      (None, 482, 2)       0           conv_00[0][0]                    
+__________________________________________________________________________________________________
+activation_01 (Activation)      (None, 482, 2)       0           conv_01[0][0]                    
+__________________________________________________________________________________________________
+activation_10 (Activation)      (None, 482, 2)       0           conv_10[0][0]                    
+__________________________________________________________________________________________________
+activation_11 (Activation)      (None, 482, 2)       0           conv_11[0][0]                    
+__________________________________________________________________________________________________
+batch_norm_00 (BatchNormalizati (None, 482, 2)       8           activation_00[0][0]              
+__________________________________________________________________________________________________
+batch_norm_01 (BatchNormalizati (None, 482, 2)       8           activation_01[0][0]              
+__________________________________________________________________________________________________
+batch_norm_10 (BatchNormalizati (None, 482, 2)       8           activation_10[0][0]              
+__________________________________________________________________________________________________
+batch_norm_11 (BatchNormalizati (None, 482, 2)       8           activation_11[0][0]              
+__________________________________________________________________________________________________
+dropout_00 (Dropout)            (None, 482, 2)       0           batch_norm_00[0][0]              
+__________________________________________________________________________________________________
+dropout_01 (Dropout)            (None, 482, 2)       0           batch_norm_01[0][0]              
+__________________________________________________________________________________________________
+dropout_10 (Dropout)            (None, 482, 2)       0           batch_norm_10[0][0]              
+__________________________________________________________________________________________________
+dropout_11 (Dropout)            (None, 482, 2)       0           batch_norm_11[0][0]              
+__________________________________________________________________________________________________
+pooling_00 (MaxPooling1D)       (None, 241, 2)       0           dropout_00[0][0]                 
+__________________________________________________________________________________________________
+pooling_01 (MaxPooling1D)       (None, 241, 2)       0           dropout_01[0][0]                 
+__________________________________________________________________________________________________
+pooling_10 (MaxPooling1D)       (None, 241, 2)       0           dropout_10[0][0]                 
+__________________________________________________________________________________________________
+pooling_11 (MaxPooling1D)       (None, 241, 2)       0           dropout_11[0][0]                 
+__________________________________________________________________________________________________
+flatten_00 (Flatten)            (None, 482)          0           pooling_00[0][0]                 
+__________________________________________________________________________________________________
+flatten_01 (Flatten)            (None, 482)          0           pooling_01[0][0]                 
+__________________________________________________________________________________________________
+flatten_10 (Flatten)            (None, 482)          0           pooling_10[0][0]                 
+__________________________________________________________________________________________________
+flatten_11 (Flatten)            (None, 482)          0           pooling_11[0][0]                 
+__________________________________________________________________________________________________
+concatenate (Concatenate)       (None, 1928)         0           flatten_00[0][0]                 
+                                                                 flatten_01[0][0]                 
+                                                                 flatten_10[0][0]                 
+                                                                 flatten_11[0][0]                 
+__________________________________________________________________________________________________
+dense (Dense)                   (None, 1)            1928        concatenate[0][0]                
+__________________________________________________________________________________________________
+activation (Activation)         (None, 1)            0           dense[0][0]                      
+==================================================================================================
+Total params: 2,120
+Trainable params: 2,104
+Non-trainable params: 16
+__________________________________________________________________________________________________
+> train model [~]
+Epoch 00011: early stopping
+   1/1186 [..............................] - ETA: 23s - loss: 0.9136 - binary_accuracy: 0.4688  35/1186 [..............................] - ETA: 1s - loss: 0.7713 - binary_accuracy: 0.5214   69/1186 [>.............................] - ETA: 1s - loss: 0.8195 - binary_accuracy: 0.5018 103/1186 [=>............................] - ETA: 1s - loss: 0.8090 - binary_accuracy: 0.4958 137/1186 [==>...........................] - ETA: 1s - loss: 0.7809 - binary_accuracy: 0.4909 171/1186 [===>..........................] - ETA: 1s - loss: 0.7630 - binary_accuracy: 0.4974 205/1186 [====>.........................] - ETA: 1s - loss: 0.7516 - binary_accuracy: 0.4950 239/1186 [=====>........................] - ETA: 1s - loss: 0.7436 - binary_accuracy: 0.4937 273/1186 [=====>........................] - ETA: 1s - loss: 0.7373 - binary_accuracy: 0.4938 307/1186 [======>.......................] - ETA: 1s - loss: 0.7328 - binary_accuracy: 0.4944 341/1186 [=======>......................] - ETA: 1s - loss: 0.7290 - binary_accuracy: 0.4932 375/1186 [========>.....................] - ETA: 1s - loss: 0.7253 - binary_accuracy: 0.4954 409/1186 [=========>....................] - ETA: 1s - loss: 0.7227 - binary_accuracy: 0.4948 443/1186 [==========>...................] - ETA: 1s - loss: 0.7206 - binary_accuracy: 0.4951 477/1186 [===========>..................] - ETA: 1s - loss: 0.7192 - binary_accuracy: 0.4950 511/1186 [===========>..................] - ETA: 1s - loss: 0.7181 - binary_accuracy: 0.4943 545/1186 [============>.................] - ETA: 0s - loss: 0.7170 - binary_accuracy: 0.4939 579/1186 [=============>................] - ETA: 0s - loss: 0.7158 - binary_accuracy: 0.4934 613/1186 [==============>...............] - ETA: 0s - loss: 0.7148 - binary_accuracy: 0.4932 647/1186 [===============>..............] - ETA: 0s - loss: 0.7140 - binary_accuracy: 0.4931 681/1186 [================>.............] - ETA: 0s - loss: 0.7131 - binary_accuracy: 0.4928 715/1186 [=================>............] - ETA: 0s - loss: 0.7123 - binary_accuracy: 0.4924 749/1186 [=================>............] - ETA: 0s - loss: 0.7115 - binary_accuracy: 0.4923 783/1186 [==================>...........] - ETA: 0s - loss: 0.7107 - binary_accuracy: 0.4928 817/1186 [===================>..........] - ETA: 0s - loss: 0.7101 - binary_accuracy: 0.4922 851/1186 [====================>.........] - ETA: 0s - loss: 0.7101 - binary_accuracy: 0.4912 885/1186 [=====================>........] - ETA: 0s - loss: 0.7095 - binary_accuracy: 0.4916 919/1186 [======================>.......] - ETA: 0s - loss: 0.7088 - binary_accuracy: 0.4916 953/1186 [=======================>......] - ETA: 0s - loss: 0.7082 - binary_accuracy: 0.4918 987/1186 [=======================>......] - ETA: 0s - loss: 0.7075 - binary_accuracy: 0.49261021/1186 [========================>.....] - ETA: 0s - loss: 0.7069 - binary_accuracy: 0.49311055/1186 [=========================>....] - ETA: 0s - loss: 0.7064 - binary_accuracy: 0.49281089/1186 [==========================>...] - ETA: 0s - loss: 0.7059 - binary_accuracy: 0.49291123/1186 [===========================>..] - ETA: 0s - loss: 0.7054 - binary_accuracy: 0.49321157/1186 [============================>.] - ETA: 0s - loss: 0.7050 - binary_accuracy: 0.49311186/1186 [==============================] - 2s 1ms/step - loss: 0.7047 - binary_accuracy: 0.4929
+> Completed training..
+> Accuracy on validation data: 0.4928942322731018 - Loss on validation data: 0.7046696543693542 || 
+[LOG][CROSS_VALIDATE]: saving model: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/motion/chandra_kbsf_K2_0-1_without_2_model.h5
+/home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/motion/chandra_kbsf_K2_0-1_without_2_model.h5
+[LOG][CROSS_VALIDATE]: Got OSError while saving
+> trained model [x]
+> run time: 201.5806227326393
+LOG:MAIN: writing to csv model_index;[0, 1];2
+LOG:MAIN:INFO: All done.

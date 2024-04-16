@@ -1,0 +1,15 @@
+2022-10-31 01:29:07.855983: W tensorflow/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libcudart.so.11.0'; dlerror: libcudart.so.11.0: cannot open shared object file: No such file or directory
+2022-10-31 01:29:07.856747: I tensorflow/stream_executor/cuda/cudart_stub.cc:29] Ignore above cudart dlerror if you do not have a GPU set up on your machine.
+/home/y0088163/anaconda3/envs/python3/lib/python3.6/site-packages/keras/optimizer_v2/optimizer_v2.py:356: UserWarning: The `lr` argument is deprecated, use `learning_rate` instead.
+  "The `lr` argument is deprecated, use `learning_rate` instead.")
+Traceback (most recent call last):
+  File "/work/y0088163/Project/redundant-system-car-work/src/bin/loo.py", line 31, in <module>
+    spec1.loader.exec_module(model_dir1)
+  File "<frozen importlib._bootstrap_external>", line 674, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 781, in get_code
+  File "<frozen importlib._bootstrap_external>", line 741, in source_to_code
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/work/y0088163/Project/redundant-system-car-work/src/model/model_sbsf.py", line 43
+    name=f"conv_{i}{j}")(conv_layer)
+       ^
+SyntaxError: invalid syntax

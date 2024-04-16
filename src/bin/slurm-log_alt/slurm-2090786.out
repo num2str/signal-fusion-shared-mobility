@@ -1,0 +1,577 @@
+cat: cheatsheet: No such file or directory
+
+
+LOG:Timestamp: DATE:  2023-03-07   TIME:  09:29:07 
+
+
+2023-03-07 09:29:08.661198: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-07 09:29:12.647620: I tensorflow/compiler/jit/xla_cpu_device.cc:41] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-03-07 09:29:12.648682: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcuda.so.1
+2023-03-07 09:29:12.731914: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:05:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-07 09:29:12.733072: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 1 with properties: 
+pciBusID: 0000:06:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-07 09:29:12.734194: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 2 with properties: 
+pciBusID: 0000:84:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-07 09:29:12.735292: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 3 with properties: 
+pciBusID: 0000:85:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-07 09:29:12.735313: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-07 09:29:12.737754: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-07 09:29:12.737794: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.10
+2023-03-07 09:29:12.739822: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2023-03-07 09:29:12.740408: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2023-03-07 09:29:12.742479: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2023-03-07 09:29:12.743595: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.10
+2023-03-07 09:29:12.747736: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-07 09:29:12.756430: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0, 1, 2, 3
+2023-03-07 09:29:12.756737: I tensorflow/core/platform/cpu_feature_guard.cc:142] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  SSE4.1 SSE4.2 AVX AVX2 FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2023-03-07 09:29:12.757229: I tensorflow/compiler/jit/xla_gpu_device.cc:99] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-03-07 09:29:13.294647: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:05:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-07 09:29:13.295778: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 1 with properties: 
+pciBusID: 0000:06:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-07 09:29:13.296880: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 2 with properties: 
+pciBusID: 0000:84:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-07 09:29:13.297985: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 3 with properties: 
+pciBusID: 0000:85:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-07 09:29:13.298017: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-07 09:29:13.298045: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-07 09:29:13.298062: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.10
+2023-03-07 09:29:13.298078: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2023-03-07 09:29:13.298094: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2023-03-07 09:29:13.298112: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2023-03-07 09:29:13.298130: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.10
+2023-03-07 09:29:13.298146: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-07 09:29:13.306640: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0, 1, 2, 3
+2023-03-07 09:29:13.306677: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-07 09:29:15.106662: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1261] Device interconnect StreamExecutor with strength 1 edge matrix:
+2023-03-07 09:29:15.106710: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1267]      0 1 2 3 
+2023-03-07 09:29:15.106726: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 0:   N Y Y Y 
+2023-03-07 09:29:15.106732: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 1:   Y N Y Y 
+2023-03-07 09:29:15.106736: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 2:   Y Y N Y 
+2023-03-07 09:29:15.106740: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 3:   Y Y Y N 
+2023-03-07 09:29:15.113539: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 14957 MB memory) -> physical GPU (device: 0, name: Tesla P100-SXM2-16GB, pci bus id: 0000:05:00.0, compute capability: 6.0)
+2023-03-07 09:29:15.115994: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:1 with 14957 MB memory) -> physical GPU (device: 1, name: Tesla P100-SXM2-16GB, pci bus id: 0000:06:00.0, compute capability: 6.0)
+2023-03-07 09:29:15.118371: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:2 with 14957 MB memory) -> physical GPU (device: 2, name: Tesla P100-SXM2-16GB, pci bus id: 0000:84:00.0, compute capability: 6.0)
+2023-03-07 09:29:15.120746: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:3 with 14957 MB memory) -> physical GPU (device: 3, name: Tesla P100-SXM2-16GB, pci bus id: 0000:85:00.0, compute capability: 6.0)
+2023-03-07 09:29:15.761020: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:116] None of the MLIR optimization passes are enabled (registered 2)
+2023-03-07 09:29:15.761499: I tensorflow/core/platform/profile_utils/cpu_utils.cc:112] CPU Frequency: 2400205000 Hz
+2023-03-07 09:29:15.851997: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-07 09:29:16.046698: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-07 09:29:16.855484: W tensorflow/stream_executor/gpu/asm_compiler.cc:63] Running ptxas --version returned 256
+2023-03-07 09:29:16.938005: W tensorflow/stream_executor/gpu/redzone_allocator.cc:314] Internal: ptxas exited with non-zero error code 256, output: 
+Relying on driver to perform ptx compilation. 
+Modify $PATH to customize ptxas location.
+This message will be only logged once.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+LOG:INFO Starting script
+LOG:MAIN:INFO Executing main(), combine is False
+LOG:MAIN:INFO Choose Model chandra_basic
+LOG:MAIN:INFO Choose channels [0] of length 1
+LOG:MAIN:INFO Run chandra_basicIR[0]00040
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(72728, 501, 1)
+> Data for 0004 loaded.
+> Number of signals used: 72728
+> Number of segments: 501
+> Model chandra_basic loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.92 - Loss: 0.40661
+TP: 33934 - FP: 3634 - TN: 32730 - FN: 2430
+Sensitivity: 93.32
+PPV: 90.33
+Overall score (F1): 91.8
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_IR_chandra_basic_0_results
+---------------------
+
+
+> run time: 9.80886504240334
+LOG:MAIN:INFO Run chandra_basicIR[0]00051
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(76536, 501, 1)
+> Data for 0005 loaded.
+> Number of signals used: 76536
+> Number of segments: 501
+> Model chandra_basic loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.68 - Loss: 0.68304
+TP: 32556 - FP: 18929 - TN: 19339 - FN: 5712
+Sensitivity: 85.07
+PPV: 63.23
+Overall score (F1): 72.54
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_IR_chandra_basic_0_results
+---------------------
+
+
+> run time: 4.605646239593625
+LOG:MAIN:INFO Run chandra_basicIR[0]00062
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(74118, 501, 1)
+> Data for 0006 loaded.
+> Number of signals used: 74118
+> Number of segments: 501
+> Model chandra_basic loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.55 - Loss: 0.74267
+TP: 20790 - FP: 16890 - TN: 20169 - FN: 16269
+Sensitivity: 56.1
+PPV: 55.18
+Overall score (F1): 55.64
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_IR_chandra_basic_0_results
+---------------------
+
+
+> run time: 5.295694202184677
+LOG:MAIN:INFO Run chandra_basicIR[0]00123
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(59018, 501, 1)
+> Data for 0012 loaded.
+> Number of signals used: 59018
+> Number of segments: 501
+> Model chandra_basic loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.54 - Loss: 0.70667
+TP: 15008 - FP: 12378 - TN: 17131 - FN: 14501
+Sensitivity: 50.86
+PPV: 54.8
+Overall score (F1): 52.76
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_IR_chandra_basic_0_results
+---------------------
+
+
+> run time: 4.381808519363403
+LOG:MAIN:INFO Run chandra_basicIR[0]00134
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(60822, 501, 1)
+> Data for 0013 loaded.
+> Number of signals used: 60822
+> Number of segments: 501
+> Model chandra_basic loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.35 - Loss: 0.82826
+TP: 10932 - FP: 20277 - TN: 10134 - FN: 19479
+Sensitivity: 35.95
+PPV: 35.03
+Overall score (F1): 35.48
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_IR_chandra_basic_0_results
+---------------------
+
+
+> run time: 4.48865975253284
+LOG:MAIN:INFO Run chandra_basicIR[0]00145
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(58876, 501, 1)
+> Data for 0014 loaded.
+> Number of signals used: 58876
+> Number of segments: 501
+> Model chandra_basic loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.35 - Loss: 0.82106
+TP: 7944 - FP: 16718 - TN: 12720 - FN: 21494
+Sensitivity: 26.99
+PPV: 32.21
+Overall score (F1): 29.37
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_IR_chandra_basic_0_results
+---------------------
+
+
+> run time: 4.211787078529596
+LOG:MAIN:INFO Choose Model chandra_sbsf
+LOG:MAIN:INFO Choose channels [0] of length 1
+LOG:MAIN:INFO Run chandra_sbsfIR[0]00040
+
+#----- TESTING CHANDRA_SBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0004 loaded.
+> Number of signals used: 72728
+> Number of segments: 501
+> Model chandra_sbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.98 - Loss: 0.06532
+TP: 35994 - FP: 782 - TN: 35582 - FN: 370
+Sensitivity: 98.98
+PPV: 97.87
+Overall score (F1): 98.42
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_IR_chandra_sbsf_0_results
+---------------------
+
+
+> run time: 4.144204061478376
+LOG:MAIN:INFO Run chandra_sbsfIR[0]00051
+
+#----- TESTING CHANDRA_SBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0005 loaded.
+> Number of signals used: 76536
+> Number of segments: 501
+> Model chandra_sbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.59 - Loss: 1.11491
+TP: 23255 - FP: 16562 - TN: 21706 - FN: 15013
+Sensitivity: 60.77
+PPV: 58.4
+Overall score (F1): 59.56
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_IR_chandra_sbsf_0_results
+---------------------
+
+
+> run time: 4.361483795568347
+LOG:MAIN:INFO Run chandra_sbsfIR[0]00062
+
+#----- TESTING CHANDRA_SBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0006 loaded.
+> Number of signals used: 74118
+> Number of segments: 501
+> Model chandra_sbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.63 - Loss: 0.66909
+TP: 25030 - FP: 15275 - TN: 21784 - FN: 12029
+Sensitivity: 67.54
+PPV: 62.1
+Overall score (F1): 64.71
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_IR_chandra_sbsf_0_results
+---------------------
+
+
+> run time: 4.393562089651823
+LOG:MAIN:INFO Run chandra_sbsfIR[0]00123
+
+#----- TESTING CHANDRA_SBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0012 loaded.
+> Number of signals used: 59018
+> Number of segments: 501
+> Model chandra_sbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.44 - Loss: 0.80446
+TP: 8895 - FP: 12222 - TN: 17287 - FN: 20614
+Sensitivity: 30.14
+PPV: 42.12
+Overall score (F1): 35.14
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_IR_chandra_sbsf_0_results
+---------------------
+
+
+> run time: 3.2590608838945627
+LOG:MAIN:INFO Run chandra_sbsfIR[0]00134
+
+#----- TESTING CHANDRA_SBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0013 loaded.
+> Number of signals used: 60822
+> Number of segments: 501
+> Model chandra_sbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.5 - Loss: 0.74913
+TP: 16697 - FP: 16998 - TN: 13413 - FN: 13714
+Sensitivity: 54.9
+PPV: 49.55
+Overall score (F1): 52.09
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_IR_chandra_sbsf_0_results
+---------------------
+
+
+> run time: 3.5298071186989546
+LOG:MAIN:INFO Run chandra_sbsfIR[0]00145
+
+#----- TESTING CHANDRA_SBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0014 loaded.
+> Number of signals used: 58876
+> Number of segments: 501
+> Model chandra_sbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.44 - Loss: 0.80343
+TP: 12763 - FP: 16275 - TN: 13163 - FN: 16675
+Sensitivity: 43.36
+PPV: 43.95
+Overall score (F1): 43.65
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_IR_chandra_sbsf_0_results
+---------------------
+
+
+> run time: 3.392905533313751
+LOG:MAIN:INFO Choose Model chandra_kbsf
+LOG:MAIN:INFO Choose channels [0] of length 1
+LOG:MAIN:INFO Run chandra_kbsfIR[0]00040
+
+#----- TESTING CHANDRA_KBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0004 loaded.
+> Number of signals used: 72728
+> Number of segments: 501
+> Model chandra_kbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.98 - Loss: 0.07854
+TP: 35936 - FP: 948 - TN: 35416 - FN: 428
+Sensitivity: 98.82
+PPV: 97.43
+Overall score (F1): 98.12
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_IR_chandra_kbsf_0_results
+---------------------
+
+
+> run time: 4.324524624273181
+LOG:MAIN:INFO Run chandra_kbsfIR[0]00051
+
+#----- TESTING CHANDRA_KBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0005 loaded.
+> Number of signals used: 76536
+> Number of segments: 501
+> Model chandra_kbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.58 - Loss: 0.94539
+TP: 20933 - FP: 14527 - TN: 23741 - FN: 17335
+Sensitivity: 54.7
+PPV: 59.03
+Overall score (F1): 56.78
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_IR_chandra_kbsf_0_results
+---------------------
+
+
+> run time: 4.4219561237841845
+LOG:MAIN:INFO Run chandra_kbsfIR[0]00062
+
+#----- TESTING CHANDRA_KBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0006 loaded.
+> Number of signals used: 74118
+> Number of segments: 501
+> Model chandra_kbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.54 - Loss: 0.82993
+TP: 20958 - FP: 18176 - TN: 18883 - FN: 16101
+Sensitivity: 56.55
+PPV: 53.55
+Overall score (F1): 55.01
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_IR_chandra_kbsf_0_results
+---------------------
+
+
+> run time: 4.2418326660990715
+LOG:MAIN:INFO Run chandra_kbsfIR[0]00123
+
+#----- TESTING CHANDRA_KBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0012 loaded.
+> Number of signals used: 59018
+> Number of segments: 501
+> Model chandra_kbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.67 - Loss: 0.6279
+TP: 25589 - FP: 15621 - TN: 13888 - FN: 3920
+Sensitivity: 86.72
+PPV: 62.09
+Overall score (F1): 72.37
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_IR_chandra_kbsf_0_results
+---------------------
+
+
+> run time: 3.3159764669835567
+LOG:MAIN:INFO Run chandra_kbsfIR[0]00134
+
+#----- TESTING CHANDRA_KBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0013 loaded.
+> Number of signals used: 60822
+> Number of segments: 501
+> Model chandra_kbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.51 - Loss: 0.71288
+TP: 14488 - FP: 13830 - TN: 16581 - FN: 15923
+Sensitivity: 47.64
+PPV: 51.16
+Overall score (F1): 49.34
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_IR_chandra_kbsf_0_results
+---------------------
+
+
+> run time: 3.528475536033511
+LOG:MAIN:INFO Run chandra_kbsfIR[0]00145
+
+#----- TESTING CHANDRA_KBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0014 loaded.
+> Number of signals used: 58876
+> Number of segments: 501
+> Model chandra_kbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.47 - Loss: 0.77371
+TP: 13039 - FP: 14535 - TN: 14903 - FN: 16399
+Sensitivity: 44.29
+PPV: 47.29
+Overall score (F1): 45.74
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_IR_chandra_kbsf_0_results
+---------------------
+
+
+> run time: 3.500859687104821
+LOG:INFO ALL DONE
+
+
+LOG:Timestamp: DATE:  2023-03-07   TIME:  09:30:33 
+
+

@@ -1,0 +1,31 @@
+cat: cheatsheet: No such file or directory
+
+
+LOG:Timestamp: DATE:  2023-03-08   TIME:  10:22:25 
+
+
+2023-03-08 10:22:26.544235: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+LOG:GET_LAST_TRAINING: Exception occourd: 'excluded'
+LOG:MAIN: Last model number: None
+LOG:MAIN: Last channels: None
+LOG:MAIN: Last excluded: None
+LOG:MAIN: First training. Resetting all starting points.
+============================================================
+LOG:MAIN: STARTING TRAININGS with 0;0;0
+============================================================
+LOG:MAIN: saving config.py to train folder for backup
+Traceback (most recent call last):
+  File "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/bin/loo.py", line 270, in <module>
+    main()
+  File "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/bin/loo.py", line 240, in main
+    shutil.copy("config.py", f"{config.TRAINED_MODEL_PATH}/train_config_save.py")
+  File "/home/y0088166/miniconda3/envs/tf-gpu/lib/python3.9/shutil.py", line 427, in copy
+    copyfile(src, dst, follow_symlinks=follow_symlinks)
+  File "/home/y0088166/miniconda3/envs/tf-gpu/lib/python3.9/shutil.py", line 266, in copyfile
+    with open(dst, 'wb') as fdst:
+FileNotFoundError: [Errno 2] No such file or directory: 'out/train/train_config_save.py'
+
+
+LOG:Timestamp: DATE:  2023-03-08   TIME:  10:22:29 
+
+

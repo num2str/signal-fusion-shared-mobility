@@ -1,0 +1,20 @@
+#!/bin/bash -l
+
+#SBATCH --partition=gpu02_queue
+#SBATCH --nodes=1
+#SBATCH --time=70:00:00
+#SBATCH --job-name=train_gpu
+#SBATCH --ntasks-per-node=10
+#SBATCH --gres=gpu:4
+
+
+conda activate tf-gpu
+working_dir="/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/bin"
+cd $working_dir
+
+
+python "/home/y0088166/get_timestamp.py"
+
+python "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/bin/loo.py"
+
+python "/home/y0088166/get_timestamp.py"

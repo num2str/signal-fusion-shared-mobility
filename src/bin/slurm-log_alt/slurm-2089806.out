@@ -1,0 +1,1315 @@
+cat: cheatsheet: No such file or directory
+
+
+LOG:Timestamp: DATE:  2023-03-06   TIME:  15:00:31 
+
+
+2023-03-06 15:00:32.605917: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-06 15:00:36.632500: I tensorflow/compiler/jit/xla_cpu_device.cc:41] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-03-06 15:00:36.633641: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcuda.so.1
+2023-03-06 15:00:36.717388: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:05:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-06 15:00:36.718532: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 1 with properties: 
+pciBusID: 0000:06:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-06 15:00:36.719639: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 2 with properties: 
+pciBusID: 0000:84:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-06 15:00:36.720739: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 3 with properties: 
+pciBusID: 0000:85:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-06 15:00:36.720760: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-06 15:00:36.723117: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-06 15:00:36.723157: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.10
+2023-03-06 15:00:36.725129: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2023-03-06 15:00:36.725652: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2023-03-06 15:00:36.727598: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2023-03-06 15:00:36.728696: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.10
+2023-03-06 15:00:36.732760: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-06 15:00:36.741487: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0, 1, 2, 3
+2023-03-06 15:00:36.741792: I tensorflow/core/platform/cpu_feature_guard.cc:142] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  SSE4.1 SSE4.2 AVX AVX2 FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2023-03-06 15:00:36.742283: I tensorflow/compiler/jit/xla_gpu_device.cc:99] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-03-06 15:00:37.201085: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:05:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-06 15:00:37.202242: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 1 with properties: 
+pciBusID: 0000:06:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-06 15:00:37.203335: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 2 with properties: 
+pciBusID: 0000:84:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-06 15:00:37.204435: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 3 with properties: 
+pciBusID: 0000:85:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-03-06 15:00:37.204467: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-06 15:00:37.204494: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-06 15:00:37.204511: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.10
+2023-03-06 15:00:37.204527: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2023-03-06 15:00:37.204543: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2023-03-06 15:00:37.204559: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2023-03-06 15:00:37.204574: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.10
+2023-03-06 15:00:37.204590: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-06 15:00:37.213010: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0, 1, 2, 3
+2023-03-06 15:00:37.213043: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-03-06 15:00:38.869456: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1261] Device interconnect StreamExecutor with strength 1 edge matrix:
+2023-03-06 15:00:38.869503: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1267]      0 1 2 3 
+2023-03-06 15:00:38.869520: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 0:   N Y Y Y 
+2023-03-06 15:00:38.869525: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 1:   Y N Y Y 
+2023-03-06 15:00:38.869530: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 2:   Y Y N Y 
+2023-03-06 15:00:38.869535: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 3:   Y Y Y N 
+2023-03-06 15:00:38.876358: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 14957 MB memory) -> physical GPU (device: 0, name: Tesla P100-SXM2-16GB, pci bus id: 0000:05:00.0, compute capability: 6.0)
+2023-03-06 15:00:38.878775: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:1 with 14957 MB memory) -> physical GPU (device: 1, name: Tesla P100-SXM2-16GB, pci bus id: 0000:06:00.0, compute capability: 6.0)
+2023-03-06 15:00:38.881115: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:2 with 14957 MB memory) -> physical GPU (device: 2, name: Tesla P100-SXM2-16GB, pci bus id: 0000:84:00.0, compute capability: 6.0)
+2023-03-06 15:00:38.883448: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:3 with 14957 MB memory) -> physical GPU (device: 3, name: Tesla P100-SXM2-16GB, pci bus id: 0000:85:00.0, compute capability: 6.0)
+2023-03-06 15:00:39.479817: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:116] None of the MLIR optimization passes are enabled (registered 2)
+2023-03-06 15:00:39.480285: I tensorflow/core/platform/profile_utils/cpu_utils.cc:112] CPU Frequency: 2400205000 Hz
+2023-03-06 15:00:39.571006: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-03-06 15:00:39.763302: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-03-06 15:00:40.554203: W tensorflow/stream_executor/gpu/asm_compiler.cc:63] Running ptxas --version returned 256
+2023-03-06 15:00:40.640278: W tensorflow/stream_executor/gpu/redzone_allocator.cc:314] Internal: ptxas exited with non-zero error code 256, output: 
+Relying on driver to perform ptx compilation. 
+Modify $PATH to customize ptxas location.
+This message will be only logged once.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+LOG:INFO Starting script
+LOG:MAIN:INFO Executing main(), combine is False
+LOG:MAIN:INFO Choose Model chandra_basic
+LOG:MAIN:INFO Choose channels [0] of length 1
+LOG:MAIN:INFO Run chandra_basicVP[0]00000
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(79326, 501, 1)
+> Data for 0000 loaded.
+> Number of signals used: 79326
+> Number of segments: 501
+> Model chandra_basic loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.56 - Loss: 0.82514
+TP: 22036 - FP: 17318 - TN: 22345 - FN: 17627
+Sensitivity: 55.56
+PPV: 55.99
+Overall score: 55.78
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_basic_0_results
+---------------------
+
+
+> run time: 9.985006600618362
+LOG:MAIN:INFO Run chandra_basicVP[0]00011
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(75290, 501, 1)
+> Data for 0001 loaded.
+> Number of signals used: 75290
+> Number of segments: 501
+> Model chandra_basic loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.55 - Loss: 0.76664
+TP: 21975 - FP: 17971 - TN: 19674 - FN: 15670
+Sensitivity: 58.37
+PPV: 55.01
+Overall score: 56.69
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_basic_0_results
+---------------------
+
+
+> run time: 5.21255112066865
+LOG:MAIN:INFO Run chandra_basicVP[0]00022
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(76652, 501, 1)
+> Data for 0002 loaded.
+> Number of signals used: 76652
+> Number of segments: 501
+> Model chandra_basic loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.51 - Loss: 0.7209
+TP: 20411 - FP: 19301 - TN: 19025 - FN: 17915
+Sensitivity: 53.26
+PPV: 51.4
+Overall score: 52.33
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_basic_0_results
+---------------------
+
+
+> run time: 5.395649624988437
+LOG:MAIN:INFO Run chandra_basicVP[0]00033
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(60428, 501, 1)
+> Data for 0003 loaded.
+> Number of signals used: 60428
+> Number of segments: 501
+> Model chandra_basic loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.49 - Loss: 0.76856
+TP: 13767 - FP: 14587 - TN: 15627 - FN: 16447
+Sensitivity: 45.56
+PPV: 48.55
+Overall score: 47.06
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_basic_0_results
+---------------------
+
+
+> run time: 3.7151595912873745
+LOG:MAIN:INFO Run chandra_basicVP[0]00044
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(72728, 501, 1)
+> Data for 0004 loaded.
+> Number of signals used: 72728
+> Number of segments: 501
+> Model chandra_basic loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.33 - Loss: 0.77788
+TP: 8259 - FP: 20809 - TN: 15555 - FN: 28105
+Sensitivity: 22.71
+PPV: 28.41
+Overall score: 25.56
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_basic_0_results
+---------------------
+
+
+> run time: 5.3804144356399775
+LOG:MAIN:INFO Run chandra_basicVP[0]00055
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(76536, 501, 1)
+> Data for 0005 loaded.
+> Number of signals used: 76536
+> Number of segments: 501
+> Model chandra_basic loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.21 - Loss: 0.87202
+TP: 1077 - FP: 22931 - TN: 15337 - FN: 37191
+Sensitivity: 2.81
+PPV: 4.49
+Overall score: 3.65
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_basic_0_results
+---------------------
+
+
+> run time: 4.79968555085361
+LOG:MAIN:INFO Run chandra_basicVP[0]00066
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(74118, 501, 1)
+> Data for 0006 loaded.
+> Number of signals used: 74118
+> Number of segments: 501
+> Model chandra_basic loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.58 - Loss: 0.66492
+TP: 21410 - FP: 15317 - TN: 21742 - FN: 15649
+Sensitivity: 57.77
+PPV: 58.29
+Overall score: 58.03
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_basic_0_results
+---------------------
+
+
+> run time: 5.401116324588656
+LOG:MAIN:INFO Run chandra_basicVP[0]00077
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(78230, 501, 1)
+> Data for 0007 loaded.
+> Number of signals used: 78230
+> Number of segments: 501
+> Model chandra_basic loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.5 - Loss: 1.04357
+TP: 19543 - FP: 19339 - TN: 19776 - FN: 19572
+Sensitivity: 49.96
+PPV: 50.26
+Overall score: 50.11
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_basic_0_results
+---------------------
+
+
+> run time: 5.867596631869674
+LOG:MAIN:INFO Run chandra_basicVP[0]00088
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(74476, 501, 1)
+> Data for 0008 loaded.
+> Number of signals used: 74476
+> Number of segments: 501
+> Model chandra_basic loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.5 - Loss: 0.84788
+TP: 18088 - FP: 18426 - TN: 18812 - FN: 19150
+Sensitivity: 48.57
+PPV: 49.54
+Overall score: 49.06
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_basic_0_results
+---------------------
+
+
+> run time: 4.754191134124994
+LOG:MAIN:INFO Run chandra_basicVP[0]00099
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(60156, 501, 1)
+> Data for 0009 loaded.
+> Number of signals used: 60156
+> Number of segments: 501
+> Model chandra_basic loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.5 - Loss: 1.11566
+TP: 14310 - FP: 14466 - TN: 15612 - FN: 15768
+Sensitivity: 47.58
+PPV: 49.73
+Overall score: 48.66
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_basic_0_results
+---------------------
+
+
+> run time: 4.5844396110624075
+LOG:MAIN:INFO Run chandra_basicVP[0]001010
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(60228, 501, 1)
+> Data for 0010 loaded.
+> Number of signals used: 60228
+> Number of segments: 501
+> Model chandra_basic loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.5 - Loss: 0.75952
+TP: 15781 - FP: 15513 - TN: 14601 - FN: 14333
+Sensitivity: 52.4
+PPV: 50.43
+Overall score: 51.42
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_basic_0_results
+---------------------
+
+
+> run time: 4.621871406212449
+LOG:MAIN:INFO Run chandra_basicVP[0]001111
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(56952, 501, 1)
+> Data for 0011 loaded.
+> Number of signals used: 56952
+> Number of segments: 501
+> Model chandra_basic loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.5 - Loss: 0.82585
+TP: 14547 - FP: 14405 - TN: 14071 - FN: 13929
+Sensitivity: 51.09
+PPV: 50.25
+Overall score: 50.67
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_basic_0_results
+---------------------
+
+
+> run time: 3.635991221293807
+LOG:MAIN:INFO Run chandra_basicVP[0]001212
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(59018, 501, 1)
+> Data for 0012 loaded.
+> Number of signals used: 59018
+> Number of segments: 501
+> Model chandra_basic loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.47 - Loss: 0.69573
+TP: 14264 - FP: 15886 - TN: 13623 - FN: 15245
+Sensitivity: 48.34
+PPV: 47.31
+Overall score: 47.82
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_basic_0_results
+---------------------
+
+
+> run time: 4.606128444895148
+LOG:MAIN:INFO Run chandra_basicVP[0]001313
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(60822, 501, 1)
+> Data for 0013 loaded.
+> Number of signals used: 60822
+> Number of segments: 501
+> Model chandra_basic loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.58 - Loss: 0.68472
+TP: 19606 - FP: 14759 - TN: 15652 - FN: 10805
+Sensitivity: 64.47
+PPV: 57.05
+Overall score: 60.76
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_basic_0_results
+---------------------
+
+
+> run time: 3.8910506200045347
+LOG:MAIN:INFO Run chandra_basicVP[0]001414
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(58876, 501, 1)
+> Data for 0014 loaded.
+> Number of signals used: 58876
+> Number of segments: 501
+> Model chandra_basic loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.58 - Loss: 0.69425
+TP: 19408 - FP: 14713 - TN: 14725 - FN: 10030
+Sensitivity: 65.93
+PPV: 56.88
+Overall score: 61.4
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_basic_0_results
+---------------------
+
+
+> run time: 3.8275792840868235
+LOG:MAIN:INFO Choose Model chandra_sbsf
+LOG:MAIN:INFO Choose channels [0] of length 1
+LOG:MAIN:INFO Run chandra_sbsfVP[0]00000
+
+#----- TESTING CHANDRA_SBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0000 loaded.
+> Number of signals used: 79326
+> Number of segments: 501
+> Model chandra_sbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.56 - Loss: 0.83268
+TP: 19995 - FP: 15338 - TN: 24325 - FN: 19668
+Sensitivity: 50.41
+PPV: 56.59
+Overall score: 53.5
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_sbsf_0_results
+---------------------
+
+
+> run time: 4.596539417281747
+LOG:MAIN:INFO Run chandra_sbsfVP[0]00011
+
+#----- TESTING CHANDRA_SBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0001 loaded.
+> Number of signals used: 75290
+> Number of segments: 501
+> Model chandra_sbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.48 - Loss: 0.85657
+TP: 16935 - FP: 18694 - TN: 18951 - FN: 20710
+Sensitivity: 44.99
+PPV: 47.53
+Overall score: 46.26
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_sbsf_0_results
+---------------------
+
+
+> run time: 4.3379093408584595
+LOG:MAIN:INFO Run chandra_sbsfVP[0]00022
+
+#----- TESTING CHANDRA_SBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0002 loaded.
+> Number of signals used: 76652
+> Number of segments: 501
+> Model chandra_sbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.6 - Loss: 0.68912
+TP: 25595 - FP: 18190 - TN: 20136 - FN: 12731
+Sensitivity: 66.78
+PPV: 58.46
+Overall score: 62.62
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_sbsf_0_results
+---------------------
+
+
+> run time: 4.425678323954344
+LOG:MAIN:INFO Run chandra_sbsfVP[0]00033
+
+#----- TESTING CHANDRA_SBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0003 loaded.
+> Number of signals used: 60428
+> Number of segments: 501
+> Model chandra_sbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.49 - Loss: 0.81405
+TP: 14913 - FP: 15280 - TN: 14934 - FN: 15301
+Sensitivity: 49.36
+PPV: 49.39
+Overall score: 49.38
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_sbsf_0_results
+---------------------
+
+
+> run time: 3.4994743652641773
+LOG:MAIN:INFO Run chandra_sbsfVP[0]00044
+
+#----- TESTING CHANDRA_SBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0004 loaded.
+> Number of signals used: 72728
+> Number of segments: 501
+> Model chandra_sbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.35 - Loss: 0.75318
+TP: 8616 - FP: 19205 - TN: 17159 - FN: 27748
+Sensitivity: 23.69
+PPV: 30.97
+Overall score: 27.33
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_sbsf_0_results
+---------------------
+
+
+> run time: 4.3570761028677225
+LOG:MAIN:INFO Run chandra_sbsfVP[0]00055
+
+#----- TESTING CHANDRA_SBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0005 loaded.
+> Number of signals used: 76536
+> Number of segments: 501
+> Model chandra_sbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.48 - Loss: 0.7162
+TP: 17832 - FP: 19239 - TN: 19029 - FN: 20436
+Sensitivity: 46.6
+PPV: 48.1
+Overall score: 47.35
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_sbsf_0_results
+---------------------
+
+
+> run time: 4.4832785204052925
+LOG:MAIN:INFO Run chandra_sbsfVP[0]00066
+
+#----- TESTING CHANDRA_SBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0006 loaded.
+> Number of signals used: 74118
+> Number of segments: 501
+> Model chandra_sbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.54 - Loss: 0.67991
+TP: 24590 - FP: 21714 - TN: 15345 - FN: 12469
+Sensitivity: 66.35
+PPV: 53.11
+Overall score: 59.73
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_sbsf_0_results
+---------------------
+
+
+> run time: 4.54801163636148
+LOG:MAIN:INFO Run chandra_sbsfVP[0]00077
+
+#----- TESTING CHANDRA_SBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0007 loaded.
+> Number of signals used: 78230
+> Number of segments: 501
+> Model chandra_sbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.51 - Loss: 1.18195
+TP: 20198 - FP: 19486 - TN: 19629 - FN: 18917
+Sensitivity: 51.64
+PPV: 50.9
+Overall score: 51.27
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_sbsf_0_results
+---------------------
+
+
+> run time: 4.5484718680381775
+LOG:MAIN:INFO Run chandra_sbsfVP[0]00088
+
+#----- TESTING CHANDRA_SBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0008 loaded.
+> Number of signals used: 74476
+> Number of segments: 501
+> Model chandra_sbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.49 - Loss: 0.81622
+TP: 18059 - FP: 18744 - TN: 18494 - FN: 19179
+Sensitivity: 48.5
+PPV: 49.07
+Overall score: 48.78
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_sbsf_0_results
+---------------------
+
+
+> run time: 4.319597650319338
+LOG:MAIN:INFO Run chandra_sbsfVP[0]00099
+
+#----- TESTING CHANDRA_SBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0009 loaded.
+> Number of signals used: 60156
+> Number of segments: 501
+> Model chandra_sbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.49 - Loss: 1.64972
+TP: 14706 - FP: 15184 - TN: 14894 - FN: 15372
+Sensitivity: 48.89
+PPV: 49.2
+Overall score: 49.04
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_sbsf_0_results
+---------------------
+
+
+> run time: 3.514900155365467
+LOG:MAIN:INFO Run chandra_sbsfVP[0]001010
+
+#----- TESTING CHANDRA_SBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0010 loaded.
+> Number of signals used: 60228
+> Number of segments: 501
+> Model chandra_sbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.47 - Loss: 0.72797
+TP: 14067 - FP: 15615 - TN: 14499 - FN: 16047
+Sensitivity: 46.71
+PPV: 47.39
+Overall score: 47.05
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_sbsf_0_results
+---------------------
+
+
+> run time: 3.3476028088480234
+LOG:MAIN:INFO Run chandra_sbsfVP[0]001111
+
+#----- TESTING CHANDRA_SBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0011 loaded.
+> Number of signals used: 56952
+> Number of segments: 501
+> Model chandra_sbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.5 - Loss: 0.86605
+TP: 14659 - FP: 14436 - TN: 14040 - FN: 13817
+Sensitivity: 51.48
+PPV: 50.38
+Overall score: 50.93
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_sbsf_0_results
+---------------------
+
+
+> run time: 3.23048534989357
+LOG:MAIN:INFO Run chandra_sbsfVP[0]001212
+
+#----- TESTING CHANDRA_SBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0012 loaded.
+> Number of signals used: 59018
+> Number of segments: 501
+> Model chandra_sbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.43 - Loss: 0.72469
+TP: 11379 - FP: 15528 - TN: 13981 - FN: 18130
+Sensitivity: 38.56
+PPV: 42.29
+Overall score: 40.42
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_sbsf_0_results
+---------------------
+
+
+> run time: 3.442033613100648
+LOG:MAIN:INFO Run chandra_sbsfVP[0]001313
+
+#----- TESTING CHANDRA_SBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0013 loaded.
+> Number of signals used: 60822
+> Number of segments: 501
+> Model chandra_sbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.42 - Loss: 0.70002
+TP: 10278 - FP: 15219 - TN: 15192 - FN: 20133
+Sensitivity: 33.8
+PPV: 40.31
+Overall score: 37.06
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_sbsf_0_results
+---------------------
+
+
+> run time: 3.637487083673477
+LOG:MAIN:INFO Run chandra_sbsfVP[0]001414
+
+#----- TESTING CHANDRA_SBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0014 loaded.
+> Number of signals used: 58876
+> Number of segments: 501
+> Model chandra_sbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.56 - Loss: 0.69298
+TP: 18308 - FP: 14517 - TN: 14921 - FN: 11130
+Sensitivity: 62.19
+PPV: 55.77
+Overall score: 58.98
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_sbsf_0_results
+---------------------
+
+
+> run time: 3.4462832491844893
+LOG:MAIN:INFO Choose Model chandra_kbsf
+LOG:MAIN:INFO Choose channels [0] of length 1
+LOG:MAIN:INFO Run chandra_kbsfVP[0]00000
+
+#----- TESTING CHANDRA_KBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0000 loaded.
+> Number of signals used: 79326
+> Number of segments: 501
+> Model chandra_kbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.55 - Loss: 0.74041
+TP: 23152 - FP: 19278 - TN: 20385 - FN: 16511
+Sensitivity: 58.37
+PPV: 54.57
+Overall score: 56.47
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_kbsf_0_results
+---------------------
+
+
+> run time: 4.568428553640842
+LOG:MAIN:INFO Run chandra_kbsfVP[0]00011
+
+#----- TESTING CHANDRA_KBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0001 loaded.
+> Number of signals used: 75290
+> Number of segments: 501
+> Model chandra_kbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.48 - Loss: 0.91212
+TP: 17934 - FP: 19553 - TN: 18092 - FN: 19711
+Sensitivity: 47.64
+PPV: 47.84
+Overall score: 47.74
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_kbsf_0_results
+---------------------
+
+
+> run time: 4.360731739550829
+LOG:MAIN:INFO Run chandra_kbsfVP[0]00022
+
+#----- TESTING CHANDRA_KBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0002 loaded.
+> Number of signals used: 76652
+> Number of segments: 501
+> Model chandra_kbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.57 - Loss: 0.70697
+TP: 23477 - FP: 18477 - TN: 19849 - FN: 14849
+Sensitivity: 61.26
+PPV: 55.96
+Overall score: 58.61
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_kbsf_0_results
+---------------------
+
+
+> run time: 4.40294473618269
+LOG:MAIN:INFO Run chandra_kbsfVP[0]00033
+
+#----- TESTING CHANDRA_KBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0003 loaded.
+> Number of signals used: 60428
+> Number of segments: 501
+> Model chandra_kbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.49 - Loss: 0.80181
+TP: 13973 - FP: 14593 - TN: 15621 - FN: 16241
+Sensitivity: 46.25
+PPV: 48.91
+Overall score: 47.58
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_kbsf_0_results
+---------------------
+
+
+> run time: 3.5891808960586786
+LOG:MAIN:INFO Run chandra_kbsfVP[0]00044
+
+#----- TESTING CHANDRA_KBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0004 loaded.
+> Number of signals used: 72728
+> Number of segments: 501
+> Model chandra_kbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.63 - Loss: 0.65907
+TP: 26122 - FP: 16638 - TN: 19726 - FN: 10242
+Sensitivity: 71.83
+PPV: 61.09
+Overall score: 66.46
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_kbsf_0_results
+---------------------
+
+
+> run time: 4.215951446443796
+LOG:MAIN:INFO Run chandra_kbsfVP[0]00055
+
+#----- TESTING CHANDRA_KBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0005 loaded.
+> Number of signals used: 76536
+> Number of segments: 501
+> Model chandra_kbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.57 - Loss: 0.66639
+TP: 24227 - FP: 18662 - TN: 19606 - FN: 14041
+Sensitivity: 63.31
+PPV: 56.49
+Overall score: 59.9
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_kbsf_0_results
+---------------------
+
+
+> run time: 4.328212656080723
+LOG:MAIN:INFO Run chandra_kbsfVP[0]00066
+
+#----- TESTING CHANDRA_KBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0006 loaded.
+> Number of signals used: 74118
+> Number of segments: 501
+> Model chandra_kbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.81 - Loss: 0.61708
+TP: 35310 - FP: 12469 - TN: 24590 - FN: 1749
+Sensitivity: 95.28
+PPV: 73.9
+Overall score: 84.59
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_kbsf_0_results
+---------------------
+
+
+> run time: 4.209246343001723
+LOG:MAIN:INFO Run chandra_kbsfVP[0]00077
+
+#----- TESTING CHANDRA_KBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0007 loaded.
+> Number of signals used: 78230
+> Number of segments: 501
+> Model chandra_kbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.51 - Loss: 0.92889
+TP: 20610 - FP: 20191 - TN: 18924 - FN: 18505
+Sensitivity: 52.69
+PPV: 50.51
+Overall score: 51.6
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_kbsf_0_results
+---------------------
+
+
+> run time: 4.508922783657908
+LOG:MAIN:INFO Run chandra_kbsfVP[0]00088
+
+#----- TESTING CHANDRA_KBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0008 loaded.
+> Number of signals used: 74476
+> Number of segments: 501
+> Model chandra_kbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.51 - Loss: 0.78169
+TP: 20407 - FP: 19357 - TN: 17881 - FN: 16831
+Sensitivity: 54.8
+PPV: 51.32
+Overall score: 53.06
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_kbsf_0_results
+---------------------
+
+
+> run time: 4.352363429963589
+LOG:MAIN:INFO Run chandra_kbsfVP[0]00099
+
+#----- TESTING CHANDRA_KBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0009 loaded.
+> Number of signals used: 60156
+> Number of segments: 501
+> Model chandra_kbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.49 - Loss: 1.13063
+TP: 14734 - FP: 15094 - TN: 14984 - FN: 15344
+Sensitivity: 48.99
+PPV: 49.4
+Overall score: 49.2
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_kbsf_0_results
+---------------------
+
+
+> run time: 3.8410080783069134
+LOG:MAIN:INFO Run chandra_kbsfVP[0]001010
+
+#----- TESTING CHANDRA_KBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0010 loaded.
+> Number of signals used: 60228
+> Number of segments: 501
+> Model chandra_kbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.51 - Loss: 0.74011
+TP: 15209 - FP: 14775 - TN: 15339 - FN: 14905
+Sensitivity: 50.5
+PPV: 50.72
+Overall score: 50.61
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_kbsf_0_results
+---------------------
+
+
+> run time: 3.5093831345438957
+LOG:MAIN:INFO Run chandra_kbsfVP[0]001111
+
+#----- TESTING CHANDRA_KBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0011 loaded.
+> Number of signals used: 56952
+> Number of segments: 501
+> Model chandra_kbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.51 - Loss: 1.0962
+TP: 14963 - FP: 14417 - TN: 14059 - FN: 13513
+Sensitivity: 52.55
+PPV: 50.93
+Overall score: 51.74
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_kbsf_0_results
+---------------------
+
+
+> run time: 3.189083931967616
+LOG:MAIN:INFO Run chandra_kbsfVP[0]001212
+
+#----- TESTING CHANDRA_KBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0012 loaded.
+> Number of signals used: 59018
+> Number of segments: 501
+> Model chandra_kbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.6 - Loss: 0.67209
+TP: 18856 - FP: 13162 - TN: 16347 - FN: 10653
+Sensitivity: 63.9
+PPV: 58.89
+Overall score: 61.4
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_kbsf_0_results
+---------------------
+
+
+> run time: 3.4186544232070446
+LOG:MAIN:INFO Run chandra_kbsfVP[0]001313
+
+#----- TESTING CHANDRA_KBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0013 loaded.
+> Number of signals used: 60822
+> Number of segments: 501
+> Model chandra_kbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.67 - Loss: 0.64312
+TP: 23776 - FP: 13643 - TN: 16768 - FN: 6635
+Sensitivity: 78.18
+PPV: 63.54
+Overall score: 70.86
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_kbsf_0_results
+---------------------
+
+
+> run time: 3.6720590125769377
+LOG:MAIN:INFO Run chandra_kbsfVP[0]001414
+
+#----- TESTING CHANDRA_KBSF MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 1
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare individual k channels.
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: >> extracting ecg
+> Data for 0014 loaded.
+> Number of signals used: 58876
+> Number of segments: 501
+> Model chandra_kbsf loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.47 - Loss: 0.70775
+TP: 15113 - FP: 16977 - TN: 12461 - FN: 14325
+Sensitivity: 51.34
+PPV: 47.1
+Overall score: 49.22
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion_VP_chandra_kbsf_0_results
+---------------------
+
+
+> run time: 3.537586523219943
+LOG:INFO ALL DONE
+
+
+LOG:Timestamp: DATE:  2023-03-06   TIME:  15:03:54 
+
+

@@ -1,0 +1,41 @@
+cat: cheatsheet: No such file or directory
+
+
+LOG:Timestamp: DATE:  2023-03-06   TIME:  16:12:51 
+
+
+2023-03-06 16:12:52.061898: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+LOG:INFO Starting script
+LOG:MAIN:INFO Executing main(), combine is False
+LOG:MAIN:INFO Choose Model chandra_basic
+LOG:MAIN:INFO Choose channels [0, 1] of length 2
+LOG:MAIN:INFO Run chandra_basicVP[0, 1]00000
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(79326, 501, 2)
+> Data for 0000 loaded.
+> Number of signals used: 79326
+> Number of segments: 501
+Traceback (most recent call last):
+  File "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/bin/tester_loo.py", line 348, in <module>
+    main()
+  File "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/bin/tester_loo.py", line 324, in main
+    run(channels, condition)
+  File "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/bin/tester_loo.py", line 218, in run
+    load_model = cnn_functions.load_cnn(
+  File "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/bin/cnn_functions.py", line 57, in load_cnn
+    restored_model = load_model(path_to_model)  # here ERROR ??????
+  File "/home/y0088166/miniconda3/envs/tf-gpu/lib/python3.9/site-packages/tensorflow/python/keras/saving/save.py", line 211, in load_model
+    loader_impl.parse_saved_model(filepath)
+  File "/home/y0088166/miniconda3/envs/tf-gpu/lib/python3.9/site-packages/tensorflow/python/saved_model/loader_impl.py", line 111, in parse_saved_model
+    raise IOError("SavedModel file does not exist at: %s/{%s|%s}" %
+OSError: SavedModel file does not exist at: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/saved_models/all_data_1_channels/chandra_basic_K2_0-1_without_0_model.h5/{saved_model.pbtxt|saved_model.pb}
+
+
+LOG:Timestamp: DATE:  2023-03-06   TIME:  16:12:57 
+
+

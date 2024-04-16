@@ -1,0 +1,3 @@
+cat: cheatsheet: No such file or directory
+/var/tmp/slurmd_spool/job2086517/slurm_script: line 12: cd: /work/y0088166/Project/redundant-system-car-work/src/preprocessing: No such file or directory
+slurmstepd: error: *** JOB 2086517 ON fat004 CANCELLED AT 2023-03-01T11:03:45 ***

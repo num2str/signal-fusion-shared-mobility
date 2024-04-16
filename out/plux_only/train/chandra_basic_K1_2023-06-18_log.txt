@@ -1,0 +1,9 @@
+
+Date: 2023-06-18
+
+Score per fold:
+> Fold 1 - Accuracy: 0.49600744247436523 - Loss: 0.6932058334350586 || 
+
+Average scores: - Accuracy: 0.49600744247436523 - Loss: 0.6932058334350586
+
+run time: 66.08344522863626

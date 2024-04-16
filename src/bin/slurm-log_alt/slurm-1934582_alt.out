@@ -1,0 +1,2442 @@
+2022-11-10 15:20:02.678572: W tensorflow/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libcudart.so.11.0'; dlerror: libcudart.so.11.0: cannot open shared object file: No such file or directory
+2022-11-10 15:20:02.679158: I tensorflow/stream_executor/cuda/cudart_stub.cc:29] Ignore above cudart dlerror if you do not have a GPU set up on your machine.
+2022-11-10 15:20:11.940304: W tensorflow/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libcuda.so.1'; dlerror: libcuda.so.1: cannot open shared object file: No such file or directory
+2022-11-10 15:20:11.940700: W tensorflow/stream_executor/cuda/cuda_driver.cc:269] failed call to cuInit: UNKNOWN ERROR (303)
+2022-11-10 15:20:11.941048: I tensorflow/stream_executor/cuda/cuda_diagnostics.cc:156] kernel driver does not appear to be running on this host (fat002.service): /proc/driver/nvidia/version does not exist
+2022-11-10 15:20:11.941575: I tensorflow/core/platform/cpu_feature_guard.cc:142] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX2 FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2022-11-10 15:20:13.171598: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:185] None of the MLIR Optimization Passes are enabled (registered 2)
+TEST
+/home/y0088163/anaconda3/envs/python3/lib/python3.6/site-packages/keras/optimizer_v2/optimizer_v2.py:356: UserWarning: The `lr` argument is deprecated, use `learning_rate` instead.
+  "The `lr` argument is deprecated, use `learning_rate` instead.")
+LOG:INFO Starting script
+LOG:MAIN:INFO Executing main(), combine is True
+LOG:MAIN:INFO Chose channels [0, 1, 2] of length 3
+LOG:MAIN:INFO Run COMBINED_MODELS city[0, 1, 2]00010
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(100010, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 0001 loaded.
+> Number of signals used: 100010
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+> Model chandra_basic loaded.
+> Model chandra_sbsf loaded.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 49912 - FP: 49877 - TN: 128 - FN: 93
+Sensitivity: 99.81
+PPV: 50.02
+Overall score: 74.92
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_city_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 28.81626347603742
+LOG:MAIN:INFO Run COMBINED_MODELS city[0, 1, 2]03113
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(76042, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 0311 loaded.
+> Number of signals used: 76042
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 37966 - FP: 37971 - TN: 50 - FN: 55
+Sensitivity: 99.86
+PPV: 50.0
+Overall score: 74.93
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_city_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 20.967147990944795
+LOG:MAIN:INFO Run COMBINED_MODELS city[0, 1, 2]05116
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(101880, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 0511 loaded.
+> Number of signals used: 101880
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 50868 - FP: 50858 - TN: 82 - FN: 72
+Sensitivity: 99.86
+PPV: 50.0
+Overall score: 74.93
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_city_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 28.21015413303394
+LOG:MAIN:INFO Run COMBINED_MODELS city[0, 1, 2]10119
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(87132, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 1011 loaded.
+> Number of signals used: 87132
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 43462 - FP: 43445 - TN: 121 - FN: 104
+Sensitivity: 99.76
+PPV: 50.01
+Overall score: 74.89
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_city_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 24.130332908942364
+LOG:MAIN:INFO Run COMBINED_MODELS city[0, 1, 2]123112
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(94622, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 1231 loaded.
+> Number of signals used: 94622
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 47198 - FP: 47151 - TN: 160 - FN: 113
+Sensitivity: 99.76
+PPV: 50.02
+Overall score: 74.89
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_city_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 26.362393141025677
+LOG:MAIN:INFO Run COMBINED_MODELS city[0, 1, 2]143115
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(93438, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 1431 loaded.
+> Number of signals used: 93438
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 46591 - FP: 46609 - TN: 110 - FN: 128
+Sensitivity: 99.73
+PPV: 49.99
+Overall score: 74.86
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_city_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 25.322057028999552
+LOG:MAIN:INFO Run COMBINED_MODELS city[0, 1, 2]150118
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(98274, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 1501 loaded.
+> Number of signals used: 98274
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 49006 - FP: 49024 - TN: 113 - FN: 131
+Sensitivity: 99.73
+PPV: 49.99
+Overall score: 74.86
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_city_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 27.35268297197763
+LOG:MAIN:INFO Run COMBINED_MODELS city[0, 1, 2]157120
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(81576, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 1571 loaded.
+> Number of signals used: 81576
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 40669 - FP: 40701 - TN: 87 - FN: 119
+Sensitivity: 99.71
+PPV: 49.98
+Overall score: 74.84
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_city_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 22.339071801980026
+LOG:MAIN:INFO Run COMBINED_MODELS city[0, 1, 2]173123
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(106088, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 1731 loaded.
+> Number of signals used: 106088
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 52934 - FP: 52922 - TN: 122 - FN: 110
+Sensitivity: 99.79
+PPV: 50.01
+Overall score: 74.9
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_city_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 28.478673652978614
+LOG:MAIN:INFO Run COMBINED_MODELS city[0, 1, 2]200126
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(97256, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 2001 loaded.
+> Number of signals used: 97256
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 101 - FP: 140 - TN: 48488 - FN: 48527
+Sensitivity: 0.21
+PPV: 41.91
+Overall score: 21.06
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_city_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 26.579654212924652
+LOG:MAIN:INFO Run COMBINED_MODELS city[0, 1, 2]205129
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(94676, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 2051 loaded.
+> Number of signals used: 94676
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 72 - FP: 129 - TN: 47209 - FN: 47266
+Sensitivity: 0.15
+PPV: 35.82
+Overall score: 17.98
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_city_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 25.372209280962124
+LOG:MAIN:INFO Run COMBINED_MODELS city[0, 1, 2]220132
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(34806, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 2201 loaded.
+> Number of signals used: 34806
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 17322 - FP: 17291 - TN: 112 - FN: 81
+Sensitivity: 99.53
+PPV: 50.04
+Overall score: 74.78
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_city_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 10.217343288008124
+LOG:MAIN:INFO Run COMBINED_MODELS city[0, 1, 2]229135
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(102612, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 2291 loaded.
+> Number of signals used: 102612
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 109 - FP: 116 - TN: 51190 - FN: 51197
+Sensitivity: 0.21
+PPV: 48.44
+Overall score: 24.32
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_city_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 27.787218541954644
+LOG:MAIN:INFO Run COMBINED_MODELS city[0, 1, 2]300138
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(97382, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 3001 loaded.
+> Number of signals used: 97382
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 48617 - FP: 48569 - TN: 122 - FN: 74
+Sensitivity: 99.85
+PPV: 50.02
+Overall score: 74.94
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_city_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 25.9194117320003
+LOG:MAIN:INFO Run COMBINED_MODELS city[0, 1, 2]446144
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(106506, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 4461 loaded.
+> Number of signals used: 106506
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 109 - FP: 146 - TN: 53107 - FN: 53144
+Sensitivity: 0.2
+PPV: 42.75
+Overall score: 21.48
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_city_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 28.528526491019875
+LOG:MAIN:INFO Run COMBINED_MODELS city[0, 1, 2]732148
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(81798, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 7321 loaded.
+> Number of signals used: 81798
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 106 - FP: 93 - TN: 40806 - FN: 40793
+Sensitivity: 0.26
+PPV: 53.27
+Overall score: 26.76
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_city_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 22.850298222969286
+LOG:MAIN:INFO Run COMBINED_MODELS city[0, 1, 2]752151
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(83010, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 7521 loaded.
+> Number of signals used: 83010
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 73 - FP: 86 - TN: 41419 - FN: 41432
+Sensitivity: 0.18
+PPV: 45.91
+Overall score: 23.04
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_city_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 22.50286417803727
+LOG:MAIN:INFO Run COMBINED_MODELS city[0, 1, 2]765154
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(81404, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 7651 loaded.
+> Number of signals used: 81404
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 40656 - FP: 40663 - TN: 39 - FN: 46
+Sensitivity: 99.89
+PPV: 50.0
+Overall score: 74.94
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_city_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 22.51519659301266
+LOG:MAIN:INFO Run COMBINED_MODELS rural[0, 1, 2]00021
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(100192, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 0002 loaded.
+> Number of signals used: 100192
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 49984 - FP: 49966 - TN: 130 - FN: 112
+Sensitivity: 99.78
+PPV: 50.01
+Overall score: 74.9
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_rural_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 26.866538017988205
+LOG:MAIN:INFO Run COMBINED_MODELS rural[0, 1, 2]03124
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(76052, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 0312 loaded.
+> Number of signals used: 76052
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 92 - FP: 117 - TN: 37909 - FN: 37934
+Sensitivity: 0.24
+PPV: 44.02
+Overall score: 22.13
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_rural_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 21.18449039501138
+LOG:MAIN:INFO Run COMBINED_MODELS rural[0, 1, 2]05127
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(102378, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 0512 loaded.
+> Number of signals used: 102378
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 51113 - FP: 51085 - TN: 104 - FN: 76
+Sensitivity: 99.85
+PPV: 50.01
+Overall score: 74.93
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_rural_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 27.29159618297126
+LOG:MAIN:INFO Run COMBINED_MODELS rural[0, 1, 2]101210
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(87122, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 1012 loaded.
+> Number of signals used: 87122
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 100 - FP: 106 - TN: 43455 - FN: 43461
+Sensitivity: 0.23
+PPV: 48.54
+Overall score: 24.38
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_rural_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 23.72624204691965
+LOG:MAIN:INFO Run COMBINED_MODELS rural[0, 1, 2]123213
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(92106, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 1232 loaded.
+> Number of signals used: 92106
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 45905 - FP: 45921 - TN: 132 - FN: 148
+Sensitivity: 99.68
+PPV: 49.99
+Overall score: 74.84
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_rural_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 24.698970091994852
+LOG:MAIN:INFO Run COMBINED_MODELS rural[0, 1, 2]143216
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(86594, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 1432 loaded.
+> Number of signals used: 86594
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 121 - FP: 160 - TN: 43137 - FN: 43176
+Sensitivity: 0.28
+PPV: 43.06
+Overall score: 21.67
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_rural_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 24.223310573026538
+LOG:MAIN:INFO Run COMBINED_MODELS rural[0, 1, 2]157221
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(81008, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 1572 loaded.
+> Number of signals used: 81008
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 121 - FP: 107 - TN: 40397 - FN: 40383
+Sensitivity: 0.3
+PPV: 53.07
+Overall score: 26.68
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_rural_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 22.272590424050577
+LOG:MAIN:INFO Run COMBINED_MODELS rural[0, 1, 2]173224
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(101960, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 1732 loaded.
+> Number of signals used: 101960
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 50844 - FP: 50872 - TN: 108 - FN: 136
+Sensitivity: 99.73
+PPV: 49.99
+Overall score: 74.86
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_rural_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 27.799592054099776
+LOG:MAIN:INFO Run COMBINED_MODELS rural[0, 1, 2]200227
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(97104, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 2002 loaded.
+> Number of signals used: 97104
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 48420 - FP: 48415 - TN: 137 - FN: 132
+Sensitivity: 99.73
+PPV: 50.0
+Overall score: 74.87
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_rural_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 26.652159667108208
+LOG:MAIN:INFO Run COMBINED_MODELS rural[0, 1, 2]205230
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(86592, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 2052 loaded.
+> Number of signals used: 86592
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 43228 - FP: 43205 - TN: 91 - FN: 68
+Sensitivity: 99.84
+PPV: 50.01
+Overall score: 74.92
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_rural_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 23.60327021800913
+LOG:MAIN:INFO Run COMBINED_MODELS rural[0, 1, 2]220233
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(33746, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 2202 loaded.
+> Number of signals used: 33746
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 16716 - FP: 16763 - TN: 110 - FN: 157
+Sensitivity: 99.07
+PPV: 49.93
+Overall score: 74.5
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_rural_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 10.496708501013927
+LOG:MAIN:INFO Run COMBINED_MODELS rural[0, 1, 2]229236
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(96178, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 2292 loaded.
+> Number of signals used: 96178
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 83 - FP: 28 - TN: 48061 - FN: 48006
+Sensitivity: 0.17
+PPV: 74.77
+Overall score: 37.47
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_rural_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 26.384007183951326
+LOG:MAIN:INFO Run COMBINED_MODELS rural[0, 1, 2]300239
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(91628, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 3002 loaded.
+> Number of signals used: 91628
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 45675 - FP: 45683 - TN: 131 - FN: 139
+Sensitivity: 99.7
+PPV: 50.0
+Overall score: 74.85
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_rural_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 24.837248657015152
+LOG:MAIN:INFO Run COMBINED_MODELS rural[0, 1, 2]446245
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(105272, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 4462 loaded.
+> Number of signals used: 105272
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 155 - FP: 133 - TN: 52503 - FN: 52481
+Sensitivity: 0.29
+PPV: 53.82
+Overall score: 27.06
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_rural_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 28.37251530098729
+LOG:MAIN:INFO Run COMBINED_MODELS rural[0, 1, 2]567247
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(77666, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 5672 loaded.
+> Number of signals used: 77666
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 164 - FP: 164 - TN: 38669 - FN: 38669
+Sensitivity: 0.42
+PPV: 50.0
+Overall score: 25.21
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_rural_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 21.68540599697735
+LOG:MAIN:INFO Run COMBINED_MODELS rural[0, 1, 2]732249
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(79268, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 7322 loaded.
+> Number of signals used: 79268
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 39495 - FP: 39526 - TN: 108 - FN: 139
+Sensitivity: 99.65
+PPV: 49.98
+Overall score: 74.82
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_rural_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 21.752703399048187
+LOG:MAIN:INFO Run COMBINED_MODELS rural[0, 1, 2]752252
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(102624, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 7522 loaded.
+> Number of signals used: 102624
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 136 - FP: 159 - TN: 51153 - FN: 51176
+Sensitivity: 0.27
+PPV: 46.1
+Overall score: 23.18
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_rural_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 27.872248093015514
+LOG:MAIN:INFO Run COMBINED_MODELS rural[0, 1, 2]765255
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(84730, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 7652 loaded.
+> Number of signals used: 84730
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 42271 - FP: 42273 - TN: 92 - FN: 94
+Sensitivity: 99.78
+PPV: 50.0
+Overall score: 74.89
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_rural_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 23.717536590993404
+LOG:MAIN:INFO Run COMBINED_MODELS highway[0, 1, 2]00032
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(102826, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 0003 loaded.
+> Number of signals used: 102826
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 122 - FP: 105 - TN: 51308 - FN: 51291
+Sensitivity: 0.24
+PPV: 53.74
+Overall score: 26.99
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_highway_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 28.166044914978556
+LOG:MAIN:INFO Run COMBINED_MODELS highway[0, 1, 2]03135
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(72676, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 0313 loaded.
+> Number of signals used: 72676
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 106 - FP: 152 - TN: 36186 - FN: 36232
+Sensitivity: 0.29
+PPV: 41.09
+Overall score: 20.69
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_highway_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 20.694451199960895
+LOG:MAIN:INFO Run COMBINED_MODELS highway[0, 1, 2]05138
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(104496, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 0513 loaded.
+> Number of signals used: 104496
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 153 - FP: 158 - TN: 52090 - FN: 52095
+Sensitivity: 0.29
+PPV: 49.2
+Overall score: 24.74
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_highway_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 28.103998820995912
+LOG:MAIN:INFO Run COMBINED_MODELS highway[0, 1, 2]101311
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(86518, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 1013 loaded.
+> Number of signals used: 86518
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 128 - FP: 110 - TN: 43149 - FN: 43131
+Sensitivity: 0.3
+PPV: 53.78
+Overall score: 27.04
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_highway_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 24.15996040799655
+LOG:MAIN:INFO Run COMBINED_MODELS highway[0, 1, 2]123314
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(95548, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 1233 loaded.
+> Number of signals used: 95548
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 104 - FP: 152 - TN: 47622 - FN: 47670
+Sensitivity: 0.22
+PPV: 40.62
+Overall score: 20.42
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_highway_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 26.50322662992403
+LOG:MAIN:INFO Run COMBINED_MODELS highway[0, 1, 2]143317
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(89268, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 1433 loaded.
+> Number of signals used: 89268
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 109 - FP: 121 - TN: 44513 - FN: 44525
+Sensitivity: 0.24
+PPV: 47.39
+Overall score: 23.82
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_highway_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 24.77489856397733
+LOG:MAIN:INFO Run COMBINED_MODELS highway[0, 1, 2]150319
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(95570, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 1503 loaded.
+> Number of signals used: 95570
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 156 - FP: 118 - TN: 47667 - FN: 47629
+Sensitivity: 0.33
+PPV: 56.93
+Overall score: 28.63
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_highway_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 26.659120547003113
+LOG:MAIN:INFO Run COMBINED_MODELS highway[0, 1, 2]157322
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(81612, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 1573 loaded.
+> Number of signals used: 81612
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 113 - FP: 127 - TN: 40679 - FN: 40693
+Sensitivity: 0.28
+PPV: 47.08
+Overall score: 23.68
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_highway_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 22.982647813973017
+LOG:MAIN:INFO Run COMBINED_MODELS highway[0, 1, 2]173325
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(102040, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 1733 loaded.
+> Number of signals used: 102040
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 118 - FP: 119 - TN: 50901 - FN: 50902
+Sensitivity: 0.23
+PPV: 49.79
+Overall score: 25.01
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_highway_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 27.69818394794129
+LOG:MAIN:INFO Run COMBINED_MODELS highway[0, 1, 2]200328
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(95888, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 2003 loaded.
+> Number of signals used: 95888
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 47853 - FP: 47852 - TN: 92 - FN: 91
+Sensitivity: 99.81
+PPV: 50.0
+Overall score: 74.9
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_highway_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 26.20098078297451
+LOG:MAIN:INFO Run COMBINED_MODELS highway[0, 1, 2]205331
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(88776, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 2053 loaded.
+> Number of signals used: 88776
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 82 - FP: 111 - TN: 44277 - FN: 44306
+Sensitivity: 0.18
+PPV: 42.49
+Overall score: 21.34
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_highway_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 24.55831702600699
+LOG:MAIN:INFO Run COMBINED_MODELS highway[0, 1, 2]220334
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(102022, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 2203 loaded.
+> Number of signals used: 102022
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 50943 - FP: 50956 - TN: 55 - FN: 68
+Sensitivity: 99.87
+PPV: 49.99
+Overall score: 74.93
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_highway_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 27.896032192045823
+LOG:MAIN:INFO Run COMBINED_MODELS highway[0, 1, 2]229337
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(95140, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 2293 loaded.
+> Number of signals used: 95140
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 130 - FP: 102 - TN: 47468 - FN: 47440
+Sensitivity: 0.27
+PPV: 56.03
+Overall score: 28.15
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_highway_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 26.234086929936893
+LOG:MAIN:INFO Run COMBINED_MODELS highway[0, 1, 2]300340
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(95476, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 3003 loaded.
+> Number of signals used: 95476
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 49 - FP: 55 - TN: 47683 - FN: 47689
+Sensitivity: 0.1
+PPV: 47.12
+Overall score: 23.61
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_highway_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 26.200395232997835
+LOG:MAIN:INFO Run COMBINED_MODELS highway[0, 1, 2]446346
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(109900, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 4463 loaded.
+> Number of signals used: 109900
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 54768 - FP: 54756 - TN: 194 - FN: 182
+Sensitivity: 99.67
+PPV: 50.01
+Overall score: 74.84
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_highway_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 29.88326465000864
+LOG:MAIN:INFO Run COMBINED_MODELS highway[0, 1, 2]732350
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(80924, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 7323 loaded.
+> Number of signals used: 80924
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 120 - FP: 104 - TN: 40358 - FN: 40342
+Sensitivity: 0.3
+PPV: 53.57
+Overall score: 26.94
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_highway_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 22.790668018977158
+LOG:MAIN:INFO Run COMBINED_MODELS highway[0, 1, 2]752353
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(82734, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 7523 loaded.
+> Number of signals used: 82734
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 41301 - FP: 41288 - TN: 79 - FN: 66
+Sensitivity: 99.84
+PPV: 50.01
+Overall score: 74.92
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_highway_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 23.72526191198267
+LOG:MAIN:INFO Run COMBINED_MODELS highway[0, 1, 2]765356
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare combined k channels.
+> extract data from selected channels.
+(82116, 501, 3)
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+3
+0
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+> Prepare individual k channels.
+>> extracting ecg, ppg and ippg data.
+> Data for 7653 loaded.
+> Number of signals used: 82116
+> Number of segments: 501
+> Predict classes based on combination of all methods [~]
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_sbsf loaded.
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_kbsf loaded.
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0 - Loss: 0
+TP: 40922 - FP: 40943 - TN: 115 - FN: 136
+Sensitivity: 99.67
+PPV: 49.99
+Overall score: 74.83
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /beegfs/work/y0088163/Project/redundant-system-car-work/out/test/motion/motion_highway_combined_models_0-1-2_results
+---------------------
+
+
+> run time: 22.88064646697603
+LOG:INFO ALL DONE

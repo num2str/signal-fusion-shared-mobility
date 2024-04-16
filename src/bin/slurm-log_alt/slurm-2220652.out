@@ -1,0 +1,442 @@
+
+
+LOG:Timestamp: DATE:  2023-06-02   TIME:  21:07:18 
+
+
+2023-06-02 21:07:19.520275: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-06-02 21:07:22.593108: I tensorflow/compiler/jit/xla_cpu_device.cc:41] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-06-02 21:07:22.594175: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcuda.so.1
+2023-06-02 21:07:22.605487: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:05:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-06-02 21:07:22.606454: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 1 with properties: 
+pciBusID: 0000:06:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-06-02 21:07:22.607447: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 2 with properties: 
+pciBusID: 0000:84:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-06-02 21:07:22.607467: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-06-02 21:07:22.609812: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-06-02 21:07:22.609852: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.10
+2023-06-02 21:07:22.611942: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2023-06-02 21:07:22.612423: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2023-06-02 21:07:22.614642: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2023-06-02 21:07:22.615913: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.10
+2023-06-02 21:07:22.620283: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-06-02 21:07:22.626015: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0, 1, 2
+2023-06-02 21:07:22.626283: I tensorflow/core/platform/cpu_feature_guard.cc:142] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  SSE4.1 SSE4.2 AVX AVX2 FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2023-06-02 21:07:22.626888: I tensorflow/compiler/jit/xla_gpu_device.cc:99] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-06-02 21:07:23.013418: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:05:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-06-02 21:07:23.014420: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 1 with properties: 
+pciBusID: 0000:06:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-06-02 21:07:23.015409: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 2 with properties: 
+pciBusID: 0000:84:00.0 name: Tesla P100-SXM2-16GB computeCapability: 6.0
+coreClock: 1.4805GHz coreCount: 56 deviceMemorySize: 15.90GiB deviceMemoryBandwidth: 681.88GiB/s
+2023-06-02 21:07:23.015442: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-06-02 21:07:23.015476: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-06-02 21:07:23.015495: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.10
+2023-06-02 21:07:23.015513: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2023-06-02 21:07:23.015529: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2023-06-02 21:07:23.015546: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2023-06-02 21:07:23.015562: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.10
+2023-06-02 21:07:23.015579: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-06-02 21:07:23.020729: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0, 1, 2
+2023-06-02 21:07:23.020762: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+2023-06-02 21:07:24.345598: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1261] Device interconnect StreamExecutor with strength 1 edge matrix:
+2023-06-02 21:07:24.345851: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1267]      0 1 2 
+2023-06-02 21:07:24.345867: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 0:   N Y Y 
+2023-06-02 21:07:24.345871: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 1:   Y N Y 
+2023-06-02 21:07:24.345876: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 2:   Y Y N 
+2023-06-02 21:07:24.351002: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 13601 MB memory) -> physical GPU (device: 0, name: Tesla P100-SXM2-16GB, pci bus id: 0000:05:00.0, compute capability: 6.0)
+2023-06-02 21:07:24.353209: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:1 with 13588 MB memory) -> physical GPU (device: 1, name: Tesla P100-SXM2-16GB, pci bus id: 0000:06:00.0, compute capability: 6.0)
+2023-06-02 21:07:24.355323: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:2 with 13605 MB memory) -> physical GPU (device: 2, name: Tesla P100-SXM2-16GB, pci bus id: 0000:84:00.0, compute capability: 6.0)
+2023-06-02 21:07:25.019524: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:116] None of the MLIR optimization passes are enabled (registered 2)
+2023-06-02 21:07:25.019997: I tensorflow/core/platform/profile_utils/cpu_utils.cc:112] CPU Frequency: 2400185000 Hz
+2023-06-02 21:07:25.110165: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.10
+2023-06-02 21:07:25.288524: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.7
+2023-06-02 21:07:25.983289: W tensorflow/stream_executor/gpu/asm_compiler.cc:63] Running ptxas --version returned 256
+2023-06-02 21:07:26.042884: W tensorflow/stream_executor/gpu/redzone_allocator.cc:314] Internal: ptxas exited with non-zero error code 256, output: 
+Relying on driver to perform ptx compilation. 
+Modify $PATH to customize ptxas location.
+This message will be only logged once.
+/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/bin/heartbeat_combined.py:179: RuntimeWarning: divide by zero encountered in long_scalars
+  set[i] = 1 - abs(set[i] - set[0]) / set[i]
+MAIN: ===========> Testing data ../../../../../work/y0088166/data/merged/0006_16.02-in_ruhe-alex_print.npy
+WIN_SLICER: => generating snippets.
+model to load: ../../out/all/train/chandra_basic_K1_0_without_0_model
+result_key: all_chandra_basic_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_basic_K1_0_without_1_model
+result_key: all_chandra_basic_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_basic_K1_0_without_2_model
+result_key: all_chandra_basic_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_basic_K1_0_without_3_model
+result_key: all_chandra_basic_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_basic_K1_0_without_4_model
+result_key: all_chandra_basic_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_basic_K1_0_without_5_model
+result_key: all_chandra_basic_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_basic_K1_0_without_6_model
+result_key: all_chandra_basic_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_basic_K1_0_without_7_model
+result_key: all_chandra_basic_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_basic_K1_0_without_8_model
+result_key: all_chandra_basic_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_basic_K1_0_without_9_model
+result_key: all_chandra_basic_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_basic_K1_0_without_10_model
+result_key: all_chandra_basic_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_basic_K1_0_without_11_model
+result_key: all_chandra_basic_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_basic_K1_0_without_12_model
+result_key: all_chandra_basic_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_basic_K1_0_without_13_model
+result_key: all_chandra_basic_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_basic_K1_0_without_14_model
+result_key: all_chandra_basic_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_basic_K2_0-1_without_0_model
+result_key: all_chandra_basic_K2_0-1
+model_input_shape: (None, 501, 2)
+
+model to load: ../../out/all/train/chandra_basic_K2_0-1_without_1_model
+result_key: all_chandra_basic_K2_0-1
+model_input_shape: (None, 501, 2)
+
+model to load: ../../out/all/train/chandra_basic_K2_0-1_without_2_model
+result_key: all_chandra_basic_K2_0-1
+model_input_shape: (None, 501, 2)
+
+model to load: ../../out/all/train/chandra_basic_K2_0-1_without_3_model
+result_key: all_chandra_basic_K2_0-1
+model_input_shape: (None, 501, 2)
+
+model to load: ../../out/all/train/chandra_basic_K2_0-1_without_4_model
+result_key: all_chandra_basic_K2_0-1
+model_input_shape: (None, 501, 2)
+
+model to load: ../../out/all/train/chandra_basic_K2_0-1_without_5_model
+result_key: all_chandra_basic_K2_0-1
+model_input_shape: (None, 501, 2)
+
+model to load: ../../out/all/train/chandra_basic_K2_0-1_without_6_model
+result_key: all_chandra_basic_K2_0-1
+model_input_shape: (None, 501, 2)
+
+model to load: ../../out/all/train/chandra_basic_K2_0-1_without_7_model
+result_key: all_chandra_basic_K2_0-1
+model_input_shape: (None, 501, 2)
+
+model to load: ../../out/all/train/chandra_basic_K2_0-1_without_8_model
+result_key: all_chandra_basic_K2_0-1
+model_input_shape: (None, 501, 2)
+
+model to load: ../../out/all/train/chandra_basic_K2_0-1_without_9_model
+result_key: all_chandra_basic_K2_0-1
+model_input_shape: (None, 501, 2)
+
+model to load: ../../out/all/train/chandra_basic_K2_0-1_without_10_model
+result_key: all_chandra_basic_K2_0-1
+model_input_shape: (None, 501, 2)
+
+model to load: ../../out/all/train/chandra_basic_K2_0-1_without_11_model
+result_key: all_chandra_basic_K2_0-1
+model_input_shape: (None, 501, 2)
+
+model to load: ../../out/all/train/chandra_basic_K2_0-1_without_12_model
+result_key: all_chandra_basic_K2_0-1
+model_input_shape: (None, 501, 2)
+
+model to load: ../../out/all/train/chandra_basic_K2_0-1_without_13_model
+result_key: all_chandra_basic_K2_0-1
+model_input_shape: (None, 501, 2)
+
+model to load: ../../out/all/train/chandra_basic_K2_0-1_without_14_model
+result_key: all_chandra_basic_K2_0-1
+model_input_shape: (None, 501, 2)
+
+model to load: ../../out/all/train/chandra_sbsf_K1_0_without_0_model
+result_key: all_chandra_sbsf_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_sbsf_K1_0_without_1_model
+result_key: all_chandra_sbsf_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_sbsf_K1_0_without_2_model
+result_key: all_chandra_sbsf_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_sbsf_K1_0_without_3_model
+result_key: all_chandra_sbsf_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_sbsf_K1_0_without_4_model
+result_key: all_chandra_sbsf_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_sbsf_K1_0_without_5_model
+result_key: all_chandra_sbsf_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_sbsf_K1_0_without_6_model
+result_key: all_chandra_sbsf_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_sbsf_K1_0_without_7_model
+result_key: all_chandra_sbsf_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_sbsf_K1_0_without_8_model
+result_key: all_chandra_sbsf_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_sbsf_K1_0_without_9_model
+result_key: all_chandra_sbsf_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_sbsf_K1_0_without_10_model
+result_key: all_chandra_sbsf_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_sbsf_K1_0_without_11_model
+result_key: all_chandra_sbsf_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_sbsf_K1_0_without_12_model
+result_key: all_chandra_sbsf_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_sbsf_K1_0_without_13_model
+result_key: all_chandra_sbsf_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_sbsf_K1_0_without_14_model
+result_key: all_chandra_sbsf_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_sbsf_K2_0-1_without_0_model
+result_key: all_chandra_sbsf_K2_0-1
+model_input_shape: [(None, 501, 1), (None, 501, 1)]
+
+model to load: ../../out/all/train/chandra_sbsf_K2_0-1_without_1_model
+result_key: all_chandra_sbsf_K2_0-1
+model_input_shape: [(None, 501, 1), (None, 501, 1)]
+
+model to load: ../../out/all/train/chandra_sbsf_K2_0-1_without_2_model
+result_key: all_chandra_sbsf_K2_0-1
+model_input_shape: [(None, 501, 1), (None, 501, 1)]
+
+model to load: ../../out/all/train/chandra_sbsf_K2_0-1_without_3_model
+result_key: all_chandra_sbsf_K2_0-1
+model_input_shape: [(None, 501, 1), (None, 501, 1)]
+
+model to load: ../../out/all/train/chandra_sbsf_K2_0-1_without_4_model
+result_key: all_chandra_sbsf_K2_0-1
+model_input_shape: [(None, 501, 1), (None, 501, 1)]
+
+model to load: ../../out/all/train/chandra_sbsf_K2_0-1_without_5_model
+result_key: all_chandra_sbsf_K2_0-1
+model_input_shape: [(None, 501, 1), (None, 501, 1)]
+
+model to load: ../../out/all/train/chandra_sbsf_K2_0-1_without_6_model
+result_key: all_chandra_sbsf_K2_0-1
+model_input_shape: [(None, 501, 1), (None, 501, 1)]
+
+model to load: ../../out/all/train/chandra_sbsf_K2_0-1_without_7_model
+result_key: all_chandra_sbsf_K2_0-1
+model_input_shape: [(None, 501, 1), (None, 501, 1)]
+
+model to load: ../../out/all/train/chandra_sbsf_K2_0-1_without_8_model
+result_key: all_chandra_sbsf_K2_0-1
+model_input_shape: [(None, 501, 1), (None, 501, 1)]
+
+model to load: ../../out/all/train/chandra_sbsf_K2_0-1_without_9_model
+result_key: all_chandra_sbsf_K2_0-1
+model_input_shape: [(None, 501, 1), (None, 501, 1)]
+
+model to load: ../../out/all/train/chandra_sbsf_K2_0-1_without_10_model
+result_key: all_chandra_sbsf_K2_0-1
+model_input_shape: [(None, 501, 1), (None, 501, 1)]
+
+model to load: ../../out/all/train/chandra_sbsf_K2_0-1_without_11_model
+result_key: all_chandra_sbsf_K2_0-1
+model_input_shape: [(None, 501, 1), (None, 501, 1)]
+
+model to load: ../../out/all/train/chandra_sbsf_K2_0-1_without_12_model
+result_key: all_chandra_sbsf_K2_0-1
+model_input_shape: [(None, 501, 1), (None, 501, 1)]
+
+model to load: ../../out/all/train/chandra_sbsf_K2_0-1_without_13_model
+result_key: all_chandra_sbsf_K2_0-1
+model_input_shape: [(None, 501, 1), (None, 501, 1)]
+
+model to load: ../../out/all/train/chandra_sbsf_K2_0-1_without_14_model
+result_key: all_chandra_sbsf_K2_0-1
+model_input_shape: [(None, 501, 1), (None, 501, 1)]
+
+model to load: ../../out/all/train/chandra_kbsf_K1_0_without_0_model
+result_key: all_chandra_kbsf_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_kbsf_K1_0_without_1_model
+result_key: all_chandra_kbsf_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_kbsf_K1_0_without_2_model
+result_key: all_chandra_kbsf_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_kbsf_K1_0_without_3_model
+result_key: all_chandra_kbsf_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_kbsf_K1_0_without_4_model
+result_key: all_chandra_kbsf_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_kbsf_K1_0_without_5_model
+result_key: all_chandra_kbsf_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_kbsf_K1_0_without_6_model
+result_key: all_chandra_kbsf_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_kbsf_K1_0_without_7_model
+result_key: all_chandra_kbsf_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_kbsf_K1_0_without_8_model
+result_key: all_chandra_kbsf_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_kbsf_K1_0_without_9_model
+result_key: all_chandra_kbsf_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_kbsf_K1_0_without_10_model
+result_key: all_chandra_kbsf_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_kbsf_K1_0_without_11_model
+result_key: all_chandra_kbsf_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_kbsf_K1_0_without_12_model
+result_key: all_chandra_kbsf_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_kbsf_K1_0_without_13_model
+result_key: all_chandra_kbsf_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_kbsf_K1_0_without_14_model
+result_key: all_chandra_kbsf_K1_0
+model_input_shape: (None, 501, 1)
+
+model to load: ../../out/all/train/chandra_kbsf_K2_0-1_without_0_model
+result_key: all_chandra_kbsf_K2_0-1
+model_input_shape: [(None, 501, 1), (None, 501, 1)]
+
+model to load: ../../out/all/train/chandra_kbsf_K2_0-1_without_1_model
+result_key: all_chandra_kbsf_K2_0-1
+model_input_shape: [(None, 501, 1), (None, 501, 1)]
+
+model to load: ../../out/all/train/chandra_kbsf_K2_0-1_without_2_model
+result_key: all_chandra_kbsf_K2_0-1
+model_input_shape: [(None, 501, 1), (None, 501, 1)]
+
+model to load: ../../out/all/train/chandra_kbsf_K2_0-1_without_3_model
+result_key: all_chandra_kbsf_K2_0-1
+model_input_shape: [(None, 501, 1), (None, 501, 1)]
+
+model to load: ../../out/all/train/chandra_kbsf_K2_0-1_without_4_model
+result_key: all_chandra_kbsf_K2_0-1
+model_input_shape: [(None, 501, 1), (None, 501, 1)]
+
+model to load: ../../out/all/train/chandra_kbsf_K2_0-1_without_5_model
+result_key: all_chandra_kbsf_K2_0-1
+model_input_shape: [(None, 501, 1), (None, 501, 1)]
+
+model to load: ../../out/all/train/chandra_kbsf_K2_0-1_without_6_model
+result_key: all_chandra_kbsf_K2_0-1
+model_input_shape: [(None, 501, 1), (None, 501, 1)]
+
+model to load: ../../out/all/train/chandra_kbsf_K2_0-1_without_7_model
+result_key: all_chandra_kbsf_K2_0-1
+model_input_shape: [(None, 501, 1), (None, 501, 1)]
+
+model to load: ../../out/all/train/chandra_kbsf_K2_0-1_without_8_model
+result_key: all_chandra_kbsf_K2_0-1
+model_input_shape: [(None, 501, 1), (None, 501, 1)]
+
+model to load: ../../out/all/train/chandra_kbsf_K2_0-1_without_9_model
+result_key: all_chandra_kbsf_K2_0-1
+model_input_shape: [(None, 501, 1), (None, 501, 1)]
+
+model to load: ../../out/all/train/chandra_kbsf_K2_0-1_without_10_model
+result_key: all_chandra_kbsf_K2_0-1
+model_input_shape: [(None, 501, 1), (None, 501, 1)]
+
+model to load: ../../out/all/train/chandra_kbsf_K2_0-1_without_11_model
+result_key: all_chandra_kbsf_K2_0-1
+model_input_shape: [(None, 501, 1), (None, 501, 1)]
+
+model to load: ../../out/all/train/chandra_kbsf_K2_0-1_without_12_model
+result_key: all_chandra_kbsf_K2_0-1
+model_input_shape: [(None, 501, 1), (None, 501, 1)]
+
+model to load: ../../out/all/train/chandra_kbsf_K2_0-1_without_13_model
+result_key: all_chandra_kbsf_K2_0-1
+model_input_shape: [(None, 501, 1), (None, 501, 1)]
+
+model to load: ../../out/all/train/chandra_kbsf_K2_0-1_without_14_model
+result_key: all_chandra_kbsf_K2_0-1
+model_input_shape: [(None, 501, 1), (None, 501, 1)]
+
+Traceback (most recent call last):
+  File "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/bin/heartbeat_combined.py", line 375, in <module>
+    main()
+  File "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/bin/heartbeat_combined.py", line 367, in main
+    result_stats = calculate_stats(result_dict)
+  File "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/bin/heartbeat_combined.py", line 179, in calculate_stats
+    set[i] = 1 - abs(set[i] - set[0]) / set[i]
+OverflowError: cannot convert float infinity to integer
+
+
+LOG:Timestamp: DATE:  2023-06-02   TIME:  21:11:03 
+
+

@@ -1,0 +1,107 @@
+cat: cheatsheet: No such file or directory
+
+
+LOG:Timestamp: DATE:  2023-03-02   TIME:  10:53:10 
+
+
+TEST
+2023-03-02 10:53:10.883931: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.10.1
+LOG:INFO Starting script
+LOG:MAIN:INFO Executing main(), combine is False
+LOG:MAIN:INFO Choose Model chandra_basic
+LOG:MAIN:INFO Choose channels [0, 1] of length 2
+LOG:MAIN:INFO Run chandra_basicVP[0, 1]00011
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(75290, 501, 2)
+> Data for 0001 loaded.
+> Number of signals used: 75290
+> Number of segments: 501
+2023-03-02 10:53:20.380696: I tensorflow/compiler/jit/xla_cpu_device.cc:41] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2023-03-02 10:53:20.380904: W tensorflow/stream_executor/platform/default/dso_loader.cc:60] Could not load dynamic library 'libcuda.so.1'; dlerror: libcuda.so.1: cannot open shared object file: No such file or directory
+2023-03-02 10:53:20.380920: W tensorflow/stream_executor/cuda/cuda_driver.cc:326] failed call to cuInit: UNKNOWN ERROR (303)
+2023-03-02 10:53:20.380943: I tensorflow/stream_executor/cuda/cuda_diagnostics.cc:156] kernel driver does not appear to be running on this host (fat001.service): /proc/driver/nvidia/version does not exist
+2023-03-02 10:53:20.381126: I tensorflow/core/platform/cpu_feature_guard.cc:142] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  SSE4.1 SSE4.2 AVX AVX2 FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2023-03-02 10:53:20.382257: I tensorflow/compiler/jit/xla_gpu_device.cc:99] Not creating XLA devices, tf_xla_enable_xla_devices not set
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+2023-03-02 10:53:20.608405: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:116] None of the MLIR optimization passes are enabled (registered 2)
+2023-03-02 10:53:20.608867: I tensorflow/core/platform/profile_utils/cpu_utils.cc:112] CPU Frequency: 2394550000 Hz
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.47 - Loss: 0.84993
+TP: 17344 - FP: 19895 - TN: 17750 - FN: 20301
+Sensitivity: 46.07
+PPV: 46.57
+Overall score: 46.32
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion/motion_VP_chandra_basic_0-1_results
+---------------------
+
+
+> run time: 15.23486905824393
+LOG:MAIN:INFO Run chandra_basicVP[0, 1]00022
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(76652, 501, 2)
+> Data for 0002 loaded.
+> Number of signals used: 76652
+> Number of segments: 501
+WARNING:tensorflow:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+> Model chandra_basic loaded.
+> Predict classes based on features [~]
+> Evaluate and print scores
+
+#----- PERFORMANCE SCORES -----#
+Accuracy: 0.53 - Loss: 0.73823
+TP: 20638 - FP: 18250 - TN: 20076 - FN: 17688
+Sensitivity: 53.85
+PPV: 53.07
+Overall score: 53.46
+#------------------------------#
+[LOG][EXPORT_TO_EXCEL]: Exporting to /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/test/motion/motion_VP_chandra_basic_0-1_results
+---------------------
+
+
+> run time: 12.743018259759992
+LOG:MAIN:INFO Run chandra_basicVP[0, 1]00033
+
+#----- TESTING CHANDRA_BASIC MODEL-----#
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: k = 2
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: channels[0] = 0
+LOG:CNN_FUNKTIONS:FORMAT_INPUT_DATA: > Prepare combined k channels.
+> extract data from selected channels.
+(60428, 501, 2)
+> Data for 0003 loaded.
+> Number of signals used: 60428
+> Number of segments: 501
+Traceback (most recent call last):
+  File "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/bin/tester_loo.py", line 382, in <module>
+    main()
+  File "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/bin/tester_loo.py", line 352, in main
+    run(channels, condition)
+  File "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/bin/tester_loo.py", line 236, in run
+    load_model = cnn_functions.load_cnn(
+  File "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/bin/cnn_functions.py", line 58, in load_cnn
+    restored_model = load_model(path_to_model) #here ERROR ??????
+  File "/home/y0088166/miniconda3/envs/tf-gpu/lib/python3.9/site-packages/tensorflow/python/keras/saving/save.py", line 211, in load_model
+    loader_impl.parse_saved_model(filepath)
+  File "/home/y0088166/miniconda3/envs/tf-gpu/lib/python3.9/site-packages/tensorflow/python/saved_model/loader_impl.py", line 111, in parse_saved_model
+    raise IOError("SavedModel file does not exist at: %s/{%s|%s}" %
+OSError: SavedModel file does not exist at: /home/y0088166/sensor-fusion-hr-phoenix-cluster/out/train/motion/chandra_basic_K2_0-1_without_3_model.h5/{saved_model.pbtxt|saved_model.pb}
+
+
+LOG:Timestamp: DATE:  2023-03-02   TIME:  10:53:47 
+
+

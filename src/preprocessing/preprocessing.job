@@ -1,0 +1,19 @@
+#!/bin/bash -l
+
+#SBATCH --partition=fat
+#SBATCH --nodes=1
+#SBATCH --time=128:00:00
+#SBATCH --job-name=preprocessing
+#SBATCH --ntasks-per-node=20
+
+
+conda activate tf-gpu
+working_dir="/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/preprocessing"
+cd $working_dir
+
+
+python "/home/y0088166/get_timestamp.py"
+
+python "/home/y0088166/sensor-fusion-hr-phoenix-cluster/src/preprocessing/preprocessing.py" 
+
+python "/home/y0088166/get_timestamp.py"
