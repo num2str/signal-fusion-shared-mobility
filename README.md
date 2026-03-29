@@ -1,8 +1,7 @@
 # eScooter-Heartbeat-Sensor-Fusion
 
 ## Description
-This repository enables the creation of ground truth data from measurement data recorded on an e-scooter using the STAPLE algorithm.
-These ground truth labels can then be used to train and test neural networks. Additionally, heartbeat detection can be performed directly on the recorded measurement data.
+This repository enables the fusion of noisy biomedical signals. 
 
 ## Installation
 Python version used: 3.10.9
@@ -17,11 +16,6 @@ Conda packages installed:
 ## Usage
 
 ## Important Files
-- Start_STPLE_ecg.m + libs (folder)
-  STAPLE algorithm implemented in MATLAB
-
-- npy_writer.py
-  Converts recorded signals and STAPLE-detected R-peaks into the format required for preprocessing
 
 - preprocessing.py + configs_prep*.py
   Processes the converted data into training and test datasets
@@ -84,7 +78,7 @@ Using the StartFile*.sh scripts, measurements can be conveniently started from a
 - StartFile_IR.sh
   Starts a 2-minute recording without video
 
-- Aufnahme_Alex_acc/plot_ecg_acc.py
+- Aufnahme_acc/plot_ecg_acc.py
   Script for visualizing recorded data for testing purposes
 
 ## Tips and Tricks
