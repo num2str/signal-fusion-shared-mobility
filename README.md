@@ -1,83 +1,91 @@
 # eScooter-Heartbeat-Sensor-Fusion
 
-## Beschreibung
-Mit diesem Repository lassen sich aus Messdaten, die auf dem E-Scooter aufgenommen wurden, mittels STAPLE eine Ground Truth erstellen.
-Damit können dann neuronale Netze trainiert und getestet werden. Außerdem lässt sich eine konkrete Herzschlagerkennung auf den Messdaten ausführen.
+## Description
+This repository enables the creation of ground truth data from measurement data recorded on an e-scooter using the STAPLE algorithm.
+These ground truth labels can then be used to train and test neural networks. Additionally, heartbeat detection can be performed directly on the recorded measurement data.
 
 ## Installation
-Python version verwendet: 3.10.9
+Python version used: 3.10.9
 
-Conda Packages installed:  
-  - tensorflow-gpu
-  - scikit-learn
-  - matplotlib
-  - openpyxl
-  - pandas 
+Conda packages installed:
+- tensorflow-gpu
+- scikit-learn
+- matplotlib
+- openpyxl
+- pandas
 
-## Benutzung
-Wichtige Dateien:
-  - Start_STPLE_ecg.m + libs (Folder):
-      STAPLE Algortithmus in Matlab
+## Usage
 
-  - npy_writer.py
-      Convertiert die aufgenommenen Signale und durch STAPLE erkannte R-Peaks in für das Preprocessing benötigte Format.
+## Important Files
+- Start_STPLE_ecg.m + libs (folder)
+  STAPLE algorithm implemented in MATLAB
 
-  - preprocessing.py + configs_prep*.py
-      Verarbeitet die convertierten Daten zu Training und Test Sets für das Training.
+- npy_writer.py
+  Converts recorded signals and STAPLE-detected R-peaks into the format required for preprocessing
 
-  - loo.py + configs*.py
-      Sorgt für das Training aller Netze. In den configs*.py können verschiedene Parameter gesetzt werden.
+- preprocessing.py + configs_prep*.py
+  Processes the converted data into training and test datasets
 
-  - gen_train_eval_model.py
-      Führt das Training für ein Netz aus (wird durch loo.py viele Male ausgeführt).
+- loo.py + configs*.py
+  Handles the training of all networks. Various parameters can be configured in the configs*.py files
 
-  - tester_loo.py
-      Testet die trainierten Netze mit den Test Sets und schreibt alles in viele Excel-Tabellen.
+- gen_train_eval_model.py
+  Executes the training of a single network (called multiple times by loo.py)
 
-  - fazit_all_test.py
-      Fasst alle Excel-Tabellen vom Testen zusammen.
+- tester_loo.py
+  Tests the trained networks using the test datasets and exports results into multiple Excel files
 
-  - heartbeat_combined.py
-      Führt die konkrete Herzschlagerkennung auf den aufgenommenen Signalen aus und gibt Excel-Tabelle mit Ergebnissen aus.
+- fazit_all_test.py
+  Aggregates all Excel results from the testing phase
 
-  - config_heartbeat.py
-      Hier werden Pfade und andere Parameter für heartbeat_combined.py festgelegt.
+- heartbeat_combined.py
+  Performs heartbeat detection on recorded signals and outputs results as an Excel file
 
-  - utils.py
-      Hier sind Funktionen enthalten, die von anderen Skripten verwendet werden.
+- config_heartbeat.py
+  Defines paths and parameters for heartbeat_combined.py
 
-  - cnn_functions.py
-      Hier sind Funktionen enthalten, die von anderen Skripten verwendet werden.
+- utils.py
+  Contains helper functions used by other scripts
 
-  - combinations.py
-      Hier sind Funktionen enthalten, die von anderen Skripten verwendet werden.
+- cnn_functions.py
+  Contains functions used by other scripts
 
-  - run_all_gpu.job
-      Dieses Bash-Skript führt alles der Reihe nach aus. Halten Sie sich an dieses Skript und seine Kommentare!
+- combinations.py
+  Contains functions used by other scripts
 
+- run_all_gpu.job
+  Bash script that executes the entire pipeline sequentially. Follow this script and its comments carefully!
 
--> run_all_gpu.job ist die Anleitung als bash-Skript
+-> run_all_gpu.job serves as the main execution guide
 
-## Dateistruktur
-out/: Enthält alle trainierten Netze + Excel-Auswertungen + pickled Testergebnisse zur Visualisierung
+## File Structure
+out/
+Contains all trained models, Excel evaluations, and pickled test results for visualization
 
-src/: Enthält alle Skripte fürs Preprocessing, Training, Testing und Auswertungen
+src/
+Contains all scripts for preprocessing, training, testing, and evaluation
 
-   - src/bin/: Enthält alle Skripte fürs Training, Testing und Auswertungen
+- src/bin/
+  Scripts for training, testing, and evaluation
 
-   - src/model/: Enthält Modellbeschreibungen
+- src/model/
+  Model definitions
 
-   - src/preprocessing/: Enthält alle Skripte fürs Preprocessing
+- src/preprocessing/
+  Preprocessing scripts
 
-## Skript für die Aufnahme
-Der Python-Code zur Aufnahme einer Messung befindet sich im Ordner recording Skript. Mit den StartFile*.sh können Messaufnahmen bequem vom Raspberry Pi aus gestartet werden. Der Code sollte sich aber bereits auch auf dem Raspberry Pi befinden.
+## Recording Script
+The Python code for recording measurements is located in the recording folder.
+Using the StartFile*.sh scripts, measurements can be conveniently started from a Raspberry Pi. The code should already be deployed on the Raspberry Pi.
 
-   - StartFile_acc.sh: Startet eine 15-minütige Messung mit Videoaufzeichnung
+- StartFile_acc.sh
+  Starts a 15-minute recording with video
 
-   - StartFile_IR.sh: Startet eine 2-minütige Messung ohne Videoaufzeichnung
+- StartFile_IR.sh
+  Starts a 2-minute recording without video
 
-   - Aufnahme_Alex_acc/plot_ecg_acc.py: Mit diesem Skript können die aufgenommenen Daten testweise dargestellt werden.
+- Aufnahme_Alex_acc/plot_ecg_acc.py
+  Script for visualizing recorded data for testing purposes
 
-
-## Tipps und Tricks:
-- Wählen Sie für die Training Sets einen Speicherort mit VIEL Speicher, denn diese Daten können groß werden.
+## Tips and Tricks
+- Choose a storage location with a lot of space, as the training datasets can become very large.
