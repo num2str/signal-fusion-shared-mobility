@@ -80,6 +80,3 @@ Using the StartFile*.sh scripts, measurements can be conveniently started from a
 
 - Aufnahme_acc/plot_ecg_acc.py
   Script for visualizing recorded data for testing purposes
-
-## Tips and Tricks
-- Choose a storage location with a lot of space, as the training datasets can become very large.
