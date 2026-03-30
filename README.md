@@ -1,7 +1,7 @@
 # eScooter-Heartbeat-Sensor-Fusion
 
 ## Description
-This repository enables the fusion of noisy biomedical signals. 
+This repository enables the fusion of noisy biomedical signals recorded by sensors attached to the handlebar, where vehicle motion during driving leads to significant signal disturbances.
 
 ## Installation
 Python version used: 3.10.9
